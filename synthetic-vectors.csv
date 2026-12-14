@@ -1,0 +1,16 @@
+lane,example,input,expected,classification
+outcome-os,question-only,price unset and user asks about it,export locked after reopen,public synthetic exercise
+outcome-os,explicit approval,price saved and explicitly approved,export approved revision only,public synthetic exercise
+poc-1,correct offer B,A 850 and B 550 corrected to 530,revision 2 A 850 and B 530,public synthetic exercise
+poc-1,historical revision,reopen original revision 1,B 550 remains,public synthetic exercise
+poc-2,save-failed,preview complete and save failed,not ready and not reopenable,public synthetic exercise
+poc-2,save-succeeded,preview complete and save confirmed,ready and reopenable,public synthetic exercise
+poc-3,period-specific,May reserve 70 and need 60; June reserve 40 and need 90,May +10 and June -50,public synthetic exercise
+poc-3,rights-control,inspection only,no pledge right inferred,public synthetic exercise
+poc-5,fee-discrepancy,statement 11 and ledger 10,conflict +1,public synthetic exercise
+poc-5,absent-statement,missing statement and available ledger,unknown,public synthetic exercise
+namnar,residual-zero,statement 100 and ledger 100,0,public synthetic exercise
+namnar,residual-positive,statement 110 and ledger 100,+10,public synthetic exercise
+namnar,residual-unknown,statement missing and ledger 100,unknown,public synthetic exercise
+reviewer-web,corrected-click,one click selects Corrected,first JSON corrected/1,public synthetic exercise
+reviewer-web,conflict-control,one click selects Conflict,first JSON conflict/1,public synthetic exercise

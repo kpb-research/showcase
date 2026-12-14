@@ -1,0 +1,19 @@
+# PoC-1 · Buying decisions
+
+**Decision rule:** A correction to one offer must not mutate the other offer or revive a stale revision.
+
+## What was observed privately
+
+A private candidate exercises offer corrections and export after restart. The current candidate is not claimed to have passed independent review.
+
+## Public review exercise
+
+Synthetic illustration: case BUY-01 has offer A at 850 and offer B at 550. Update B to 530, save as revision 2, reopen, download once.
+
+**Expected:** BUY-01 revision 2: A=850, B=530. The saved choice and the downloaded revision agree.
+
+**Negative control:** Reopen revision 1 without making an edit; it must still show B=550.
+
+**Evidence to inspect:** The first export, both offer IDs and prices, and the revision number.
+
+The public exercise is a sanitized review specification, not a recording, live demo, original test oracle, or rerun of the private build. Constructed values are not customer, applicant or broker data.

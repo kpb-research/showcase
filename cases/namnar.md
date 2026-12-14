@@ -1,0 +1,19 @@
+# NamNar · Financial reconciliation
+
+**Decision rule:** Zero, a discrepancy and unknown require different conclusions.
+
+## What was observed privately
+
+A separate private synthetic reference run exercises all three outcomes. It is not acceptance of the product integration.
+
+## Public review exercise
+
+Use three constructed records: statement/ledger balances of 100/100, 110/100 and missing/100; use the same account and cutoff for valid comparisons.
+
+**Expected:** Residuals are 0, +10 and unknown respectively, using statement minus ledger. A missing input is not imputed as zero.
+
+**Negative control:** Change one account or cutoff so records no longer match. Do not calculate a residual across mismatched scopes.
+
+**Evidence to inspect:** The actual report rows, including account alias, cutoff, residual and status.
+
+The public exercise is a sanitized review specification, not a recording, live demo, original test oracle, or rerun of the private build. Constructed values are not customer, applicant or broker data.

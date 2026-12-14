@@ -1,2 +1,19 @@
-# showcase
-Selected AI work samples, evidence summaries, and synthetic review exercises by Kukuh Pujo Basuki.
+# Kukuh Pujo Basuki | AI systems that finish the job
+
+I design and evaluate AI workflows around one question: **does the final artifact reflect the user's actual decision, even after a correction or restart?** I separate my decision about what the system should do from the evidence of what it did.
+
+**Start with [Outcome OS](cases/outcome-os.md)** for an independently checked historical example: a question did not approve a price, and an explicit approval was reflected in the downloadable result. Then read [Reviewer Web](cases/reviewer-web.md) for the opposite kind of result: the interface looked right but the first download contained the wrong case.
+
+## Seven work samples
+
+- [Outcome OS](cases/outcome-os.md): A request for information is not approval to apply a price.
+- [PoC-1 · Buying decisions](cases/poc-1.md): A correction to one offer must not mutate the other offer or revive a stale revision.
+- [PoC-2 · Credit preparation](cases/poc-2.md): A dossier is not ready if persistence failed.
+- [PoC-3 · SME financing preparation](cases/poc-3.md): A reserve is not proof of funding in the required period, and cash on hand is not legal permission to use it.
+- [PoC-5 · Trading evidence review](cases/poc-5.md): Keep corroboration, conflict and missing evidence distinct.
+- [NamNar · Financial reconciliation](cases/namnar.md): Zero, a discrepancy and unknown require different conclusions.
+- [Reviewer Web](cases/reviewer-web.md): A selected case and the first downloaded file must match.
+
+[How to review these samples](REVIEW.md) · [Synthetic comparison vectors](synthetic-vectors.csv)
+
+These are evidence summaries and review exercises, not live product access. Private source, revision history, source records, and internal links are excluded.
