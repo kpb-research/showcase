@@ -4,6 +4,8 @@ I design and evaluate AI workflows around one question: **does the final artifac
 
 **Start with [Outcome OS](cases/outcome-os.md)** for an independently checked historical example: a question did not approve a price, and an explicit approval was reflected in the downloadable result. Then read [Reviewer Web](cases/reviewer-web.md) for the opposite kind of result: the interface looked right but the first download contained the wrong case.
 
+**[Latest engineering status across all seven lanes](ENGINEERING-STATUS.md)**
+
 ## Seven work samples
 
 - [Outcome OS](cases/outcome-os.md): A request for information is not approval to apply a price.

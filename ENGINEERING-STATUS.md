@@ -1,0 +1,15 @@
+# Engineering status: seven lanes
+
+Snapshot: 14 December 2026, 19:00 WIB (12:00 UTC). This is a dated summary of the latest checkpoint reviewed for each lane, not a live feed, public build, or release announcement. The linked work samples illustrate the behavior under review; they do not certify the current candidates.
+
+| Lane | Latest engineering checkpoint | What still needs to be shown |
+| --- | --- | --- |
+| [Outcome OS](cases/outcome-os.md) | The main implementation reported a locally frozen candidate with the dialogue regression corrected and ten groups of local checks passing. The separate recovery implementation reached a recoverable checkpoint, not a final package. | Read back the main package, independently verify the approval and final editable artifact, and finish the recovery implementation. The two implementations are not integrated. |
+| [PoC-1 · Buying decisions](cases/poc-1.md) | The current candidate is stored in Git as a private draft. The next revision has not been confirmed as complete. | Independently verify that a correction changes only the intended offer and that the first export uses the correct revision. |
+| [PoC-2 · Credit preparation](cases/poc-2.md) | A private, packaged candidate has independent local synthetic-check evidence. No completed successor was observed at this checkpoint. | Verify on the intended host that a dossier is marked ready only after it has been saved and can be reopened. Native operation is not established by local checks. |
+| [PoC-3 · SME financing preparation](cases/poc-3.md) | A privately packaged candidate has producer-run synthetic evidence across browser and tool interfaces. | Verify the native workflow on the intended host. The review must keep funding period, legal permission, and sufficient available funds separate. The gated native check has not run. |
+| [PoC-5 · Trading evidence review](cases/poc-5.md) | The latest synthetic research checkpoint is documented, but the work in progress is not committed as a final candidate. | Finish recovery verification and confirm that an amended fact reopens only the affected decision. No activation or release is claimed. |
+| [NamNar · Financial reconciliation](cases/namnar.md) | A new supporting evidence package was received and checked separately from the retained reconciliation engine. It was not integrated. | Validate the retained engine on its original host. Supporting synthetic evidence is not a substitute for the formal application checks. |
+| [Reviewer Web](cases/reviewer-web.md) | Site A has a newer private portfolio revision; delivery remains on hold. Site B has a newer candidate in a private Git draft; no new independent verdict was observed. | Verify Site A delivery separately. For Site B, verify that the first evidence download matches the selected case and revision. The older failure is not a verdict on the current candidate. |
+
+Private source code, work-in-progress branches, source records, and internal links are not included. Next checks are evidence requirements, not claims of acceptance.
