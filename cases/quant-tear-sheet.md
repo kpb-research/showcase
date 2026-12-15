@@ -1,4 +1,4 @@
-# NamNar · Financial reconciliation
+# Quant Tear Sheet · Financial reconciliation
 
 **Decision rule:** Zero, a discrepancy and unknown require different conclusions.
 

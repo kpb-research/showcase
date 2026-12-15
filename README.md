@@ -31,7 +31,7 @@ The seven workstreams are portfolio lanes, not a count of GitHub Projects boards
 - [PoC-2 · Credit preparation](cases/poc-2.md): A dossier is not ready if persistence failed.
 - [PoC-3 · SME financing preparation](cases/poc-3.md): A reserve is not proof of funding in the required period, and cash on hand is not legal permission to use it.
 - [PoC-5 · Trading evidence review](cases/poc-5.md): Keep corroboration, conflict and missing evidence distinct.
-- **Quant Tear Sheet · Financial reconciliation:** Zero, a discrepancy and unknown require different conclusions.
+- [Quant Tear Sheet · Financial reconciliation](cases/quant-tear-sheet.md): Zero, a discrepancy and unknown require different conclusions.
 - [Reviewer Web](cases/reviewer-web.md): A selected case and the first downloaded file must match.
 
 [How to review these samples](REVIEW.md) · [Synthetic comparison vectors](synthetic-vectors.csv)

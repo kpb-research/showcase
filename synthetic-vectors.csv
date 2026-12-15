@@ -9,8 +9,8 @@ poc-3,period-specific,May reserve 70 and need 60; June reserve 40 and need 90,Ma
 poc-3,rights-control,inspection only,no pledge right inferred,public synthetic exercise
 poc-5,fee-discrepancy,statement 11 and ledger 10,conflict +1,public synthetic exercise
 poc-5,absent-statement,missing statement and available ledger,unknown,public synthetic exercise
-namnar,residual-zero,statement 100 and ledger 100,0,public synthetic exercise
-namnar,residual-positive,statement 110 and ledger 100,+10,public synthetic exercise
-namnar,residual-unknown,statement missing and ledger 100,unknown,public synthetic exercise
+quant-tear-sheet,residual-zero,statement 100 and ledger 100,0,public synthetic exercise
+quant-tear-sheet,residual-positive,statement 110 and ledger 100,+10,public synthetic exercise
+quant-tear-sheet,residual-unknown,statement missing and ledger 100,unknown,public synthetic exercise
 reviewer-web,corrected-click,one click selects Corrected,first JSON corrected/1,public synthetic exercise
 reviewer-web,conflict-control,one click selects Conflict,first JSON conflict/1,public synthetic exercise
