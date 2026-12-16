@@ -8,15 +8,17 @@ I design and evaluate AI workflows around one question: **does the final artifac
 
 ## Engineering contribution in numbers
 
-Snapshot: **15 December 2026, 15:18 WIB**, before this update. These are repository activity counts, not a count of people, finished products, or accepted releases.
+Snapshot: **16 December 2026, 11:09 WIB**, before this README update. These are repository activity counts, not counts of people, released products, or accepted results.
 
 | Measure | Observed |
 | --- | ---: |
 | Portfolio workstreams | **7** |
 | GitHub repositories in scope | **10** (9 private work repositories, 1 public Showcase) |
 | Pull requests | **35** (all open drafts; 0 merged) |
-| Pull requests opened in the preceding 7 days | **14** |
-| Commits visible on default branches | **11** |
+| Pull requests opened in the preceding 7 days | **13** |
+| Draft PRs with one commit | **23** |
+| Draft PRs changing one file | **17** |
+| Commits visible on default branches | **13** |
 | Commit entries across draft PRs | **69** (can include repeats across PRs) |
 | GitHub issues | **1** (PRs excluded) |
 
