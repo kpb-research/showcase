@@ -8,7 +8,7 @@ I design and evaluate AI workflows around one question: **does the final artifac
 
 ## Engineering contribution in numbers
 
-Snapshot: **16 December 2026, 11:09 WIB**, before this README update. These are repository activity counts, not counts of people, released products, or accepted results.
+Snapshot: **16 December 2026, 11:09 WIB**, before this README update. These are repository activity counts, not counts of released products or accepted results.
 
 | Measure | Observed |
 | --- | ---: |
@@ -24,17 +24,11 @@ Snapshot: **16 December 2026, 11:09 WIB**, before this README update. These are 
 
 The seven workstreams are portfolio lanes, not a count of GitHub Projects boards. Commits that exist only in local workspaces or private recovery packages are not counted. Commit entries across PRs are not unique commits and should not be added to the default-branch count.
 
-**My contribution:** I defined the user outcomes and acceptance criteria, corrected interpretations that changed those outcomes, and required checks against the files users actually receive. Examples include requiring fresh approval after a material correction, refusing to mark an unsaved dossier ready, and checking that the first download matches the selected revision. I directed the work with AI-assisted implementation and testing; the figures do not represent a team of human contributors.
+**My contribution:** I defined the user outcomes and acceptance criteria, corrected interpretations that changed those outcomes, and required checks against the files users actually receive. Examples include requiring fresh approval after a material correction, refusing to mark an unsaved dossier ready, and checking that the first download matches the selected revision. I directed the work with AI-assisted implementation and testing.
 
 ## AI-assisted usage
 
-| Scope | Period | Tokens shown |
-| --- | --- | ---: |
-| 12 of 14 profiles with weekly totals listed | 7–13 December 2026 (profile calendar week) | **3.25 billion** |
-| 14 profiles operated by one person | Lifetime figures displayed on 16 December 2026, summed across profiles | **About 15.1 billion** |
-| One profile included in the lifetime sum above | Lifetime as displayed on 16 December 2026 | **6.1 billion** |
-
-The weekly figure sums the profile totals listed for that period in a private recap. Profiles without a weekly total are excluded, not counted as zero. Profile sums are not counts of unique tokens: some profile histories may overlap, and cache treatment is not specified. The lifetime figures and weekly figure cover different periods and should not be added together. Token volume describes usage, not engineering quality or shipped work.
+**About 15.1 billion lifetime tokens** (sum of reported totals as of 16 December 2026; not deduplicated).
 
 ## Seven work samples
 
