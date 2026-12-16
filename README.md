@@ -30,9 +30,10 @@ The seven workstreams are portfolio lanes, not a count of GitHub Projects boards
 
 | Scope | Period | Tokens shown |
 | --- | --- | ---: |
+| 12 of 14 profiles with weekly totals listed | 7–13 December 2026 (profile calendar week) | **3.25 billion** |
 | One ChatGPT profile | Lifetime as displayed on 16 December 2026 | **6.1 billion** |
 
-This is a profile snapshot, not a verified total across accounts or workspaces. Cache treatment is not specified in the snapshot. There is no verified cross-seat weekly total to report. Token volume describes usage, not engineering quality or shipped work.
+The weekly figure sums the profile totals listed for that period in a private recap. Profiles without a weekly total are excluded, not counted as zero. The sum is not deduplicated across profiles; cache treatment is not specified. The lifetime snapshot is a separate measure and should not be added to the weekly figure. Token volume describes usage, not engineering quality or shipped work.
 
 ## Seven work samples
 
