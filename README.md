@@ -26,6 +26,14 @@ The seven workstreams are portfolio lanes, not a count of GitHub Projects boards
 
 **My contribution:** I defined the user outcomes and acceptance criteria, corrected interpretations that changed those outcomes, and required checks against the files users actually receive. Examples include requiring fresh approval after a material correction, refusing to mark an unsaved dossier ready, and checking that the first download matches the selected revision. I directed the work with AI-assisted implementation and testing; the figures do not represent a team of human contributors.
 
+## AI-assisted usage
+
+| Scope | Period | Tokens shown |
+| --- | --- | ---: |
+| One ChatGPT profile | Lifetime as displayed on 16 December 2026 | **6.1 billion** |
+
+This is a profile snapshot, not a verified total across accounts or workspaces. Cache treatment is not specified in the snapshot. There is no verified cross-seat weekly total to report. Token volume describes usage, not engineering quality or shipped work.
+
 ## Seven work samples
 
 - [Outcome OS](cases/outcome-os.md): A request for information is not approval to apply a price.
