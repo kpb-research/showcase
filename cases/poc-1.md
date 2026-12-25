@@ -14,7 +14,9 @@ A later local independent synthetic check raised the minimum requirement for one
 
 [Buyer constraint source review](https://github.com/kpb-research/buyer-constraints-reviewer) contains six unmodified implementation files and twelve fresh synthetic controls. A fresh public clone reproduced all twelve checks without external dependencies. This is a deterministic source slice, not the full browser application or the earlier independent receiver oracle. [Public provenance draft PR](https://github.com/kpb-research/buyer-constraints-reviewer/pull/1) traces owner intent, changes, code and reproduction.
 
-[Try the executable reviewer exercise (draft PR #2)](https://github.com/kpb-research/buyer-constraints-reviewer/pull/2): a new local Python interface calls the unchanged source guards on editable buyer words and typed proposals. It shows an offer-local correction, rejected cross-offer changes, seller attribution, and contradictory values. 17 test methods passed, including an actual HTTP round trip; browser presentation verification remains open.
+[Try the executable reviewer exercise (draft PR #2)](https://github.com/kpb-research/buyer-constraints-reviewer/pull/2): a new local Python interface calls the unchanged source guards on editable buyer words and typed proposals. It shows an offer-local correction, rejected cross-offer changes, seller attribution, and contradictory values. 17 test methods passed, including an actual HTTP round trip. [GitHub Actions](https://github.com/kpb-research/buyer-constraints-reviewer/actions/runs/51866001873) also passed real Chromium interactions at desktop and mobile widths, including fresh input and no external requests.
+
+[Evidence-boundary source review (draft PR #3)](https://github.com/kpb-research/buyer-constraints-reviewer/pull/3) adds three unchanged source files and eleven new synthetic controls: explicit buyer policy, exact delivered-cost parsing with missing charges kept unknown, and revision-linked compact output. 23/23 test methods passed on this branch. This is a bounded source review, not full product admission or a universal privacy guarantee.
 
 ## Additional review specification
 
@@ -26,4 +28,4 @@ Synthetic illustration: case BUY-01 has offer A at 850 and offer B at 550. Updat
 
 **Evidence to inspect:** The first export, both offer IDs and prices, and the revision number.
 
-The public exercise is a sanitized review specification, not a recording, live demo, original test oracle, or rerun of the private build. Constructed values are not customer, applicant or broker data.
+This additional specification is illustrative, not a recording, original test oracle, or rerun of the private build. Constructed values are not customer, applicant or broker data.
