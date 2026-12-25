@@ -6,6 +6,10 @@
 
 A separate private synthetic reference run exercises all three outcomes. It is not acceptance of the product integration.
 
+## 26 December 2026 · Scoped engineering update
+
+A separate local saved-review source slice demonstrates the distinction between unresolved and confirmed reconciliation without changing booked trade P&L. A packaging smoke check regenerated five saved synthetic HTML views exactly and rejected invalid input chains. This is not full broker ingestion, an independently accepted native integration, an investment return or a validated trading edge.
+
 ## Public review exercise
 
 Use three constructed records: statement/ledger balances of 100/100, 110/100 and missing/100; use the same account and cutoff for valid comparisons.
