@@ -6,6 +6,10 @@
 
 A private candidate exercises offer corrections and export after restart. The current candidate is not claimed to have passed independent review.
 
+## 26 December 2026 · Scoped engineering update
+
+A later local independent synthetic check raised the minimum requirement for one offer and moved the next verification step to the other without changing its requirement. Recovery preserved the saved revision chain with a replacement key; uninterrupted original-key continuity and a hosted buyer journey remain unverified. This is decision preparation, not purchase approval or a verified claim about real savings.
+
 ## Public review exercise
 
 Synthetic illustration: case BUY-01 has offer A at 850 and offer B at 550. Update B to 530, save as revision 2, reopen, download once.
