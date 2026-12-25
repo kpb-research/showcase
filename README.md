@@ -28,9 +28,9 @@ The seven workstreams are portfolio lanes, not a count of GitHub Projects boards
 
 ## AI-assisted usage
 
-**Approximately 25 billion tokens of recorded AI activity, including an estimated 21 billion Work/Codex tokens. Astra accounted for 94% of token usage in the measured model-attributed sample.**
+**Approximately 26.1 billion reported lifetime Work/Codex profile tokens. Astra accounted for 94% of token usage in the measured model-attributed sample.**
 
-December 26, 2026 reconciliation of dated usage snapshots; not a synchronized meter, new-reasoning token count, or paid bill. Earlier December 16 snapshot: about 15.1 billion reported tokens, not deduplicated.
+Latest available profile snapshots through 26 December 2026, combined displayed totals, not deduplicated. A separate conservative reconciliation estimates around 21 billion Work/Codex tokens.
 
 ## Seven work samples
 
