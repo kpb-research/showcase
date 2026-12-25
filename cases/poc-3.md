@@ -6,6 +6,10 @@
 
 Private local synthetic work exercises this distinction and exported dossiers. Live private review and lender validation are not established.
 
+## 26 December 2026 · Scoped engineering update
+
+Private local review of a fictional order showed that changing when the customer's payment clears can reverse a conditional production decision, even when closing cash is unchanged. The other recorded facts remained unchanged. The favourable decision depends on payment clearing before the debit and on permitted use of funds. This is applicant-side preparation, not a credit approval, live lender integration or human acceptance.
+
 ## Public review exercise
 
 Fictional worksheet (units): May need 60 / eligible reserve 70; June need 90 / eligible reserve 40. Inspecting collateral does not grant a right to pledge it.
