@@ -6,25 +6,30 @@ I design and evaluate AI workflows around one question: **does the final artifac
 
 **[Latest engineering status across all seven lanes](ENGINEERING-STATUS.md)** · **[Receipt-driven engineering workflow](WORKFLOW.md)**
 
-## Engineering contribution in numbers (historical snapshot)
+## Engineering contribution in numbers
 
-Snapshot: **16 December 2026, 11:09 WIB**, before this README update. These are repository activity counts, not counts of released products or accepted results.
+**70 open draft pull requests** across the portfolio, including a public reviewer-release plan; none merged in the observed inventory (26 December 2026). These are proposed changes, not 70 released products.
 
-| Measure | Observed |
+| Evidence of work | Observed |
 | --- | ---: |
-| Portfolio workstreams | **7** |
-| GitHub repositories in scope | **10** (9 private work repositories, 1 public Showcase) |
-| Pull requests | **35** (all open drafts; 0 merged) |
-| Pull requests opened in the preceding 7 days | **13** |
-| Draft PRs with one commit | **23** |
-| Draft PRs changing one file | **17** |
-| Commits visible on default branches | **13** |
-| Commit entries across draft PRs | **69** (can include repeats across PRs) |
-| GitHub issues | **1** (PRs excluded) |
+| Unique commit SHAs recovered (24 December audit, partial history) | **706** |
+| Local commits with inspected diffs in that audit | **630** |
+| Source-line additions in recovered history | **207,175** |
+| Test-line additions in recovered history | **54,487** |
+| Nonblank product source in selected frozen snapshots | **107,727** |
+| Nonblank test lines in the same snapshots | **37,729** |
+| Nonblank Markdown documentation in the same snapshots | **2,933** |
+| Snapshot footprint (source, tests, Markdown) | **148,389** |
+| Dashboard-reported generated LOC (partial, separate metric) | **10,043** |
+| Work/Codex runs in a measured 29-day period | **3,652** |
+| Astra runs within that period | **1,008** |
+| Turns in an earlier nine-profile engineering sample (partial) | **2,017** |
 
-The seven workstreams are portfolio lanes, not a count of GitHub Projects boards. Commits that exist only in local workspaces or private recovery packages are not counted. Commit entries across PRs are not unique commits and should not be added to the default-branch count.
+The code counts describe AI-assisted repositories and inspected historical additions, not lines personally typed by me or an exhaustive current code count. The snapshots exclude generated dependencies and overlapping donor implementations. Run and turn populations differ and must not be added. The December 16 inventory recorded 35 drafts; the live 26 December inventory supersedes it.
 
-**My contribution:** I defined the user outcomes and acceptance criteria, corrected interpretations that changed those outcomes, and required checks against the files users actually receive. Examples include requiring fresh approval after a material correction, refusing to mark an unsaved dossier ready, and checking that the first download matches the selected revision. I directed the work with AI-assisted implementation and testing.
+**My contribution:** I defined user outcomes and acceptance gates, corrected interpretations that changed those outcomes, and required verification against the files users actually receive. AI coding agents performed implementation and testing under this steering.
+
+**Public release tracking:** [Runnable reviewer editions milestone](https://github.com/kpb-research/showcase/milestone/1) · [First implementation task](https://github.com/kpb-research/showcase/issues/1) · [Draft release-plan PR](https://github.com/kpb-research/showcase/pull/2)
 
 ## AI-assisted usage
 
