@@ -4,7 +4,7 @@
 
 ## What was observed privately
 
-A private candidate exercises offer corrections and export after restart. The current candidate is not claimed to have passed independent review.
+The earlier private candidate exercised offer corrections and export after restart. A later independent synthetic receiver verified the specific correction and recovery path described below.
 
 ## 26 December 2026 · Scoped engineering update
 
@@ -14,7 +14,9 @@ A later local independent synthetic check raised the minimum requirement for one
 
 [Buyer constraint source review](https://github.com/kpb-research/buyer-constraints-reviewer) contains six unmodified implementation files and twelve fresh synthetic controls. A fresh public clone reproduced all twelve checks without external dependencies. This is a deterministic source slice, not the full browser application or the earlier independent receiver oracle. [Public provenance draft PR](https://github.com/kpb-research/buyer-constraints-reviewer/pull/1) traces owner intent, changes, code and reproduction.
 
-## Public review exercise
+[Try the executable reviewer exercise (draft PR #2)](https://github.com/kpb-research/buyer-constraints-reviewer/pull/2): a new local Python interface calls the unchanged source guards on editable buyer words and typed proposals. It shows an offer-local correction, rejected cross-offer changes, seller attribution, and contradictory values. 17 test methods passed, including an actual HTTP round trip; browser presentation verification remains open.
+
+## Additional review specification
 
 Synthetic illustration: case BUY-01 has offer A at 850 and offer B at 550. Update B to 530, save as revision 2, reopen, download once.
 
