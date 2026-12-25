@@ -2,11 +2,11 @@
 
 I design and evaluate AI workflows around one question: **does the final artifact reflect the user's actual decision, even after a correction or restart?** I separate my decision about what the system should do from the evidence of what it did.
 
-**Start with [Outcome OS](cases/outcome-os.md)** for an independently checked historical example: a question did not approve a price, and an explicit approval was reflected in the downloadable result. Then read [Reviewer Web](cases/reviewer-web.md) for the opposite kind of result: the interface looked right but the first download contained the wrong case.
+**Start with [Outcome OS](cases/outcome-os.md)** for a scoped independent correction-and-release review, including an unresolved semantic acceptance limit. Then read [PoC-3](cases/poc-3.md) for a conditional cash-timing decision and [Reviewer Web](cases/reviewer-web.md) for an earlier failure in which a convincing interface yielded the wrong first download.
 
-**[Latest engineering status across all seven lanes](ENGINEERING-STATUS.md)**
+**[Latest engineering status across all seven lanes](ENGINEERING-STATUS.md)** · **[Receipt-driven engineering workflow](WORKFLOW.md)**
 
-## Engineering contribution in numbers
+## Engineering contribution in numbers (historical snapshot)
 
 Snapshot: **16 December 2026, 11:09 WIB**, before this README update. These are repository activity counts, not counts of released products or accepted results.
 
@@ -28,7 +28,9 @@ The seven workstreams are portfolio lanes, not a count of GitHub Projects boards
 
 ## AI-assisted usage
 
-**About 15.1 billion lifetime tokens** (sum of reported totals as of 16 December 2026; not deduplicated).
+**Approximately 25 billion tokens of recorded AI activity, including an estimated 21 billion Work/Codex tokens. Astra accounted for 94% of token usage in the measured model-attributed sample.**
+
+December 26, 2026 reconciliation of dated usage snapshots; not a synchronized meter, new-reasoning token count, or paid bill. Earlier December 16 snapshot: about 15.1 billion reported tokens, not deduplicated.
 
 ## Seven work samples
 
