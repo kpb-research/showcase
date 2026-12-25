@@ -8,7 +8,7 @@ I design and evaluate AI workflows around one question: **does the final artifac
 
 ## Engineering contribution in numbers
 
-**70 open draft pull requests** across the portfolio, including a public reviewer-release plan; none merged in the observed inventory (26 December 2026). These are proposed changes, not 70 released products.
+**71 open draft pull requests** across the portfolio, including two public review PRs; none merged in the observed inventory (26 December 2026). These are proposed changes, not 70 released products.
 
 | Evidence of work | Observed |
 | --- | ---: |
@@ -29,7 +29,7 @@ The code counts describe AI-assisted repositories and inspected historical addit
 
 **My contribution:** I defined user outcomes and acceptance gates, corrected interpretations that changed those outcomes, and required verification against the files users actually receive. AI coding agents performed implementation and testing under this steering.
 
-**Public release tracking:** [Project board](https://github.com/users/kpb-research/projects/1) · [Runnable reviewer editions milestone](https://github.com/kpb-research/showcase/milestone/1) · [First implementation task](https://github.com/kpb-research/showcase/issues/1) · [Draft release-plan PR](https://github.com/kpb-research/showcase/pull/2)
+**Public release tracking:** [Project board](https://github.com/users/kpb-research/projects/1) · [Runnable reviewer editions milestone](https://github.com/kpb-research/showcase/milestone/1) · [First implementation task](https://github.com/kpb-research/showcase/issues/1) · [Draft release-plan PR](https://github.com/kpb-research/showcase/pull/2) · [Runnable source review](https://github.com/kpb-research/buyer-constraints-reviewer) · [Source provenance PR](https://github.com/kpb-research/buyer-constraints-reviewer/pull/1)
 
 ## AI-assisted usage
 
