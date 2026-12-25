@@ -10,6 +10,10 @@ A private candidate exercises offer corrections and export after restart. The cu
 
 A later local independent synthetic check raised the minimum requirement for one offer and moved the next verification step to the other without changing its requirement. Recovery preserved the saved revision chain with a replacement key; uninterrupted original-key continuity and a hosted buyer journey remain unverified. This is decision preparation, not purchase approval or a verified claim about real savings.
 
+## Runnable public source review
+
+[Buyer constraint source review](https://github.com/kpb-research/buyer-constraints-reviewer) contains six unmodified implementation files and twelve fresh synthetic controls. A fresh public clone reproduced all twelve checks without external dependencies. This is a deterministic source slice, not the full browser application or the earlier independent receiver oracle.
+
 ## Public review exercise
 
 Synthetic illustration: case BUY-01 has offer A at 850 and offer B at 550. Update B to 530, save as revision 2, reopen, download once.
