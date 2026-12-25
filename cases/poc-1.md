@@ -12,7 +12,7 @@ A later local independent synthetic check raised the minimum requirement for one
 
 ## Runnable public source review
 
-[Buyer constraint source review](https://github.com/kpb-research/buyer-constraints-reviewer) contains six unmodified implementation files and twelve fresh synthetic controls. A fresh public clone reproduced all twelve checks without external dependencies. This is a deterministic source slice, not the full browser application or the earlier independent receiver oracle.
+[Buyer constraint source review](https://github.com/kpb-research/buyer-constraints-reviewer) contains six unmodified implementation files and twelve fresh synthetic controls. A fresh public clone reproduced all twelve checks without external dependencies. This is a deterministic source slice, not the full browser application or the earlier independent receiver oracle. [Public provenance draft PR](https://github.com/kpb-research/buyer-constraints-reviewer/pull/1) traces owner intent, changes, code and reproduction.
 
 ## Public review exercise
 
