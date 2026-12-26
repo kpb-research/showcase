@@ -2,6 +2,8 @@
 
 **Decision rule:** A correction to one offer must not mutate the other offer or revive a stale revision.
 
+The original buying question is broader than a RAM minimum: useful capability for the money, under the buyer’s actual work requirements. The engineering lineage distinguishes observed spreadsheet work from unverified performance, useful capability per cost, delivered cost from sticker price, device weight from shipping weight, and missing residual-value evidence from zero. These are documented in the [owner-origin provenance](https://github.com/kpb-research/buyer-constraints-reviewer/blob/main/PROVENANCE.md). The executable RAM exercise isolates one consequence of that product judgment: a correction must change the right offer while the other remains intact.
+
 ## What was observed privately
 
 The earlier private candidate exercised offer corrections and export after restart. A later independent synthetic receiver verified the specific correction and recovery path described below.
