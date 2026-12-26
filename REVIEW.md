@@ -3,6 +3,7 @@
 Start with one runnable exercise. Change a fact, observe the consequence, then inspect the output or replay against the stated decision rule:
 
 - [Outcome OS A](https://github.com/kpb-research/outcome-os-a-reviewer): try a delegated count correction and inspect the newly approved editable Word after restart.
+- [Applicant cash](https://github.com/kpb-research/applicant-cash-reviewer): vary the withheld fee and other obligations separately, and observe how payout and monthly affordability can disagree.
 - [Buying decisions](https://github.com/kpb-research/buyer-constraints-reviewer): change the requirement of one offer, then try a conflicting or withdrawn instruction. The other offer must remain intact.
 - [SME cash timing](https://github.com/kpb-research/sme-cash-timing-reviewer): move a receipt across the due date and see why unchanged closing cash is insufficient.
 - [Trading process](https://github.com/kpb-research/trading-process-reviewer): judge risk before revealing the simulated payoff.

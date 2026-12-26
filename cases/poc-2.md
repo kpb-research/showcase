@@ -18,7 +18,9 @@ The new synthetic exercise calls selected original calculation and source-applic
 
 ## 27 December · Public adapter refinement
 
-A fresh browser check found that clearing the fee field could be converted to a numeric zero. The next scoped change distinguishes missing input from explicit zero and keeps funding sufficiency separate from monthly affordability. Earlier server-side calculation checks remain valid within their tested inputs.
+[Merged PR #2](https://github.com/kpb-research/applicant-cash-reviewer/pull/2) repairs the cleared-field-to-zero defect, gives the fee and monthly obligations independent controls, withdraws the current assessment when inputs are edited and refuses obsolete responses. The original quote, repayment, calculation functions and source map remain unchanged.
+
+An independent Local browser receiver locked fresh inputs: a fee of Rp467,500 left a funding shortfall of Rp217,500 while monthly cash remained Rp245,000 positive. Entering confirmed zero fee changed funding to a Rp250,000 surplus without changing monthly cash. Raising recurring obligations then produced a Rp112,500 monthly gap while funding remained sufficient. Eleven browser checks, including late success/error and blank/invalid refusals, passed; the receiver was separate from the current producer in a historical session. All 18 unit tests and [GitHub Actions](https://github.com/kpb-research/applicant-cash-reviewer/actions/runs/52015245757) passed with sandboxed Chromium. The public adapter is stateless, and does not save a dossier or decide loan approval.
 
 ## Additional public review specification (not the executable slice)
 
