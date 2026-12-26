@@ -34,7 +34,8 @@ All times below are 26 December 2026, WIB (UTC+7), from GitHub merge records. Th
 | 09:13:43 | [Trading process reviewer](https://github.com/kpb-research/trading-process-reviewer/pull/1) | [14 tests and browser CI](https://github.com/kpb-research/trading-process-reviewer/actions/runs/51882430505) |
 | 09:51:25 | [Continuation receipt reviewer and Field Lab exhibit](https://github.com/kpb-research/continuation-receipt-reviewer/pull/1) | [Eight tests and exhibit CI](https://github.com/kpb-research/continuation-receipt-reviewer/actions/runs/51886496612) |
 | 09:52:17 | [Decision Studio](https://github.com/kpb-research/decision-studio-reviewer/pull/1) | [Seven Node tests and browser CI](https://github.com/kpb-research/decision-studio-reviewer/actions/runs/51886586571) |
-| 16:58:07 | [Outcome OS A source reviewer](https://github.com/kpb-research/outcome-os-a-reviewer/pull/1) | Exact-byte manifest, independent CLI/Word replay; browser and CI are separate follow-up gates. |
+| 16:58:07 | [Outcome OS A source reviewer](https://github.com/kpb-research/outcome-os-a-reviewer/pull/1) | Exact-byte manifest, independent CLI/Word replay. |
+| 22:22:03 | [Outcome OS A browser integrity successor](https://github.com/kpb-research/outcome-os-a-reviewer/pull/2) | Scoped browser and Word replay, intact boundary input, 5→4 correction actions, unchanged calculation kernel. GitHub Actions remains a separate gate. |
 
 Each item is a separate, bounded public edition. Selected original source and newly authored reviewer adapters are identified in the respective manifests. Results from private producer tests, independent receivers, public CI and human/native acceptance are distinct evidence levels.
 
