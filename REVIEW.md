@@ -1,7 +1,16 @@
 # How to review this portfolio
 
-Read a case card, then compare its decision rule, expected result and negative control. Each card separates historical evidence from a newly written public exercise. Use the CSV as a small reasoning check, not as a test log: compare the entries with the stated rule and verify the arithmetic or identity where applicable.
+Start with one runnable exercise. Change a fact, observe the consequence, then inspect the output or replay against the stated decision rule:
 
-The strongest evidence is the first file a user would actually receive, after any relevant restart or correction. A successful transport, a correct-looking UI, a passing test count or a later corrected download is not a substitute.
+- [Outcome OS A](https://github.com/kpb-research/outcome-os-a-reviewer): try a delegated count correction and inspect the newly approved editable Word after restart.
+- [Buying decisions](https://github.com/kpb-research/buyer-constraints-reviewer): change the requirement of one offer, then try a conflicting or withdrawn instruction. The other offer must remain intact.
+- [SME cash timing](https://github.com/kpb-research/sme-cash-timing-reviewer): move a receipt across the due date and see why unchanged closing cash is insufficient.
+- [Trading process](https://github.com/kpb-research/trading-process-reviewer): judge risk before revealing the simulated payoff.
 
-An independent finding applies only to the build and environment actually reviewed. A later prototype, private bundle or draft is not a release. This repository contains no deployable application or verified assertion of product-wide acceptance.
+[The full case index](README.md#seven-work-samples) explains each product question; the [integrated portfolio reviewer](https://github.com/kpb-research/portfolio-reviewer) preserves an earlier reproducible set of pinned journeys. Prefer the current standalone editions for later repairs.
+
+Read each case card's decision rule, expected result and negative control. The [CSV](synthetic-vectors.csv) is a small reasoning check, not a test log.
+
+The strongest evidence is the actual first file or result a user receives after the relevant correction or restart. Check its revision and material contents. A successful transport, plausible UI or passing test count cannot replace that check.
+
+An independent finding applies to the build and environment reviewed. The linked source editions are runnable, scoped exercises; complete applications, production deployment and product-wide acceptance are separate evidence levels.
