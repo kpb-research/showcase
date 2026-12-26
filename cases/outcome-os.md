@@ -10,7 +10,13 @@ Historical independent synthetic check on an earlier build (AO-08): a question l
 
 A later independent synthetic local receiver verified that a delegated correction changed the calculation, preserved unrelated owner edits, invalidated stale approval and produced the correct first editable Word file after restart. Earlier live-model trials produced useful proposals but revealed limitations in the application's validation contract. A deliberately incomplete owner declaration could still be approved; the application does not independently establish semantic completeness. General professional competence, native multiplayer, native Word and human acceptance remain unverified.
 
-## Public review exercise
+## Runnable reviewer edition: 26 December 2026
+
+[Open the source reviewer](https://github.com/kpb-research/outcome-os-a-reviewer) and run `node replay.cjs` using Node.js 24. The exercise uses selected authentic capacity, authority, revision and editable Word code with a clearly marked adapter and fictional print-studio inputs. An unsupported or ambiguous count stays unresolved until corrected; a contributor correction supersedes the earlier approval. A new process checks the exact first reapproved DOCX. Change input at the command line to exercise a different decision.
+
+RX10 and RX11 found material approval failures. The final successor's producer matrix held all 1,620 malformed variants; RX12 independently reported PASS_SCOPED on 914 variants of one scenario (157 valid, 757 incomplete). These are related variants, not 914 independent professional tasks. Explicit same-unit grammar limits coverage; missing real-world obligations can remain undetected. Browser acceptance of the public adaptation and CI remain unverified/not configured respectively; native multiplayer, human and professional acceptance remain on hold.
+
+## Earlier public review exercise
 
 Open a synthetic draft with the price unset. Ask what the price is; close and reopen the draft. Then enter and approve a price explicitly.
 

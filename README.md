@@ -2,13 +2,13 @@
 
 I design and evaluate AI workflows around one question: **does the final artifact reflect the user's actual decision, even after a correction or restart?** I separate my decision about what the system should do from the evidence of what it did.
 
-**Start with [Outcome OS](cases/outcome-os.md)** for a scoped independent correction-and-release review, including an unresolved semantic acceptance limit. Then read [PoC-3](cases/poc-3.md) for a conditional cash-timing decision and [Reviewer Web](cases/reviewer-web.md) for an earlier failure in which a convincing interface yielded the wrong first download.
+**Start with [Outcome OS](cases/outcome-os.md)** and its [runnable source reviewer](https://github.com/kpb-research/outcome-os-a-reviewer) for a scoped correction, approval and editable Word journey, including its semantic acceptance limits. Then read [PoC-3](cases/poc-3.md) for a conditional cash-timing decision and [Reviewer Web](cases/reviewer-web.md) for an earlier failure in which a convincing interface yielded the wrong first download.
 
 **[Latest engineering status across all seven lanes](ENGINEERING-STATUS.md)** · **[Receipt-driven engineering workflow](WORKFLOW.md)**
 
 ## Engineering contribution in numbers
 
-**71 open draft pull requests** in the earlier 26 December 2026 inventory, including two public review PRs. Subsequent public release work has independently verified and merged three PoC-1 reviewer PRs, one PoC-2 reviewer PR, one PoC-3 reviewer PR, one PoC-5 reviewer PR, and two supporting reviewer PRs (eight total). The earlier inventory is a dated snapshot, not a current open-PR total or count of released products.
+**71 open draft pull requests** in the earlier 26 December 2026 inventory, including two public review PRs. Subsequent public release work has independently verified and merged three PoC-1 reviewer PRs, one PoC-2 reviewer PR, one PoC-3 reviewer PR, one PoC-5 reviewer PR, two supporting reviewer PRs, and one Outcome OS reviewer PR (nine total). The earlier inventory is a dated snapshot, not a current open-PR total or count of released products.
 
 | Evidence of work | Observed |
 | --- | ---: |
@@ -29,7 +29,7 @@ The code counts describe AI-assisted repositories and inspected historical addit
 
 **My contribution:** I defined user outcomes and acceptance gates, corrected interpretations that changed those outcomes, and required verification against the files users actually receive. AI coding agents performed implementation and testing under this steering.
 
-**Public release tracking:** [Project board](https://github.com/users/kpb-research/projects/1) · [Runnable reviewer editions milestone](https://github.com/kpb-research/showcase/milestone/1) · [First implementation task](https://github.com/kpb-research/showcase/issues/1) · [Draft release-plan PR](https://github.com/kpb-research/showcase/pull/2) · [Buying decisions reviewer](https://github.com/kpb-research/buyer-constraints-reviewer) · [Applicant cash reviewer](https://github.com/kpb-research/applicant-cash-reviewer) · [SME cash timing reviewer](https://github.com/kpb-research/sme-cash-timing-reviewer) · [Trading process reviewer](https://github.com/kpb-research/trading-process-reviewer) · [Decision Studio](https://github.com/kpb-research/decision-studio-reviewer) · [Continuation receipt reviewer](https://github.com/kpb-research/continuation-receipt-reviewer)
+**Public release tracking:** [Project board](https://github.com/users/kpb-research/projects/1) · [Runnable reviewer editions milestone](https://github.com/kpb-research/showcase/milestone/1) · [First implementation task](https://github.com/kpb-research/showcase/issues/1) · [Draft release-plan PR](https://github.com/kpb-research/showcase/pull/2) · [Outcome OS reviewer](https://github.com/kpb-research/outcome-os-a-reviewer) · [Buying decisions reviewer](https://github.com/kpb-research/buyer-constraints-reviewer) · [Applicant cash reviewer](https://github.com/kpb-research/applicant-cash-reviewer) · [SME cash timing reviewer](https://github.com/kpb-research/sme-cash-timing-reviewer) · [Trading process reviewer](https://github.com/kpb-research/trading-process-reviewer) · [Decision Studio](https://github.com/kpb-research/decision-studio-reviewer) · [Continuation receipt reviewer](https://github.com/kpb-research/continuation-receipt-reviewer)
 
 ## AI-assisted usage
 
@@ -49,4 +49,4 @@ Latest available profile snapshots through 26 December 2026, combined displayed 
 
 [How to review these samples](REVIEW.md) · [Synthetic comparison vectors](synthetic-vectors.csv)
 
-These are evidence summaries and review exercises, including bounded executable source editions for PoC-1, PoC-2, PoC-3 and PoC-5 plus two supporting reviewer editions, not live access to the full products. Protected source, original private history, source records and internal links are excluded.
+These are evidence summaries and review exercises, including bounded executable source editions for Outcome OS, PoC-1, PoC-2, PoC-3 and PoC-5 plus two supporting reviewer editions, not live access to the full products. Protected source, original private history, source records and internal links are excluded.
