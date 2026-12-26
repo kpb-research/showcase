@@ -10,7 +10,11 @@ An earlier independent test found that a click on Corrected could yield a first 
 
 The later private site candidate has a local engineering checkpoint, not a verified recipient journey. A prior wrong first export remains useful evidence of why a selected case must match the downloaded artifact. The current candidate is not certified by the older result. No live product access is claimed; the public exercises on this page remain separately constructed.
 
-## Public review exercise
+## Runnable source sample from an earlier Web A checkpoint
+
+[Decision Studio](https://github.com/kpb-research/decision-studio-reviewer) provides an independent local browser exercise for expected value and revision integrity, not the latest private front door. It contains seven unchanged original source files, a narrowly adapted standalone page, seven Node tests, and desktop/mobile Chromium checks for the first HTML/JSON download, reload, reopen, tampered evidence and incomplete inputs. The fictional baseline is $48 vs $74; 73% vs 74% changes the decision. It does not resolve the original Reviewer Web wrong-case counterexample or establish hosted recipient access.
+
+## Earlier public review exercise (specification only)
 
 Start on a synthetic Conflict case. Select Corrected once while an unrelated response is finishing, then download once. Repeat with the response arriving in the opposite order.
 

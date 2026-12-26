@@ -17,3 +17,7 @@ Three Sky Dive-assisted operator trials on December 26 reached their intended lo
 Stable context and focused receipts may also reduce costly repeated source discovery. A recorded receiver run reported 98.3% input cache reuse. A separate measured sample of nine execution profiles reported 97.2% weighted input cache reuse. Neither figure is a portfolio-wide current cache ratio, and the causal savings from the receipt workflow have not been isolated in a controlled experiment.
 
 The goal is useful, verifiable work per unit of time and compute, not artificially increasing token, commit or task counts. Private source records, account details and test oracles remain excluded.
+
+## Runnable supporting evidence
+
+[Continuation receipt reviewer](https://github.com/kpb-research/continuation-receipt-reviewer) publishes the original offline proposal helper and seven original unit tests, a fictional lane index, one fresh-process CLI test covering replay and rejection controls, and the static AI Field Lab exhibit. The helper checks a receipt predecessor and exact candidate IDs, rejects changed duplicate receipts, and prevents a review-stage proposal from naming a different candidate. It does not dispatch agents, authenticate evidence, inspect actual Git objects, persist state or establish native collaboration. The Field Lab appendix uses illustrative examples and has no measured telemetry or external resources.
