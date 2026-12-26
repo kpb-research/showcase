@@ -1,12 +1,12 @@
 # Engineering status: seven lanes
 
-Snapshot: **26 December 2026 WIB**. These are scoped private evidence checkpoints summarized for public review, not a live feed, a release announcement or a product-wide acceptance claim.
+Snapshot: **26 December 2026 WIB**. These are scoped evidence checkpoints and public reviewer releases, not a live feed or product-wide acceptance claim.
 
 | Lane | Latest reviewed evidence | Remaining scope |
 | --- | --- | --- |
 | [Outcome OS](cases/outcome-os.md) | Local independent receiver demonstrated delegated correction, stale approval retirement, preserved edit and first Word export after restart. | False owner declarations can still be accepted; professional, native and human acceptance unproven. Prior live failures retained. |
-| [PoC-1 · Buying decisions](cases/poc-1.md) | Independent local synthetic review showed a change to one requirement moved the next evidence check, with restart recovery. | Replacement key used during recovery; original-key continuity, hosted buyer journey and human acceptance unproven. |
-| [PoC-2 · Credit preparation](cases/poc-2.md) | A corrected deduction changed short-term cash sufficiency, with saved versions preserved during local independent review. | Native operation, actual applicant or lender acceptance and full distribution not established. |
+| [PoC-1 · Buying decisions](cases/poc-1.md) | Independent local synthetic review showed a change to one requirement moved the next evidence check, with restart recovery. A [public source edition](https://github.com/kpb-research/buyer-constraints-reviewer) has nine original files, a reviewer adapter and 28 passing checks. | Replacement key used during recovery; original-key continuity, hosted buyer journey and human acceptance unproven. |
+| [PoC-2 · Credit preparation](cases/poc-2.md) | A corrected deduction changed short-term cash sufficiency, with saved versions preserved during local independent review. A [public source edition](https://github.com/kpb-research/applicant-cash-reviewer) exposes selected original calculation functions, a synthetic executable exercise and 12 passing checks. | Native operation, actual applicant or lender acceptance and full distribution not established. |
 | [PoC-3 · SME financing preparation](cases/poc-3.md) | Local synthetic review showed that a payment cutoff could change the conditional production plan despite unchanged closing cash. | Payment order and permitted use of funds remain conditions; lender and human acceptance unproven. |
 | [PoC-5 · Trading evidence review](cases/poc-5.md) | Frozen local synthetic inspector separated available evidence, risk usage and later outcomes. | Post-lock technical inspection only; no real execution or trading edge. |
 | [Quant Tear Sheet · Financial reconciliation](cases/quant-tear-sheet.md) | Local saved-review source slice reproduced five synthetic HTML views; invalid chains rejected. | Not a full broker-ingestion engine or independent native acceptance. |
@@ -14,7 +14,7 @@ Snapshot: **26 December 2026 WIB**. These are scoped private evidence checkpoint
 
 [Receipt-driven workflow and bounded operator observations](WORKFLOW.md)
 
-The public exercise in each case is separate from the historical private engineering evidence. Private source, branch history, internal links and test oracles are excluded.
+The public exercises and bounded source editions are separate from historical private engineering evidence. Protected full source, private branch history, internal links and test oracles are excluded.
 
 ---
 

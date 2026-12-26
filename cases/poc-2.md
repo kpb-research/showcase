@@ -10,7 +10,13 @@ An earlier negative case exposed a false ready state after a save failure. A lat
 
 A local independent fictional case corrected a deduction in a statement from the same applicant. The short-term cash result changed from sufficient to insufficient while scheduled repayments stayed fixed; both revisions and the revised decision were preserved after reopening. This does not decide credit eligibility, submit an application or demonstrate lender or native acceptance. Distribution of the full product remains on hold.
 
-## Public review exercise
+## Runnable public source edition
+
+[Applicant cash reviewer](https://github.com/kpb-research/applicant-cash-reviewer) · [Engineering lineage](https://github.com/kpb-research/applicant-cash-reviewer/blob/main/PROVENANCE.md) · [Merged PR #1](https://github.com/kpb-research/applicant-cash-reviewer/pull/1) · [Verified CI](https://github.com/kpb-research/applicant-cash-reviewer/actions/runs/51877348877)
+
+The new synthetic exercise calls selected original calculation and source-applicability functions. A fee changes from IDR 180,000 to 350,000: the cash result flips from a 70,000 surplus to a 100,000 shortfall, while fixed monthly payment and 450,000 monthly cash remaining do not change. Test a fee of 250,000 for the exact boundary. Two original files and four exact source-function ranges are mapped in the manifest; the stateless browser interface and controls are newly written. Twelve tests and desktop/mobile Chromium controls passed, including rejected input, no non-loopback browser requests and no viewport overflow. The exercise does not reproduce the full original durable store or grant lending approval.
+
+## Additional public review specification (not the executable slice)
 
 Use a fictional application. Complete the same preparation steps twice from separate copies of one starting state. Let the first save succeed; simulate a reported storage failure in the second.
 

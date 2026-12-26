@@ -8,7 +8,7 @@ I design and evaluate AI workflows around one question: **does the final artifac
 
 ## Engineering contribution in numbers
 
-**71 open draft pull requests** across the portfolio, including two public review PRs; none merged in the observed inventory (26 December 2026). These are proposed changes, not 70 released products.
+**71 open draft pull requests** in the earlier 26 December 2026 inventory, including two public review PRs. Subsequent public release work has independently verified and merged three PoC-1 reviewer PRs and one PoC-2 reviewer PR. The earlier inventory is a dated snapshot, not a current open-PR total or count of released products.
 
 | Evidence of work | Observed |
 | --- | ---: |
@@ -29,7 +29,7 @@ The code counts describe AI-assisted repositories and inspected historical addit
 
 **My contribution:** I defined user outcomes and acceptance gates, corrected interpretations that changed those outcomes, and required verification against the files users actually receive. AI coding agents performed implementation and testing under this steering.
 
-**Public release tracking:** [Project board](https://github.com/users/kpb-research/projects/1) · [Runnable reviewer editions milestone](https://github.com/kpb-research/showcase/milestone/1) · [First implementation task](https://github.com/kpb-research/showcase/issues/1) · [Draft release-plan PR](https://github.com/kpb-research/showcase/pull/2) · [Runnable source review](https://github.com/kpb-research/buyer-constraints-reviewer) · [Source provenance PR](https://github.com/kpb-research/buyer-constraints-reviewer/pull/1)
+**Public release tracking:** [Project board](https://github.com/users/kpb-research/projects/1) · [Runnable reviewer editions milestone](https://github.com/kpb-research/showcase/milestone/1) · [First implementation task](https://github.com/kpb-research/showcase/issues/1) · [Draft release-plan PR](https://github.com/kpb-research/showcase/pull/2) · [Buying decisions reviewer](https://github.com/kpb-research/buyer-constraints-reviewer) · [Applicant cash reviewer](https://github.com/kpb-research/applicant-cash-reviewer)
 
 ## AI-assisted usage
 
@@ -49,4 +49,4 @@ Latest available profile snapshots through 26 December 2026, combined displayed 
 
 [How to review these samples](REVIEW.md) · [Synthetic comparison vectors](synthetic-vectors.csv)
 
-These are evidence summaries and review exercises, not live product access. Private source, revision history, source records, and internal links are excluded.
+These are evidence summaries and review exercises, including bounded executable source editions for PoC-1 and PoC-2, not live access to the full products. Protected source, original private history, source records and internal links are excluded.
