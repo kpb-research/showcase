@@ -2,9 +2,11 @@
 
 I design AI-assisted products around the way people make real decisions. My background in trading and entrepreneurship informs the questions I ask: what should change when evidence changes, which facts must remain intact, and how can a person trust the final work?
 
-I set the product and domain logic, challenge assumptions, steer implementation and define acceptance tests. AI coding agents implement and test the resulting systems. **Seven runnable reviewer editions, ten merged reviewer PRs and six passing main CI workflows** now make selected parts of that engineering independently inspectable.
+I set the product and domain logic, challenge assumptions, steer implementation and define acceptance tests. AI coding agents implement and test the resulting systems. **Nine runnable reviewer repositories (eight standalone editions and one integrated harness), twelve merged reviewer PRs and six passing main CI workflows** now make selected parts of that engineering independently inspectable.
 
 ## Start here
+
+- [Integrated portfolio reviewer](https://github.com/kpb-research/portfolio-reviewer): change fictional inputs across seven pinned public exercises, download the actual output, and reopen the exact saved run. Independent audit verified 8 source trees, 35 harness tests, 81 upstream tests and 43 fresh-process reopens. Start here for a single local review journey.
 
 - [Outcome OS A](https://github.com/kpb-research/outcome-os-a-reviewer): a print run moves from 148 of 140 prints to 133 of 140 after a delegated correction. The earlier approval retires; a fresh process exports the approved editable Word handoff. Clone the reviewer and run `node replay.cjs` (Node.js 24), or try the [browser update](https://github.com/kpb-research/outcome-os-a-reviewer/pull/2) that repairs silent count truncation and reduces correction steps.
 - [Buying decisions](https://github.com/kpb-research/buyer-constraints-reviewer): change the minimum RAM from 8 to 20 GB for one offer; the other offer stays fixed. The original source guards hold mismatched targets, comparators and attribution. Try the browser exercise or inspect the [passing main CI](https://github.com/kpb-research/buyer-constraints-reviewer/actions/runs/51875971502).
@@ -28,7 +30,7 @@ The executable source editions expose authentic, selected product machinery with
 
 ## Engineering contribution in numbers
 
-**70 open draft pull requests** in the 26 December evening inventory across 18 repositories (71 in the earlier snapshot); **ten public reviewer PRs** have now merged. The seven self-published source reviews preserve real release milestones with reproducible tests and scoped receiver summaries. The original private product engineering remains a separate track.
+**70 open draft pull requests** in the 26 December evening inventory across 18 repositories (71 in the earlier snapshot); **twelve public reviewer PRs** have now merged. The nine public reviewer repositories preserve real release milestones with reproducible tests and scoped receiver summaries. The original private product engineering remains a separate track.
 
 | Evidence of work | Observed |
 | --- | ---: |
@@ -47,7 +49,7 @@ The executable source editions expose authentic, selected product machinery with
 
 The code counts describe recovered AI-assisted repositories, inspected historical additions and selected snapshots. My role is product direction, definition of success and critical steering; implementation and testing use AI coding agents. The snapshots exclude generated dependencies and overlapping donor implementations. Run and turn populations differ and must not be added. The December 16 inventory recorded 35 drafts; the live 26 December inventory supersedes it.
 
-**Public release tracking:** [Project board](https://github.com/users/kpb-research/projects/1) · [Runnable reviewer editions milestone](https://github.com/kpb-research/showcase/milestone/1) · [First implementation task](https://github.com/kpb-research/showcase/issues/1) · [Draft release-plan PR](https://github.com/kpb-research/showcase/pull/2) · [Outcome OS reviewer](https://github.com/kpb-research/outcome-os-a-reviewer) · [Buying decisions reviewer](https://github.com/kpb-research/buyer-constraints-reviewer) · [Applicant cash reviewer](https://github.com/kpb-research/applicant-cash-reviewer) · [SME cash timing reviewer](https://github.com/kpb-research/sme-cash-timing-reviewer) · [Trading process reviewer](https://github.com/kpb-research/trading-process-reviewer) · [Decision Studio](https://github.com/kpb-research/decision-studio-reviewer) · [Continuation receipt reviewer](https://github.com/kpb-research/continuation-receipt-reviewer)
+**Public release tracking:** [Project board](https://github.com/users/kpb-research/projects/1) · [Runnable reviewer editions milestone](https://github.com/kpb-research/showcase/milestone/1) · [First implementation task](https://github.com/kpb-research/showcase/issues/1) · [Draft release-plan PR](https://github.com/kpb-research/showcase/pull/2) · [Outcome OS reviewer](https://github.com/kpb-research/outcome-os-a-reviewer) · [Buying decisions reviewer](https://github.com/kpb-research/buyer-constraints-reviewer) · [Applicant cash reviewer](https://github.com/kpb-research/applicant-cash-reviewer) · [SME cash timing reviewer](https://github.com/kpb-research/sme-cash-timing-reviewer) · [Trading process reviewer](https://github.com/kpb-research/trading-process-reviewer) · [Decision Studio](https://github.com/kpb-research/decision-studio-reviewer) · [Continuation receipt reviewer](https://github.com/kpb-research/continuation-receipt-reviewer) · [Ledger reconciliation reviewer](https://github.com/kpb-research/ledger-reconciliation-reviewer) · [Integrated portfolio reviewer](https://github.com/kpb-research/portfolio-reviewer)
 
 ## AI-assisted usage
 

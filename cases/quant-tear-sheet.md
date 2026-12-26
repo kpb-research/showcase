@@ -10,9 +10,9 @@ A separate private synthetic reference run exercises all three outcomes. It is n
 
 A separate local saved-review source slice demonstrates the distinction between unresolved and confirmed reconciliation without changing booked trade P&L. A packaging smoke check regenerated five saved synthetic HTML views exactly and rejected invalid input chains. This is not full broker ingestion, an independently accepted native integration, an investment return or a validated trading edge.
 
-## New ledger reviewer candidate
+## Runnable ledger reconciliation reviewer
 
-An isolated synthetic browser candidate reports five cases separating trading P&L, external cash and balance residual, 22 tests and desktop/mobile Chromium checks. One case preserves a known trading gain despite a documented withdrawal; missing opening cash or unclassified movement leaves the reconciliation unknown. Independent release verification of the exact candidate archive is the next gate. It is separate from the full private engine.
+[Open the published ledger reviewer](https://github.com/kpb-research/ledger-reconciliation-reviewer). A fictional account earns $80 in trading while a documented $225 withdrawal lowers its balance by $145. Change the classification and reconciliation becomes UNKNOWN; a complete record with unexplained $13.37 residual is different again. The exact release passed independent 22/22 tests, three byte-identical original source blobs and deterministic rebuild, with producer desktop/mobile browser checks. It is separate from the full private engine.
 
 ## Public review exercise
 
