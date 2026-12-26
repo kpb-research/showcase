@@ -8,11 +8,13 @@ The current workflow separates three steps:
 2. **Route by task complexity.** Decompose work at meaningful boundaries. Use smaller reasoning efforts for well-defined changes and greater effort for difficult integration and ambiguity. Reuse the same checkout and relevant context where possible; avoid parallel writers.
 3. **Execute and read back.** Use an operator to select the correct project and session, dispatch once, and return a checkpoint. The controller reviews the receipt before the next increment. The receipt records observed identity, results, limitations and recovery state. Independent receivers evaluate frozen candidates when the acceptance question warrants it.
 
+In the late-stage portfolio sprint, I estimate roughly 80–90% of project-run decisions were directed through Dots, with Codex carrying out the engineering. Chat and Work were used when they added value. This is an operational estimate, separate from the measured Work/Codex profile and run totals.
+
 Different assistant conversations can act as controller and engineering reviewer. Scheduled receipt checks and a shared queue reduce copy/paste and allow handoffs between authorized environments. Responses have sometimes been delayed or absent. The queue therefore uses an explicit checkpoint and verifies delivery rather than assuming native agent-to-agent coordination.
 
 ## Bounded operator observations
 
-Three Sky Dive-assisted operator trials on December 26 reached their intended local curation or advisory outputs. Operator-reported setup through verified dispatch was approximately 19–51 seconds; the corresponding Codex turns completed in 81–88 seconds. The trials had different setup requirements and included human intervention. These are descriptive observations, not a controlled speed or reliability benchmark. A human still initiates the operator handoff; direct controller-to-Sky Dive dispatch and a fully autonomous relay are not established.
+Three Sky Dive-assisted operator trials on December 26 reached their intended local curation or advisory outputs. Operator-reported setup through verified dispatch was approximately 19–51 seconds; the corresponding Codex turns completed in 81–88 seconds. The trials had different setup requirements and included human intervention. These are descriptive observations, not a controlled speed or reliability benchmark. The owner initiated these operator handoffs. [Sky Dive and Dot adjudication protocol](SKYDIVE.md) shows the compact operator instruction, stop conditions and receipt used to keep the next step verifiable.
 
 Stable context and focused receipts may also reduce costly repeated source discovery. A recorded receiver run reported 98.3% input cache reuse. A separate measured sample of nine execution profiles reported 97.2% weighted input cache reuse. Neither figure is a portfolio-wide current cache ratio, and the causal savings from the receipt workflow have not been isolated in a controlled experiment.
 
