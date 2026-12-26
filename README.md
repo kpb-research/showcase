@@ -2,16 +2,17 @@
 
 I design AI-assisted products around the way people make real decisions. My background in trading and entrepreneurship informs the questions I ask: what should change when evidence changes, which facts must remain intact, and how can a person trust the final work?
 
-I set the product and domain logic, challenge assumptions, steer implementation and define acceptance tests. AI coding agents implement and test the resulting systems. **Ten runnable reviewer repositories (nine standalone editions and one integrated harness), thirteen merged reviewer PRs and six passing main CI workflows** now make selected parts of that engineering independently inspectable.
+I set the product and domain logic, challenge assumptions, steer implementation and define acceptance tests. AI coding agents implement and test the resulting systems. **Ten runnable reviewer repositories (nine standalone editions and one integrated harness), fourteen merged reviewer PRs and six repositories with passing CI evidence** now make selected parts of that engineering independently inspectable.
 
 ## Start here
 
 - [Outcome OS A](https://github.com/kpb-research/outcome-os-a-reviewer): a delegated correction moves a print run from 148 of 140 prints to 133 of 140. Earlier approval retires; a fresh process exports the approved editable Word. Clone and run `node replay.cjs` (Node.js 24), or try the [current browser edition](https://github.com/kpb-research/outcome-os-a-reviewer/pull/2).
+- [Buying decisions](https://github.com/kpb-research/buyer-constraints-reviewer): change the selected offer's RAM minimum and hold a conflicting or withdrawn request without changing either row. [PR #4](https://github.com/kpb-research/buyer-constraints-reviewer/pull/4) passed 31 tests and the browser CI; an independent receiver reproduced a fresh explicit-versus-tentative pair.
 - [SME cash timing](https://github.com/kpb-research/sme-cash-timing-reviewer): move a customer receipt from September 29 to October 1. A Rp1.6m funding gap appears on September 30 while closing cash remains Rp12.9m; PLAN becomes DEFER. [Runnable exercise and passing CI](https://github.com/kpb-research/sme-cash-timing-reviewer/pull/1).
 - [Reviewer front door](https://github.com/kpb-research/reviewer-front-door): correct a statement, approve and download the actual editable Word or JSON. The first-file journey dropped from three actions to two; the release was rechecked in mobile-width Chrome.
 - [Trading process](https://github.com/kpb-research/trading-process-reviewer): lock a risk judgment before revealing the payoff. Try a profitable limit breach, a loss despite a valid process, and a missing-fill case.
 
-The [integrated portfolio reviewer](https://github.com/kpb-research/portfolio-reviewer) preserves seven earlier pinned public exercises and their reproducible evidence (8 source trees, 35 harness tests, 81 upstream tests and 43 fresh-process reopens). Use the direct editions above for the current review path. [Buying decisions](https://github.com/kpb-research/buyer-constraints-reviewer) and [applicant cash](https://github.com/kpb-research/applicant-cash-reviewer) remain inspectable engineering samples; the next refinement targets whole-instruction scope and missing fee input, respectively.
+The [integrated portfolio reviewer](https://github.com/kpb-research/portfolio-reviewer) preserves seven earlier pinned public exercises and their reproducible evidence (8 source trees, 35 harness tests, 81 upstream tests and 43 fresh-process reopens). Use the direct editions above for the current review path. [Applicant cash](https://github.com/kpb-research/applicant-cash-reviewer) remains inspectable during the missing-fee and monthly-affordability refinement.
 
 **[Product direction and engineering milestones](PRODUCT-DIRECTION.md)** · **[Current engineering status](ENGINEERING-STATUS.md)** · **[Receipt-driven workflow](WORKFLOW.md)**
 
@@ -31,7 +32,7 @@ The executable source editions expose authentic, selected product machinery with
 
 ## Engineering contribution in numbers
 
-**70 open draft pull requests** in the 26 December evening inventory across 18 repositories (71 in the earlier snapshot); **thirteen public reviewer PRs** have now merged. The ten public reviewer repositories preserve real release milestones with reproducible tests and scoped receiver summaries. The original private product engineering remains a separate track.
+**70 open draft pull requests** in the 26 December evening inventory across 18 repositories (71 in the earlier snapshot); **fourteen public reviewer PRs** have now merged. The ten public reviewer repositories preserve real release milestones with reproducible tests and scoped receiver summaries. The original private product engineering remains a separate track.
 
 | Evidence of work | Observed |
 | --- | ---: |
