@@ -10,7 +10,11 @@ Private synthetic work examines conflicts and source revisions. No claim is made
 
 The frozen local synthetic inspector distinguishes evidence available at entry, subsequent observations, executed decisions, risk usage and eventual profit or loss. A profitable outcome does not erase a breach of the prior risk budget. The technical review was conducted after decisions were locked. The underlying test cases and their outcomes are withheld here to preserve independent evaluation. No real execution, human acceptance or investment edge is established.
 
-## Public review exercise
+## Runnable source reviewer
+
+[Open the trading process reviewer](https://github.com/kpb-research/trading-process-reviewer). It uses original manual evaluator functions plus a new English adapter. Lock a decision and risk assessment before revealing the simulated closing fill. Rill breaches the risk limit yet earns 210 synthetic cents; Slate stays within the rules yet loses 80; Cinder has no closing fill and remains UNKNOWN. Changing only the unit cap from 5 to 7 changes the risk verdict while payoff stays +210 cents. The release has 14 passing focused tests and deterministic replay; the original producer reported 81/81 stage records matching the frozen verifier. This is a local synthetic workflow, not evidence of investment edge or real execution.
+
+## Earlier public review exercise (specification only)
 
 A synthetic statement lists fees of 11 units; its matched ledger shows 10 units. A second transaction has no matching statement.
 
