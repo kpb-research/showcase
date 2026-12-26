@@ -1,14 +1,20 @@
-# Kukuh Pujo Basuki | AI systems that finish the job
+# Kukuh Pujo Basuki | AI systems that turn decisions into verifiable work
 
-I design and evaluate AI workflows around one question: **does the final artifact reflect the user's actual decision, even after a correction or restart?** I separate my decision about what the system should do from the evidence of what it did.
+I design AI-assisted products around the way people make real decisions. My background in trading and entrepreneurship informs the questions I ask: what should change when evidence changes, which facts must remain intact, and how can a person trust the final work?
 
-**Start with [Outcome OS](cases/outcome-os.md)** and its [runnable source reviewer](https://github.com/kpb-research/outcome-os-a-reviewer) for a scoped correction, approval and editable Word journey, including its semantic acceptance limits. Then read [PoC-3](cases/poc-3.md) for a conditional cash-timing decision and [Reviewer Web](cases/reviewer-web.md) for an earlier failure in which a convincing interface yielded the wrong first download.
+I set the product and domain logic, challenge assumptions, steer implementation and define acceptance tests. AI coding agents implement and test the resulting systems. **Seven runnable reviewer editions, nine merged reviewer PRs and six passing main CI workflows** now make selected parts of that engineering independently inspectable.
 
-**[Latest engineering status across all seven lanes](ENGINEERING-STATUS.md)** · **[Receipt-driven engineering workflow](WORKFLOW.md)**
+## Start here
+
+- [Outcome OS A](https://github.com/kpb-research/outcome-os-a-reviewer): correct a delegated fact, retire an old approval and produce the first editable Word file after restart. Start with the verified Node replay.
+- [Buying decisions](https://github.com/kpb-research/buyer-constraints-reviewer): change one buyer requirement and see exactly which offer changes. Try a contradictory proposal in the browser.
+- [SME cash timing](https://github.com/kpb-research/sme-cash-timing-reviewer): move one clearing date and change the production decision even when closing cash stays the same.
+
+**[Product direction and engineering milestones](PRODUCT-DIRECTION.md)** · **[Current engineering status](ENGINEERING-STATUS.md)** · **[Receipt-driven workflow](WORKFLOW.md)**
 
 ## Engineering contribution in numbers
 
-**71 open draft pull requests** in the earlier 26 December 2026 inventory, including two public review PRs. Subsequent public release work has independently verified and merged three PoC-1 reviewer PRs, one PoC-2 reviewer PR, one PoC-3 reviewer PR, one PoC-5 reviewer PR, two supporting reviewer PRs, and one Outcome OS reviewer PR (nine total). The earlier inventory is a dated snapshot, not a current open-PR total or count of released products.
+**70 open draft pull requests and nine merged public reviewer PRs** in the evening 26 December inventory across 18 repositories (71 open drafts in the earlier snapshot). The seven public source reviews are separate from the original private engineering products. The public PRs preserve real release milestones, not one PR per commit.
 
 | Evidence of work | Observed |
 | --- | ---: |
@@ -25,7 +31,7 @@ I design and evaluate AI workflows around one question: **does the final artifac
 | Astra runs within that period | **1,008** |
 | Turns in an earlier nine-profile engineering sample (partial) | **2,017** |
 
-The code counts describe AI-assisted repositories and inspected historical additions, not lines personally typed by me or an exhaustive current code count. The snapshots exclude generated dependencies and overlapping donor implementations. Run and turn populations differ and must not be added. The December 16 inventory recorded 35 drafts; the live 26 December inventory supersedes it.
+The code counts describe recovered AI-assisted repositories, inspected historical additions and selected snapshots. My role is product direction, definition of success and critical steering; implementation and testing use AI coding agents. The snapshots exclude generated dependencies and overlapping donor implementations. Run and turn populations differ and must not be added. The December 16 inventory recorded 35 drafts; the live 26 December inventory supersedes it.
 
 **My contribution:** I defined user outcomes and acceptance gates, corrected interpretations that changed those outcomes, and required verification against the files users actually receive. AI coding agents performed implementation and testing under this steering.
 
@@ -49,4 +55,4 @@ Latest available profile snapshots through 26 December 2026, combined displayed 
 
 [How to review these samples](REVIEW.md) · [Synthetic comparison vectors](synthetic-vectors.csv)
 
-These are evidence summaries and review exercises, including bounded executable source editions for Outcome OS, PoC-1, PoC-2, PoC-3 and PoC-5 plus two supporting reviewer editions, not live access to the full products. Protected source, original private history, source records and internal links are excluded.
+The executable source editions expose authentic, selected product machinery with reproducible fictional inputs. The full applications, private source history and independent receiver material remain in controlled custody. Each case explains the current acceptance boundary and the next engineering milestone.

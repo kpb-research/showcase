@@ -8,7 +8,7 @@ An earlier independent test found that a click on Corrected could yield a first 
 
 ## 26 December 2026 · Scoped engineering update
 
-The later private site candidate has a local engineering checkpoint, not a verified recipient journey. A prior wrong first export remains useful evidence of why a selected case must match the downloaded artifact. The current candidate is not certified by the older result. No live product access is claimed; the public exercises on this page remain separately constructed.
+The later private Web A candidate recorded a scoped local receiver: 17 downloads, including 10 editable Word files, plus stale-event, failed-save, touch and restart controls. The historic wrong first export motivated this verification. The latest private result and the earlier public Decision Studio are separate revisions; hosted recipient access and human acceptance remain follow-up milestones.
 
 ## Runnable source sample from an earlier Web A checkpoint
 

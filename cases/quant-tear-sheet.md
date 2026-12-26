@@ -10,6 +10,10 @@ A separate private synthetic reference run exercises all three outcomes. It is n
 
 A separate local saved-review source slice demonstrates the distinction between unresolved and confirmed reconciliation without changing booked trade P&L. A packaging smoke check regenerated five saved synthetic HTML views exactly and rejected invalid input chains. This is not full broker ingestion, an independently accepted native integration, an investment return or a validated trading edge.
 
+## New ledger reviewer candidate
+
+An isolated synthetic browser candidate reports five cases separating trading P&L, external cash and balance residual, 22 tests and desktop/mobile Chromium checks. One case preserves a known trading gain despite a documented withdrawal; missing opening cash or unclassified movement leaves the reconciliation unknown. Independent release verification of the exact candidate archive is the next gate. It is separate from the full private engine.
+
 ## Public review exercise
 
 Use three constructed records: statement/ledger balances of 100/100, 110/100 and missing/100; use the same account and cutoff for valid comparisons.
