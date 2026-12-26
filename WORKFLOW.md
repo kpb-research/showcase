@@ -10,7 +10,7 @@ The current workflow separates three steps:
 
 In the late-stage portfolio sprint, I estimate roughly 80–90% of project-run decisions were directed through Dots, with Codex carrying out the engineering. Chat and Work were used when they added value. This is an operational estimate, separate from the measured Work/Codex profile and run totals.
 
-Different assistant conversations can act as controller and engineering reviewer. Scheduled receipt checks and a shared queue reduce copy/paste and allow handoffs between authorized environments. Responses have sometimes been delayed or absent. The queue therefore uses an explicit checkpoint and verifies delivery rather than assuming native agent-to-agent coordination.
+Different assistant conversations can act as controller and engineering reviewer. Scheduled receipt checks and a shared queue reduce copy/paste and allow handoffs between authorized environments. Responses have sometimes been delayed or absent. The queue therefore uses an explicit checkpoint and verifies delivery rather than assuming native agent-to-agent coordination. Dispatch, recipient-readable receipt custody and candidate acceptance are separate checks. When a controller cannot reach a cleared receipt, an authorized decision-critical summary and the missing locator preserve continuity without inventing an acceptance result. Before closing a lane, the controller asks one concrete question: what fresh counterexample or user-facing defect could still change the decision? A useful answer becomes a bounded next increment; otherwise the existing evidence supports stopping.
 
 ## Bounded operator observations
 
