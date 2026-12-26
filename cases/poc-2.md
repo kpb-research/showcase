@@ -16,6 +16,10 @@ A local independent fictional case corrected a deduction in a statement from the
 
 The new synthetic exercise calls selected original calculation and source-applicability functions. A fee changes from IDR 180,000 to 350,000: the cash result flips from a 70,000 surplus to a 100,000 shortfall, while fixed monthly payment and 450,000 monthly cash remaining do not change. Test a fee of 250,000 for the exact boundary. Two original files and four exact source-function ranges are mapped in the manifest; the stateless browser interface and controls are newly written. Twelve tests and desktop/mobile Chromium controls passed, including rejected input, no non-loopback browser requests and no viewport overflow. The exercise does not reproduce the full original durable store or grant lending approval.
 
+## 27 December · Public adapter refinement
+
+A fresh browser check found that clearing the fee field could be converted to a numeric zero. The next scoped change distinguishes missing input from explicit zero and keeps funding sufficiency separate from monthly affordability. Earlier server-side calculation checks remain valid within their tested inputs.
+
 ## Additional public review specification (not the executable slice)
 
 Use a fictional application. Complete the same preparation steps twice from separate copies of one starting state. Let the first save succeed; simulate a reported storage failure in the second.

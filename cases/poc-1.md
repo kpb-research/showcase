@@ -18,6 +18,10 @@ A later local independent synthetic check raised the minimum requirement for one
 
 [Evidence-boundary source review (merged PR #3)](https://github.com/kpb-research/buyer-constraints-reviewer/pull/3) adds three unchanged source files and eleven new synthetic controls: explicit buyer policy, exact delivered-cost parsing with missing charges kept unknown, and revision-linked compact output. 23/23 test methods passed on its source-review branch; the integrated edition passed 28/28. This is a bounded source review, not full product admission or a universal privacy guarantee.
 
+## 27 December · Public adapter refinement
+
+A fresh counterexample showed why the complete buyer instruction matters: a quote can agree with a proposed requirement while the surrounding words name another offer or withdraw that requirement. The next scoped change binds the complete active instruction to the affected offer and preserves both records on conflict. The earlier tests remain historical results for their exact inputs.
+
 ## Additional review specification
 
 Synthetic illustration: case BUY-01 has offer A at 850 and offer B at 550. Update B to 530, save as revision 2, reopen, download once.

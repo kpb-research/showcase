@@ -6,12 +6,12 @@ I set the product and domain logic, challenge assumptions, steer implementation 
 
 ## Start here
 
-- [Integrated portfolio reviewer](https://github.com/kpb-research/portfolio-reviewer): change fictional inputs across seven pinned public exercises, download the actual output, and reopen the exact saved run. Independent audit verified 8 source trees, 35 harness tests, 81 upstream tests and 43 fresh-process reopens. Start here for a single local review journey.
-
-- [Reviewer front door](https://github.com/kpb-research/reviewer-front-door): correct a statement, approve and download the actual editable Word or JSON. The first-file journey dropped from three actions to two; the released edition was rechecked in mobile-width Chrome.
-- [Outcome OS A](https://github.com/kpb-research/outcome-os-a-reviewer): a print run moves from 148 of 140 prints to 133 of 140 after a delegated correction. The earlier approval retires; a fresh process exports the approved editable Word handoff. Clone the reviewer and run `node replay.cjs` (Node.js 24), or try the [browser update](https://github.com/kpb-research/outcome-os-a-reviewer/pull/2) that repairs silent count truncation and reduces correction steps.
-- [Buying decisions](https://github.com/kpb-research/buyer-constraints-reviewer): change the minimum RAM from 8 to 20 GB for one offer; the other offer stays fixed. The original source guards hold mismatched targets, comparators and attribution. Try the browser exercise or inspect the [passing main CI](https://github.com/kpb-research/buyer-constraints-reviewer/actions/runs/51875971502).
+- [Outcome OS A](https://github.com/kpb-research/outcome-os-a-reviewer): a delegated correction moves a print run from 148 of 140 prints to 133 of 140. Earlier approval retires; a fresh process exports the approved editable Word. Clone and run `node replay.cjs` (Node.js 24), or try the [current browser edition](https://github.com/kpb-research/outcome-os-a-reviewer/pull/2).
 - [SME cash timing](https://github.com/kpb-research/sme-cash-timing-reviewer): move a customer receipt from September 29 to October 1. A Rp1.6m funding gap appears on September 30 while closing cash remains Rp12.9m; PLAN becomes DEFER. [Runnable exercise and passing CI](https://github.com/kpb-research/sme-cash-timing-reviewer/pull/1).
+- [Reviewer front door](https://github.com/kpb-research/reviewer-front-door): correct a statement, approve and download the actual editable Word or JSON. The first-file journey dropped from three actions to two; the release was rechecked in mobile-width Chrome.
+- [Trading process](https://github.com/kpb-research/trading-process-reviewer): lock a risk judgment before revealing the payoff. Try a profitable limit breach, a loss despite a valid process, and a missing-fill case.
+
+The [integrated portfolio reviewer](https://github.com/kpb-research/portfolio-reviewer) preserves seven earlier pinned public exercises and their reproducible evidence (8 source trees, 35 harness tests, 81 upstream tests and 43 fresh-process reopens). Use the direct editions above for the current review path. [Buying decisions](https://github.com/kpb-research/buyer-constraints-reviewer) and [applicant cash](https://github.com/kpb-research/applicant-cash-reviewer) remain inspectable engineering samples; the next refinement targets whole-instruction scope and missing fee input, respectively.
 
 **[Product direction and engineering milestones](PRODUCT-DIRECTION.md)** · **[Current engineering status](ENGINEERING-STATUS.md)** · **[Receipt-driven workflow](WORKFLOW.md)**
 
