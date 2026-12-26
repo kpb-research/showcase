@@ -2,13 +2,21 @@
 
 **Decision rule:** A selected case and the first downloaded file must match.
 
+## Try the current reviewer front door
+
+[Open the runnable source edition](https://github.com/kpb-research/reviewer-front-door) · [Merged engineering review](https://github.com/kpb-research/reviewer-front-door/pull/1)
+
+Select Corrected, approve and get Word. The first file records revision 1 and Rp0 overdue. Retain a note, change overdue to Rp25,000, then approve the new revision. The decision becomes **Wait before preparing** and Word and JSON agree on revision 2.
+
+The first file now takes two actions instead of three; both formats take three instead of four. The two runtime files are unchanged from the tested local candidate. Its engineering receipt records 28 browser scenarios, 17 Python tests, two Node tests and independent integrity and UX checks. The release walkthrough verified editable Word and JSON at 390×844 in Chrome touch emulation. Native Word, physical devices, hosted access and human acceptance remain separate milestones.
+
 ## What was observed privately
 
-An earlier independent test found that a click on Corrected could yield a first export for Conflict. A later draft exists, but the earlier verdict does not establish that draft’s result.
+An earlier independent test found that a click on Corrected could yield a first export for Conflict. The later verified front-door edition corrects that failure within the tested local browser scope.
 
 ## 26 December 2026 · Scoped engineering update
 
-The later private Web A candidate recorded a scoped local receiver: 17 downloads, including 10 editable Word files, plus stale-event, failed-save, touch and restart controls. The historic wrong first export motivated this verification. The latest private result and the earlier public Decision Studio are separate revisions; hosted recipient access and human acceptance remain follow-up milestones.
+The later private Web A candidate recorded a scoped local receiver: 17 downloads, including 10 editable Word files, plus stale-event, failed-save, touch and restart controls. The historic wrong first export motivated this verification. The later front-door release and the earlier Decision Studio remain separate revisions; hosted recipient access and human acceptance remain follow-up milestones.
 
 ## Runnable source sample from an earlier Web A checkpoint
 
