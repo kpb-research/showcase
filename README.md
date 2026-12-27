@@ -2,7 +2,7 @@
 
 I design AI-assisted products around the way people make real decisions. My background in trading and entrepreneurship informs the questions I ask: what should change when evidence changes, which facts must remain intact, and how can a person trust the final work?
 
-I set the product and domain logic, challenge assumptions, steer implementation and define acceptance tests. AI coding agents implement and test the resulting systems. **Ten runnable reviewer repositories (nine standalone editions and one integrated harness), 23 merged reviewer PRs and all ten repositories with passing hosted CI on exact main revisions** now make selected parts of that engineering independently inspectable.
+I set the product and domain logic, challenge assumptions, steer implementation and define acceptance tests. AI coding agents implement and test the resulting systems. **Ten runnable reviewer repositories (nine standalone editions and one integrated harness), 24 merged reviewer PRs and all ten repositories with passing hosted CI on exact main revisions** now make selected parts of that engineering independently inspectable.
 
 ## Start here
 
@@ -13,7 +13,7 @@ I set the product and domain logic, challenge assumptions, steer implementation 
 - [Reviewer front door](https://github.com/kpb-research/reviewer-front-door): correct a statement, approve and download the actual editable Word or JSON. The first-file journey dropped from three actions to two; the release was rechecked in mobile-width Chrome and [hosted browser CI](https://github.com/kpb-research/reviewer-front-door/pull/2).
 - [Trading process](https://github.com/kpb-research/trading-process-reviewer): lock a risk judgment before revealing the payoff. Try a profitable limit breach, a loss despite a valid process, and a missing-fill case. [PR #2](https://github.com/kpb-research/trading-process-reviewer/pull/2) accepts your own fictional timeline with staged evidence, 24 tests and independent synthetic replay.
 
-The [integrated portfolio reviewer](https://github.com/kpb-research/portfolio-reviewer/pull/3) connects eight runnable public exercises across ten exact source pins, including ledger replay and buying/applicant editions from the integration checkpoint. Its hosted CI verifies the pinned snapshot. Newer standalone releases can be exercised directly; their integration is a separate step. The [earlier seven-exercise edition](https://github.com/kpb-research/portfolio-reviewer/pull/1) retains its original reproducible evidence. Start with the direct editions above or use the integrated reviewer to compare journeys.
+The [integrated portfolio reviewer](https://github.com/kpb-research/portfolio-reviewer/pull/4) connects eight runnable public exercises across ten exact source pins, including ledger replay and the current buyer, applicant and staged trading decision paths. Its hosted CI verifies the pinned snapshot; prior contracts and source provenance remain unchanged. The [earlier seven-exercise edition](https://github.com/kpb-research/portfolio-reviewer/pull/1) retains its original reproducible evidence. Start with the direct editions above or use the integrated reviewer to compare journeys.
 
 **[10/10 green public main branches and exact release evidence](RELEASE-EVIDENCE.md)** · **[Product direction and engineering milestones](PRODUCT-DIRECTION.md)** · **[Current engineering status](ENGINEERING-STATUS.md)** · **[Receipt-driven workflow](WORKFLOW.md)**
 
@@ -33,7 +33,7 @@ The executable source editions expose authentic, selected product machinery with
 
 ## Engineering contribution in numbers
 
-**70 open draft pull requests** in the 26 December evening inventory across 18 repositories (71 in the earlier snapshot); **23 public reviewer PRs** have now merged. The ten public reviewer repositories preserve real release milestones with reproducible tests and scoped receiver summaries. The original private product engineering remains a separate track.
+**70 open draft pull requests** in the 26 December evening inventory across 18 repositories (71 in the earlier snapshot); **24 public reviewer PRs** have now merged. The ten public reviewer repositories preserve real release milestones with reproducible tests and scoped receiver summaries. The original private product engineering remains a separate track.
 
 | Evidence of work | Observed |
 | --- | ---: |
