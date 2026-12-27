@@ -1,7 +1,7 @@
 {
-  "as_of": "2026-12-27",
+  "as_of": "2026-12-28",
   "scope": "10 public runnable reviewer repositories; excludes Showcase documentation and private work",
-  "merged_reviewer_prs": 23,
+  "merged_reviewer_prs": 24,
   "repositories_with_green_main": 10,
   "repositories": [
     {
@@ -54,10 +54,10 @@
     },
     {
       "repository": "kpb-research/portfolio-reviewer",
-      "main_commit": "937de4ac60a4898bc176705b27aff9bbfd7f305b",
-      "merged_reviewer_prs": 3,
-      "main_ci_run": 52124245360,
-      "main_ci_url": "https://github.com/kpb-research/portfolio-reviewer/actions/runs/52124245360",
+      "main_commit": "c31386c60b93a615cfc5b4fcf93e09535bbf46bb",
+      "merged_reviewer_prs": 4,
+      "main_ci_run": 52162637828,
+      "main_ci_url": "https://github.com/kpb-research/portfolio-reviewer/actions/runs/52162637828",
       "main_ci_conclusion": "success"
     },
     {

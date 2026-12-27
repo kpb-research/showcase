@@ -14,7 +14,7 @@ Different assistant conversations can act as controller and engineering reviewer
 
 ## Public release gate
 
-For new public reviewer releases I require hosted CI PASS on the exact PR head before merge, verify the intended target and expected-head guard, then read back the merged tree and confirm hosted main CI. Seven latest reviewer PRs followed this process. [Current exact release evidence](RELEASE-EVIDENCE.md) records ten green public main revisions; earlier milestones without hosted CI remain accurately labeled. A green build is a reproducibility gate, not human or native product acceptance.
+For new public reviewer releases I require hosted CI PASS on the exact PR head before merge, verify the intended target and expected-head guard, then read back the merged tree and confirm hosted main CI. Eight latest reviewer PRs followed this process. [Current exact release evidence](RELEASE-EVIDENCE.md) records ten green public main revisions; earlier milestones without hosted CI remain accurately labeled. A green build is a reproducibility gate, not human or native product acceptance.
 
 ## Bounded operator observations
 

@@ -1,6 +1,6 @@
 # Public reviewer release evidence
 
-Snapshot: **27 December 2026 WIB**. All ten public reviewer repositories had a successful hosted GitHub Actions push workflow on the exact main revision below. The 23 merged reviewer PRs exclude Showcase documentation and private branches. They are milestones, not 23 independent products.
+Snapshot: **28 December 2026 WIB**. All ten public reviewer repositories had a successful hosted GitHub Actions push workflow on the exact main revision below. The 24 merged reviewer PRs exclude Showcase documentation and private branches. They are milestones, not 24 independent products.
 
 | Reviewer repository | Exact main | Merged reviewer PRs | Hosted main CI |
 | --- | --- | ---: | --- |
@@ -10,13 +10,13 @@ Snapshot: **27 December 2026 WIB**. All ten public reviewer repositories had a s
 | [sme-cash-timing-reviewer](https://github.com/kpb-research/sme-cash-timing-reviewer) | [`f704080d7092`](https://github.com/kpb-research/sme-cash-timing-reviewer/commit/f704080d7092ff0f7a023df4069a03c0ba141ebb) | 1 | [PASS](https://github.com/kpb-research/sme-cash-timing-reviewer/actions/runs/51879356458) |
 | [reviewer-front-door](https://github.com/kpb-research/reviewer-front-door) | [`b25d2b713efd`](https://github.com/kpb-research/reviewer-front-door/commit/b25d2b713efd1895b8d83cccb5e3629cf5117654) | 2 | [PASS](https://github.com/kpb-research/reviewer-front-door/actions/runs/52124230799) |
 | [trading-process-reviewer](https://github.com/kpb-research/trading-process-reviewer) | [`643f9683579b`](https://github.com/kpb-research/trading-process-reviewer/commit/643f9683579ba4a9837cdac092635837a34bb572) | 2 | [PASS](https://github.com/kpb-research/trading-process-reviewer/actions/runs/52133734298) |
-| [portfolio-reviewer](https://github.com/kpb-research/portfolio-reviewer) | [`937de4ac60a4`](https://github.com/kpb-research/portfolio-reviewer/commit/937de4ac60a4898bc176705b27aff9bbfd7f305b) | 3 | [PASS](https://github.com/kpb-research/portfolio-reviewer/actions/runs/52124245360) |
+| [portfolio-reviewer](https://github.com/kpb-research/portfolio-reviewer) | [`c31386c60b93`](https://github.com/kpb-research/portfolio-reviewer/commit/c31386c60b93a615cfc5b4fcf93e09535bbf46bb) | 4 | [PASS](https://github.com/kpb-research/portfolio-reviewer/actions/runs/52162637828) |
 | [ledger-reconciliation-reviewer](https://github.com/kpb-research/ledger-reconciliation-reviewer) | [`372ccd45faf7`](https://github.com/kpb-research/ledger-reconciliation-reviewer/commit/372ccd45faf7de1124b536b6847324be05022ba4) | 2 | [PASS](https://github.com/kpb-research/ledger-reconciliation-reviewer/actions/runs/52124214889) |
 | [decision-studio-reviewer](https://github.com/kpb-research/decision-studio-reviewer) | [`a9332d27fea0`](https://github.com/kpb-research/decision-studio-reviewer/commit/a9332d27fea0f34ad369442986d23edd08aa09ab) | 1 | [PASS](https://github.com/kpb-research/decision-studio-reviewer/actions/runs/51886586571) |
 | [continuation-receipt-reviewer](https://github.com/kpb-research/continuation-receipt-reviewer) | [`0ff1ef61c1cf`](https://github.com/kpb-research/continuation-receipt-reviewer/commit/0ff1ef61c1cf9d433b237b8fa453e02a43176254) | 1 | [PASS](https://github.com/kpb-research/continuation-receipt-reviewer/actions/runs/51886496612) |
 
 ## Release policy
 
-For new public reviewer updates, the release gate requires a passing hosted CI run on the exact PR head, a verified target and unchanged expected head at merge, followed by readback of the merged main tree and a passing main workflow. The seven latest reviewer PRs followed this gate. No historical claim is made that every earlier PR had a CI workflow configured. The CI runs prove only their documented synthetic tests, not live product, native integration or human acceptance.
+For new public reviewer updates, the release gate requires a passing hosted CI run on the exact PR head, a verified target and unchanged expected head at merge, followed by readback of the merged main tree and a passing main workflow. The eight latest reviewer PRs followed this gate. No historical claim is made that every earlier PR had a CI workflow configured. The CI runs prove only their documented synthetic tests, not live product, native integration or human acceptance.
 
 [Machine-readable snapshot](RELEASES.json) · [Portfolio overview](README.md)
