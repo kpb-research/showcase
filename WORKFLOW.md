@@ -12,6 +12,10 @@ In the late-stage portfolio sprint, I estimate roughly 80–90% of project-run d
 
 Different assistant conversations can act as controller and engineering reviewer. Scheduled receipt checks and a shared queue reduce copy/paste and allow handoffs between authorized environments. Responses have sometimes been delayed or absent. The queue therefore uses an explicit checkpoint and verifies delivery rather than assuming native agent-to-agent coordination. Dispatch, recipient-readable receipt custody and candidate acceptance are separate checks. When a controller cannot reach a cleared receipt, an authorized decision-critical summary and the missing locator preserve continuity without inventing an acceptance result. Before closing a lane, the controller asks one concrete question: what fresh counterexample or user-facing defect could still change the decision? A useful answer becomes a bounded next increment; otherwise the existing evidence supports stopping.
 
+## Public release gate
+
+For new public reviewer releases I require hosted CI PASS on the exact PR head before merge, verify the intended target and expected-head guard, then read back the merged tree and confirm hosted main CI. Seven latest reviewer PRs followed this process. [Current exact release evidence](RELEASE-EVIDENCE.md) records ten green public main revisions; earlier milestones without hosted CI remain accurately labeled. A green build is a reproducibility gate, not human or native product acceptance.
+
 ## Bounded operator observations
 
 Three Sky Dive-assisted operator trials on December 26 reached their intended local curation or advisory outputs. Operator-reported setup through verified dispatch was approximately 19–51 seconds; the corresponding Codex turns completed in 81–88 seconds. The trials had different setup requirements and included human intervention. These are descriptive observations, not a controlled speed or reliability benchmark. The owner initiated these operator handoffs. [Sky Dive and Dot adjudication protocol](SKYDIVE.md) shows the compact operator instruction, stop conditions and receipt used to keep the next step verifiable.

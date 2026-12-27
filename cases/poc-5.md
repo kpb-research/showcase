@@ -14,6 +14,10 @@ The frozen local synthetic inspector distinguishes evidence available at entry, 
 
 [Open the trading process reviewer](https://github.com/kpb-research/trading-process-reviewer). It uses original manual evaluator functions plus a new English adapter. Lock a decision and risk assessment before revealing the simulated closing fill. Rill breaches the risk limit yet earns 210 synthetic cents; Slate stays within the rules yet loses 80; Cinder has no closing fill and remains UNKNOWN. Changing only the unit cap from 5 to 7 changes the risk verdict while payoff stays +210 cents. The release has 14 passing focused tests and deterministic replay; the original producer reported 81/81 stage records matching the frozen verifier. This is a local synthetic workflow, not evidence of investment edge or real execution.
 
+## 27 December · Reviewer-authored timelines
+
+[Merged PR #2](https://github.com/kpb-research/trading-process-reviewer/pull/2) admits new fictional price/context timelines in stages. Separate reading, proposed action and size before revealing the closing fill. Late context is unavailable before its knowledge tick, and a missing fill stays UNKNOWN. 24 tests, exact replay and an independent fresh synthetic CLI receiver passed. The original evaluator/helper files remain byte-identical. [Hosted main CI](https://github.com/kpb-research/trading-process-reviewer/actions/runs/52133734298) passed checksum, deterministic and packaged desktop/mobile browser tests. No real execution or trading skill claim.
+
 ## Earlier public review exercise (specification only)
 
 A synthetic statement lists fees of 11 units; its matched ledger shows 10 units. A second transaction has no matching statement.
