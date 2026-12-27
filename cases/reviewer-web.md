@@ -10,6 +10,8 @@ Select Corrected, approve and get Word. The first file records revision 1 and Rp
 
 The first file now takes two actions instead of three; both formats take three instead of four. The two runtime files are unchanged from the tested local candidate. Its engineering receipt records 28 browser scenarios, 17 Python tests, two Node tests and independent integrity and UX checks. The release walkthrough verified editable Word and JSON at 390×844 in Chrome touch emulation. Native Word, physical devices, hosted access and human acceptance remain separate milestones.
 
+[CI reproducibility PR #2](https://github.com/kpb-research/reviewer-front-door/pull/2) established hosted checks on this exact public edition; [merged main CI](https://github.com/kpb-research/reviewer-front-door/actions/runs/52124230799) passed.
+
 ## What was observed privately
 
 An earlier independent test found that a click on Corrected could yield a first export for Conflict. The later verified front-door edition corrects that failure within the tested local browser scope.

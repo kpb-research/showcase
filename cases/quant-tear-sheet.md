@@ -14,6 +14,8 @@ A separate local saved-review source slice demonstrates the distinction between 
 
 [Open the published ledger reviewer](https://github.com/kpb-research/ledger-reconciliation-reviewer). A fictional account earns $80 in trading while a documented $225 withdrawal lowers its balance by $145. Change the classification and reconciliation becomes UNKNOWN; a complete record with unexplained $13.37 residual is different again. The exact release passed independent 22/22 tests, three byte-identical original source blobs and deterministic rebuild, with producer desktop/mobile browser checks. It is separate from the full private engine.
 
+[CI reproducibility PR #2](https://github.com/kpb-research/ledger-reconciliation-reviewer/pull/2) established hosted checks on the existing synthetic ledger edition without changing its calculation scope; [merged main CI](https://github.com/kpb-research/ledger-reconciliation-reviewer/actions/runs/52124214889) passed.
+
 ## Public review exercise
 
 Use three constructed records: statement/ledger balances of 100/100, 110/100 and missing/100; use the same account and cutoff for valid comparisons.

@@ -24,6 +24,10 @@ A later local independent synthetic check raised the minimum requirement for one
 
 [PR #4 merged](https://github.com/kpb-research/buyer-constraints-reviewer/pull/4) binds the complete active instruction to the affected offer and preserves both rows on conflict or withdrawal. The two earlier false applications now hold at 8/8 GB; valid asks produce 22/8 and 8/25 GB. An independent receiver recovered the exact candidate and verified a fresh explicit 48 GB B request versus a tentative counterpart. All 31 tests passed, including the 28 inherited tests, and [reviewer CI](https://github.com/kpb-research/buyer-constraints-reviewer/actions/runs/52006181360) passed the Chromium interactions. Nine original source files remain unchanged. The adapter admits supported complete instructions and asks for clarification otherwise; this is scoped synthetic evidence, not a purchase or broad language-understanding claim.
 
+## 27 December · Delivered-cost evidence successor
+
+[Merged PR #5](https://github.com/kpb-research/buyer-constraints-reviewer/pull/5) expands the runnable buyer worksheet, including repair and unit-cost correction that can reverse the economic lead, and refuses conflicting evidence rather than silently resolving it. The 63 focused tests, independent scoped economic replay and [hosted main CI](https://github.com/kpb-research/buyer-constraints-reviewer/actions/runs/52124308043) passed. This is synthetic buying-decision evidence, not a measured market saving.
+
 ## Additional review specification
 
 Synthetic illustration: case BUY-01 has offer A at 850 and offer B at 550. Update B to 530, save as revision 2, reopen, download once.

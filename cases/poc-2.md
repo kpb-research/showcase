@@ -22,6 +22,10 @@ The new synthetic exercise calls selected original calculation and source-applic
 
 An independent Local browser receiver locked fresh inputs: a fee of Rp467,500 left a funding shortfall of Rp217,500 while monthly cash remained Rp245,000 positive. Entering confirmed zero fee changed funding to a Rp250,000 surplus without changing monthly cash. Raising recurring obligations then produced a Rp112,500 monthly gap while funding remained sufficient. Eleven browser checks, including late success/error and blank/invalid refusals, passed; the receiver was separate from the current producer in a historical session. All 18 unit tests and [GitHub Actions](https://github.com/kpb-research/applicant-cash-reviewer/actions/runs/52015245757) passed with sandboxed Chromium. The public adapter is stateless, and does not save a dossier or decide loan approval.
 
+## 27 December · Six-route preparation worksheet
+
+[Merged PR #3](https://github.com/kpb-research/applicant-cash-reviewer/pull/3) adds six synthetic routes, including plain-bank applicant preparation where monthly surplus can coexist with a funding shortfall. Correction preserves unrelated facts and UNKNOWN issuer visibility. 46 tests and [both hosted browser suites on merged main](https://github.com/kpb-research/applicant-cash-reviewer/actions/runs/52125451907) passed. The earlier cash reviewer remains intact; this is not an issuer approval or application.
+
 ## Additional public review specification (not the executable slice)
 
 Use a fictional application. Complete the same preparation steps twice from separate copies of one starting state. Let the first save succeed; simulate a reported storage failure in the second.
