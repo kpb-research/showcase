@@ -80,4 +80,12 @@ The code counts describe recovered AI-assisted repositories, inspected historica
 
 ## AI-assisted usage
 
-**26.1 billion combined displayed profile tokens** through 26 December 2026, including overlapping snapshots. A separate conservative reconciliation estimates around **21 billion Work/Codex tokens**. Astra accounts for 94% in the measured model-attributed sample. These are different measurement scopes.
+**Approximately 28.5 billion combined displayed profile tokens** (updated 28 December 2026 WIB, mixed-date, overlapping snapshots). This is a roll-forward of the 26.1B historical estimate: replace two earlier displayed profile totals of 9.4B and 4.4B with 11.1B and 5.1B respectively. It is not a deduplicated token count, billed API usage or a synchronized account-wide census.
+
+| Profile measurement | Current observed pair (28 December) | Historical 14-profile roll-forward |
+| --- | ---: | ---: |
+| Lifetime displayed tokens | 16.2B | ~28.5B combined estimate |
+| Skills explored, summed per profile | 188 (95 + 93) | 673 |
+| Total displayed skill uses | 4,313 (2,087 + 2,226) | 9,155 |
+
+The skill roll-forward updates the two newly observed counters and the third profile's last documented snapshot of 687.1M tokens and 201 uses (25 December) against the earlier 16 December 14-profile inventory (8,576 uses, 648 summed explored skills). Other profiles remain at their last observed values; overlap across skill catalogs or account histories is not removed. The explored count is not a count of distinct skills across profiles. An earlier conservative reconciliation estimated around **21 billion Work/Codex tokens**; Astra accounted for 94% in the measured model-attributed sample. Neither is recomputed here. These are separate evidence scopes, not measures of individual engineering authorship.
