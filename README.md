@@ -80,12 +80,12 @@ The code counts describe recovered AI-assisted repositories, inspected historica
 
 ## AI-assisted usage
 
-**Approximately 28.5 billion combined displayed profile tokens** (updated 28 December 2026 WIB, mixed-date, overlapping snapshots). This is a roll-forward of the 26.1B historical estimate: replace two earlier displayed profile totals of 9.4B and 4.4B with 11.1B and 5.1B respectively. It is not a deduplicated token count, billed API usage or a synchronized account-wide census.
+**Approximately 28.5 billion combined displayed profile tokens** (28 December 2026 WIB, latest available snapshots for 14 distinct profiles). Each profile contributes its most recent observed lifetime counter once, not multiple snapshots or separate administrative dashboard totals. Business profiles total approximately 15.875B and Personal profiles approximately 12.615B, for 28.490B combined. These are profile-displayed activity counts from mixed dates, not a deduplicated token-level census or billed API usage. Some historical activity may appear under more than one workspace.
 
-| Profile measurement | Current observed pair (28 December) | Historical 14-profile roll-forward |
+| Profile measurement | Current observed pair (28 December) | Latest available 14-profile observations |
 | --- | ---: | ---: |
-| Lifetime displayed tokens | 16.2B | ~28.5B combined estimate |
-| Skills explored, summed per profile | 188 (95 + 93) | 673 |
-| Total displayed skill uses | 4,313 (2,087 + 2,226) | 9,155 |
+| Lifetime displayed tokens | 16.2B | ~28.5B |
+| Skills explored, summed per profile | 188 (95 + 93) | 713 |
+| Total displayed skill uses | 4,313 (2,087 + 2,226) | 10,124 |
 
-The skill roll-forward updates the two newly observed counters and the third profile's last documented snapshot of 687.1M tokens and 201 uses (25 December) against the earlier 16 December 14-profile inventory (8,576 uses, 648 summed explored skills). Other profiles remain at their last observed values; overlap across skill catalogs or account histories is not removed. The explored count is not a count of distinct skills across profiles. An earlier conservative reconciliation estimated around **21 billion Work/Codex tokens**; Astra accounted for 94% in the measured model-attributed sample. Neither is recomputed here. These are separate evidence scopes, not measures of individual engineering authorship.
+The skill-use total replaces one Business counter (2,166 → 2,226) in the 23 December ten-profile subtotal of 7,390, then adds the four latest Personal counters (2,087, 201, 209, 177). The explored total replaces five counters in the 16 December 14-profile inventory of 648 using later observed values; the other counters are retained. These are sums of per-profile displays, not a distinct-skill union or synchronized live census. The earlier conservative reconciliation of around **21 billion Work/Codex tokens** and the 94% Astra share of a measured model-attributed sample remain historical observations, not recalculated here. All metrics describe AI-assisted activity and scope, not individual engineering authorship.
