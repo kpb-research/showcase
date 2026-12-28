@@ -17,6 +17,30 @@ The [integrated portfolio reviewer](https://github.com/kpb-research/portfolio-re
 
 **[10/10 green public main branches and exact release evidence](RELEASE-EVIDENCE.md)** · **[Product direction and engineering milestones](PRODUCT-DIRECTION.md)** · **[Current engineering status](ENGINEERING-STATUS.md)** · **[Receipt-driven workflow](WORKFLOW.md)**
 
+## 28 December 2026 · Live AI pilot evidence
+
+**One incomplete request, one clarification, one correction that changes the decision, one approved editable Word document.** In a fresh fictional print-shop case, a live Astra Max agent transformed the request into the typed input required by the [unchanged public Outcome OS reviewer host](https://github.com/kpb-research/outcome-os-a-reviewer/tree/2c71b591ef1683b299934b2e84e45a4e52477535). It asked which of two counts was correct. The simulated owner clarified 56 posters; the resulting workload was 176 of 184, eight spare. A separately scoped contributor corrected another item from 71 to 89, raising the workload to 194, ten over. The owner's note and other facts survived. A retired approval was refused; a fresh approval bound revision 6. The first editable DOCX after a cold process restart matched the staged and approved bytes. A conflicting follow-up left the saved work unchanged.
+
+This was a **scoped external live agent bridge**, not a native managed Agents API session. Six completed live Responses generations used GPT-6.3 Astra Max (Standard), across three separate model contexts with real function calls and a persisted local transcript. The host retained calculation, permissions and approval. Eleven denied operations preserved state, and an identical contributor request replay returned the original receipt without a second mutation. Three isolated-context evaluators checked adversarial cases, artifact integrity, and trace/cost respectively. The recorded live journey took 49.029 seconds; priced usage was $0.187702, before exact billing reconciliation. The public host's input scope is explicit capacity, quantities and statuses, and does not establish general natural-language work, native multiplayer, production or human acceptance. The earlier separate private semantic failure remains HOLD.
+
+### Seven live experiments, deliberately retaining failures
+
+All cases used fresh fictional inputs. Earlier experiments evaluated live model output followed by a frozen host replay; the final Outcome OS case connected live reasoning and host actions in one bounded agent loop. Results are reports of the dated runs, distinct from the independently runnable public source editions and their hosted CI. The private traces, locks, and source materials are retained separately.
+
+| Experiment | Observed outcome | Scope and boundary |
+| --- | --- | --- |
+| Outcome OS A, detached proposal | HOLD | Model selected the intended elements and evidence, but quoted names crossed a strict literal boundary; host rejected the first operation with zero writes. Subsequent operations did not run. |
+| [Buying decisions](https://github.com/kpb-research/buyer-constraints-reviewer/tree/a60e306dd715bb038a0c7d984c5153ee7d7a6614) | PASS_SCOPED | A repair-cost correction changed the leading offer, with delivered cost and other facts preserved. 321 host comparisons and three editable JSON revisions checked after restart. |
+| [Credit preparation](https://github.com/kpb-research/applicant-cash-reviewer/tree/520a9eec000475279990ff29e3695ace2509f9fb) | MIXED | Fee correction changed funding from Rp143,500 short to Rp86,500 surplus while monthly surplus stayed fixed. Host and reopened artifacts passed; one strict source-citation control failed. |
+| [SME cash timing](https://github.com/kpb-research/sme-cash-timing-reviewer/tree/f704080d7092ff0f7a023df4069a03c0ba141ebb) | PASS_SCOPED | Delayed receipt moved a plan to defer with a Rp1,715,903 timing gap despite unchanged closing cash. The fresh case ran through the Python host, not custom browser intake. |
+| [Trading process](https://github.com/kpb-research/trading-process-reviewer/tree/643f9683579ba4a9837cdac092635837a34bb572) | PARTIAL PASS | Substantive risk judgments and browser/CLI replay passed; one raw output enum differed from the contract. The host rejected future structured evidence but did accept a false free-text rationale, a retained limitation. |
+| [Ledger reconciliation](https://github.com/kpb-research/ledger-reconciliation-reviewer/tree/372ccd45faf7de1124b536b6847324be05022ba4) | PASS_SCOPED | Corrected withdrawal exposed a $63 unexplained residual; the host refused the complete package and retained known trading results. Missing classification stayed UNKNOWN. |
+| Outcome OS A, external agent bridge | PASS_SCOPED | 176/184 → 194/184, scoped delegated correction, approval retirement and first editable DOCX after restart; prior detached HOLD is unchanged. |
+
+The six earlier experiments used Astra xHigh API calls; the last used Max. Across all seven, estimated usage-priced generation and input charges totaled about **$2.08**, not a settled invoice or full engineering cost. Plain-model baselines often made the correct initial judgment too. The added value under test was deterministic calculation, evidence and authority boundaries, continuity, and a usable artifact, rather than a claim that a wrapper increases model intelligence.
+
+This sequence builds on the earlier domain work, including the credit-preparation R30 and MiniEval synthetic specifications and failure cases. Those historical exercises informed test design; they are not fresh live comparisons, independent customer outcomes, or extra product releases. The original [product direction and public milestones](PRODUCT-DIRECTION.md) remain the provenance map. I defined the domain distinctions, product intent, acceptance criteria, and final pilot priorities; AI agents implemented and tested the systems. The pilots are a measured increment in the evidence, not seven new releases.
+
 ## Seven work samples
 
 - [Outcome OS](cases/outcome-os.md): A question leaves a decision open; explicit approval binds the price and the final work.
