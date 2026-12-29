@@ -2,7 +2,32 @@
 
 I design AI-assisted products around the way people make real decisions. My background in trading and entrepreneurship informs the questions I ask: what should change when evidence changes, which facts must remain intact, and how can a person trust the final work?
 
-I set the product and domain logic, challenge assumptions, steer implementation and define acceptance tests. AI coding agents implement and test the resulting systems. **Ten runnable reviewer repositories (nine standalone editions and one integrated harness), 24 merged reviewer PRs and all ten repositories with passing hosted CI on exact main revisions** now make selected parts of that engineering independently inspectable.
+I set the product and domain logic, challenge assumptions, steer implementation and define acceptance tests. AI coding agents implement and test the resulting systems. **Ten runnable reviewer repositories (nine standalone editions and one integrated harness), 30 merged reviewer PRs and all ten repositories with passing hosted CI on exact main revisions** now make selected parts of that engineering independently inspectable.
+
+## 30 December 2026 · Final reviewer edition
+
+[**Start with the current portfolio: recorded decision, editable Word and source**](https://kpb-evidence.kukuh-pujo-basuki.chatgpt.site/current-portfolio-20261230.html).
+
+In a fictional print shop, a correction to the available press time changes a 15-minute spare capacity into a 15-minute shortfall. Contribution remains $257.50. The prior approval expires, and the first Word handoff after a cold restart matches the fresh approval. The same Workroom supports scoped hourly-rate and protected-stock decisions.
+
+- **Quick Launch:** eight local exercises using pinned public sources. A new input changes the actual calculation; save and reopen the result.
+- **Standalone apps:** Workroom, decision worksheets (buying, credit, operating cash and trading), Quantitative Trade Review, and workflow checks. One local launcher, Python 3.12 and Node.js 24, no model key.
+- **Recorded live API:** 22 completed GPT-6.3 Astra generations (nine Max and thirteen xHigh), involving eleven fictional model-assisted cases and six additional deterministic cases. $0.233192 calculated usage cost. The live bridge is external; local apps run offline. Role actions were scripted.
+
+Across the 17 scoped outcomes, one wording mismatch was adjudicated without regeneration; strict worksheet proposals and operator turns matched 20/21. Quant matched 33/34 additional comparisons; the empty-ledger return remains withheld, rather than fabricated as zero. These observations are not a model accuracy benchmark, human acceptance, native multiplayer or production deployment.
+
+The six cleared engineering changes have exact public source trees, separate reviewable PRs and verified hosted checks. Private author metadata, raw source and hidden expectations remain in controlled custody. The integrated portfolio main was tested again after combining two separately verified branches. The tested portable reviewer ZIP retains its separately pinned component trees and is available for direct review, along with the cleared tooling appendix.
+
+| Release | Exact candidate tree in public Git | PR and checks |
+| --- | --- | --- |
+| Outcome OS A · Workroom | [d18a326db9e9](https://github.com/kpb-research/outcome-os-a-reviewer/tree/bba6b1a46ca3088793b2cb3f7281d90a7b5d9b98) | [PR](https://github.com/kpb-research/outcome-os-a-reviewer/pull/4) |
+| Decision worksheets | [e426fcf3501c](https://github.com/kpb-research/portfolio-reviewer/tree/71122d3cb4b81c95c95fd59e63c72935ce04d63a) | [PR](https://github.com/kpb-research/portfolio-reviewer/pull/5) |
+| Quick Launch improvements | [bd9baf6c744b](https://github.com/kpb-research/portfolio-reviewer/tree/6b838d903a03847e9d1b8b97866fe1f2e6de8f07) | [PR](https://github.com/kpb-research/portfolio-reviewer/pull/6) |
+| Workflow checks | [f1068064546b](https://github.com/kpb-research/continuation-receipt-reviewer/tree/18aa34fe5779863e2dde40748db8d0a96f1ba8df) | [PR](https://github.com/kpb-research/continuation-receipt-reviewer/pull/2) |
+| Quantitative Trade Review | [5aafb293a9aa](https://github.com/kpb-research/ledger-reconciliation-reviewer/tree/a91e94f1cbf4aa97989a42c30d0bcd777ff13ddf) | [PR](https://github.com/kpb-research/ledger-reconciliation-reviewer/pull/3) |
+| Reviewer launcher and guides | [3df464ef508d](https://github.com/kpb-research/reviewer-front-door/tree/e97d335fb523630569da2fdfd385698108298728) | [PR](https://github.com/kpb-research/reviewer-front-door/pull/3) |
+
+[Exact main revisions and CI](RELEASE-EVIDENCE.md) · [Earlier release evidence](RELEASE-EVIDENCE-20261228.md) · [Historical Field Lab observations](https://kpb-evidence.kukuh-pujo-basuki.chatgpt.site/evidence/field-lab.html). Field Lab is dated empirical workflow evidence, not a new live model benchmark.
 
 ## Start here
 
@@ -57,7 +82,7 @@ The executable source editions expose authentic, selected product machinery with
 
 ## Engineering contribution in numbers
 
-**70 open draft pull requests** in the 26 December evening inventory across 18 repositories (71 in the earlier snapshot); **24 public reviewer PRs** have now merged. The ten public reviewer repositories preserve real release milestones with reproducible tests and scoped receiver summaries. The original private product engineering remains a separate track.
+**70 open draft pull requests** in the 26 December evening inventory across 18 repositories (71 in the earlier snapshot); **30 public reviewer PRs** have now merged. The ten public reviewer repositories preserve real release milestones with reproducible tests and scoped receiver summaries. The original private product engineering remains a separate track.
 
 | Evidence of work | Observed |
 | --- | ---: |
