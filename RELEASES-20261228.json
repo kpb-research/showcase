@@ -1,0 +1,88 @@
+{
+  "as_of": "2026-12-28",
+  "scope": "10 public runnable reviewer repositories; excludes Showcase documentation and private work",
+  "merged_reviewer_prs": 24,
+  "repositories_with_green_main": 10,
+  "repositories": [
+    {
+      "repository": "kpb-research/outcome-os-a-reviewer",
+      "main_commit": "2c71b591ef1683b299934b2e84e45a4e52477535",
+      "merged_reviewer_prs": 3,
+      "main_ci_run": 52124200082,
+      "main_ci_url": "https://github.com/kpb-research/outcome-os-a-reviewer/actions/runs/52124200082",
+      "main_ci_conclusion": "success"
+    },
+    {
+      "repository": "kpb-research/applicant-cash-reviewer",
+      "main_commit": "520a9eec000475279990ff29e3695ace2509f9fb",
+      "merged_reviewer_prs": 3,
+      "main_ci_run": 52125451907,
+      "main_ci_url": "https://github.com/kpb-research/applicant-cash-reviewer/actions/runs/52125451907",
+      "main_ci_conclusion": "success"
+    },
+    {
+      "repository": "kpb-research/buyer-constraints-reviewer",
+      "main_commit": "a60e306dd715bb038a0c7d984c5153ee7d7a6614",
+      "merged_reviewer_prs": 5,
+      "main_ci_run": 52124308043,
+      "main_ci_url": "https://github.com/kpb-research/buyer-constraints-reviewer/actions/runs/52124308043",
+      "main_ci_conclusion": "success"
+    },
+    {
+      "repository": "kpb-research/sme-cash-timing-reviewer",
+      "main_commit": "f704080d7092ff0f7a023df4069a03c0ba141ebb",
+      "merged_reviewer_prs": 1,
+      "main_ci_run": 51879356458,
+      "main_ci_url": "https://github.com/kpb-research/sme-cash-timing-reviewer/actions/runs/51879356458",
+      "main_ci_conclusion": "success"
+    },
+    {
+      "repository": "kpb-research/reviewer-front-door",
+      "main_commit": "b25d2b713efd1895b8d83cccb5e3629cf5117654",
+      "merged_reviewer_prs": 2,
+      "main_ci_run": 52124230799,
+      "main_ci_url": "https://github.com/kpb-research/reviewer-front-door/actions/runs/52124230799",
+      "main_ci_conclusion": "success"
+    },
+    {
+      "repository": "kpb-research/trading-process-reviewer",
+      "main_commit": "643f9683579ba4a9837cdac092635837a34bb572",
+      "merged_reviewer_prs": 2,
+      "main_ci_run": 52133734298,
+      "main_ci_url": "https://github.com/kpb-research/trading-process-reviewer/actions/runs/52133734298",
+      "main_ci_conclusion": "success"
+    },
+    {
+      "repository": "kpb-research/portfolio-reviewer",
+      "main_commit": "c31386c60b93a615cfc5b4fcf93e09535bbf46bb",
+      "merged_reviewer_prs": 4,
+      "main_ci_run": 52162637828,
+      "main_ci_url": "https://github.com/kpb-research/portfolio-reviewer/actions/runs/52162637828",
+      "main_ci_conclusion": "success"
+    },
+    {
+      "repository": "kpb-research/ledger-reconciliation-reviewer",
+      "main_commit": "372ccd45faf7de1124b536b6847324be05022ba4",
+      "merged_reviewer_prs": 2,
+      "main_ci_run": 52124214889,
+      "main_ci_url": "https://github.com/kpb-research/ledger-reconciliation-reviewer/actions/runs/52124214889",
+      "main_ci_conclusion": "success"
+    },
+    {
+      "repository": "kpb-research/decision-studio-reviewer",
+      "main_commit": "a9332d27fea0f34ad369442986d23edd08aa09ab",
+      "merged_reviewer_prs": 1,
+      "main_ci_run": 51886586571,
+      "main_ci_url": "https://github.com/kpb-research/decision-studio-reviewer/actions/runs/51886586571",
+      "main_ci_conclusion": "success"
+    },
+    {
+      "repository": "kpb-research/continuation-receipt-reviewer",
+      "main_commit": "0ff1ef61c1cf9d433b237b8fa453e02a43176254",
+      "merged_reviewer_prs": 1,
+      "main_ci_run": 51886496612,
+      "main_ci_url": "https://github.com/kpb-research/continuation-receipt-reviewer/actions/runs/51886496612",
+      "main_ci_conclusion": "success"
+    }
+  ]
+}

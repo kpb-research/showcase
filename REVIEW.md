@@ -1,6 +1,6 @@
 # How to review this portfolio
 
-Start with one runnable exercise. Change a fact, observe the consequence, then inspect the output or replay against the stated decision rule:
+For the latest reviewer route, [open the current portfolio](https://kpb-evidence.kukuh-pujo-basuki.chatgpt.site/current-portfolio-20261230.html). The one-command portable kit is separate from the public evidence page. It includes eight quick exercises, four standalone app groups, and recorded live evidence. Start with one runnable exercise. Change a fact, observe the consequence, then inspect the output or replay against the stated decision rule:
 
 - [Outcome OS A](https://github.com/kpb-research/outcome-os-a-reviewer): try a delegated count correction and inspect the newly approved editable Word after restart.
 - [Applicant cash](https://github.com/kpb-research/applicant-cash-reviewer): vary the withheld fee and other obligations separately, and observe how payout and monthly affordability can disagree.

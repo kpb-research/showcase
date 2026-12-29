@@ -1,15 +1,15 @@
 {
-  "as_of": "2026-12-28",
+  "as_of": "2026-12-30 WIB",
   "scope": "10 public runnable reviewer repositories; excludes Showcase documentation and private work",
-  "merged_reviewer_prs": 24,
+  "merged_reviewer_prs": 30,
   "repositories_with_green_main": 10,
   "repositories": [
     {
       "repository": "kpb-research/outcome-os-a-reviewer",
-      "main_commit": "2c71b591ef1683b299934b2e84e45a4e52477535",
-      "merged_reviewer_prs": 3,
-      "main_ci_run": 52124200082,
-      "main_ci_url": "https://github.com/kpb-research/outcome-os-a-reviewer/actions/runs/52124200082",
+      "main_commit": "bc4e5df99b6f2328a9452c62b5414e275fdfcb8b",
+      "merged_reviewer_prs": 4,
+      "main_ci_run": 52636106481,
+      "main_ci_url": "https://github.com/kpb-research/outcome-os-a-reviewer/actions/runs/52636106481",
       "main_ci_conclusion": "success"
     },
     {
@@ -38,10 +38,10 @@
     },
     {
       "repository": "kpb-research/reviewer-front-door",
-      "main_commit": "b25d2b713efd1895b8d83cccb5e3629cf5117654",
-      "merged_reviewer_prs": 2,
-      "main_ci_run": 52124230799,
-      "main_ci_url": "https://github.com/kpb-research/reviewer-front-door/actions/runs/52124230799",
+      "main_commit": "162b91f3a260d91fd93d077c983cbe8e575eb6f2",
+      "merged_reviewer_prs": 3,
+      "main_ci_run": 52636385213,
+      "main_ci_url": "https://github.com/kpb-research/reviewer-front-door/actions/runs/52636385213",
       "main_ci_conclusion": "success"
     },
     {
@@ -54,18 +54,18 @@
     },
     {
       "repository": "kpb-research/portfolio-reviewer",
-      "main_commit": "c31386c60b93a615cfc5b4fcf93e09535bbf46bb",
-      "merged_reviewer_prs": 4,
-      "main_ci_run": 52162637828,
-      "main_ci_url": "https://github.com/kpb-research/portfolio-reviewer/actions/runs/52162637828",
+      "main_commit": "ff25fd773b0af1c08ef6966166bed097d1801345",
+      "merged_reviewer_prs": 6,
+      "main_ci_run": 52636866316,
+      "main_ci_url": "https://github.com/kpb-research/portfolio-reviewer/actions/runs/52636866316",
       "main_ci_conclusion": "success"
     },
     {
       "repository": "kpb-research/ledger-reconciliation-reviewer",
-      "main_commit": "372ccd45faf7de1124b536b6847324be05022ba4",
-      "merged_reviewer_prs": 2,
-      "main_ci_run": 52124214889,
-      "main_ci_url": "https://github.com/kpb-research/ledger-reconciliation-reviewer/actions/runs/52124214889",
+      "main_commit": "48c5e621a3a24ea609f6e698d6e02cdc23507c49",
+      "merged_reviewer_prs": 3,
+      "main_ci_run": 52636134284,
+      "main_ci_url": "https://github.com/kpb-research/ledger-reconciliation-reviewer/actions/runs/52636134284",
       "main_ci_conclusion": "success"
     },
     {
@@ -78,10 +78,10 @@
     },
     {
       "repository": "kpb-research/continuation-receipt-reviewer",
-      "main_commit": "0ff1ef61c1cf9d433b237b8fa453e02a43176254",
-      "merged_reviewer_prs": 1,
-      "main_ci_run": 51886496612,
-      "main_ci_url": "https://github.com/kpb-research/continuation-receipt-reviewer/actions/runs/51886496612",
+      "main_commit": "848b472f79b967087c010a4a3cfe2c1509abbee8",
+      "merged_reviewer_prs": 2,
+      "main_ci_run": 52636121789,
+      "main_ci_url": "https://github.com/kpb-research/continuation-receipt-reviewer/actions/runs/52636121789",
       "main_ci_conclusion": "success"
     }
   ]
