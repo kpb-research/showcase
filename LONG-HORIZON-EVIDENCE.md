@@ -77,6 +77,14 @@ A recorded 31 December portfolio reconciliation checked 539/539 indexed commits 
 
 A separate 22 December recovery receipt independently located all 693/693 specified unique file hashes in the exact recovered package bytes. These are scope-bound custody checks, not additional original commits, a general completeness guarantee, successful runtime acceptance, or proof of seamless native cross-account handoff. They are not added to the later 1,072 recovered commit identities. The source register, original bundles and restricted records remain in controlled custody.
 
+## Release only the useful part: isolated synthetic verifier
+
+In December, a quantitative report's broader historical source archive was retained privately because its ancestry contained references outside the cleared release boundary. Removing a sensitive file from the latest tree would not have removed it from Git history.
+
+A separate isolated synthetic verifier was built as a new parentless root containing only three readable files: a README, verifier and tests. The recorded acceptance was 10/10 tests on Python 3.12 and 10/10 on Python 3.13, five matched evidence packages, and refusal when a referenced PDF was absent. The isolated delivery succeeded without transferring the product's original history.
+
+The verifier and test blobs were subsequently confirmed byte-identical to the ones in the [public ledger reviewer reproducibility release](https://github.com/kpb-research/ledger-reconciliation-reviewer/tree/372ccd45faf7de1124b536b6847324be05022ba4). This is a concrete source-level bridge between earlier engineering and public review, not a claim that the private Quant product, broker inputs, native app binding or historical archive were released. The wider quantitative application remains a separate evidence boundary.
+
 ## How to measure convergence honestly
 
 A portfolio-wide first-pass convergence rate has not been established. The cases above are intentionally selected; they cannot be used as the denominator for one. A prospective run register should bind each authorized implementation attempt to its initial candidate, exact acceptance predicate, output and reviewer result; separate first-pass acceptance, scoped repair, retained failure and unverified outcomes. Report actual elapsed time, fresh/cached input and output where available, and disclose missing receipts. Do not add retries as successes or infer quality from a warm cache.
