@@ -4,6 +4,29 @@
 
 Start with the product and then inspect the specific function that changes the result. The links below are pinned to the released public revision. The named functions are reading entrypoints, not promises of a stable public API. The test links identify verification sources, not new test executions.
 
+## Read the portfolio as a tree
+
+The repository is an index and a small tooling workbench, not a monolithic application. The ten product repositories below hold the actual public reviewer implementations. A logical reading tree for this repository is:
+
+```text
+Showcase
+  README.md                    What this is; run the first exercise
+  INSTALL.md / REVIEW.md       Set up, change an input, inspect the first file
+  cases/                       User-facing questions, decision rules, limits
+  SOURCE-MAP.md / .json        Exact public source paths and entrypoints
+  tools/                       Three local engineering tool families
+  WORKFLOW.md                  Human/controller/writer/receiver roles
+  ENGINEERING-CASE-NOTES.md    Failure, repair and observed verification
+  EVIDENCE-20270101.md          Dated product and historical evidence
+  LONG-HORIZON-EVIDENCE.md      Resource use, oversight and stopping
+  HISTORY.md / CHANGELOG.md    Origin chronology / public milestones
+  RELEASE-EVIDENCE.md          Exact released source pins and hosted checks
+  scripts/ / tests/            Navigation and source-map consistency checks
+  .github/                     Verification workflow and reviewer report form
+```
+
+These entries are grouped by reading purpose, not a dependency graph. Follow a product case to its own repository, then inspect the relevant rule, adapter, test and artifact. The workflow helpers do not replace the domain engines or grant authority. Publication here updates this public index or a separately approved reviewer repository; it is not a deployment of the private product or a live financial service.
+
 ## Source and verification
 
 ### Outcome OS A
