@@ -169,3 +169,17 @@ The original benchmark compared six matched synthetic cases in four alternating 
 On 2 January both saved sample arrays were read from the exact archive. Independent median calculations matched; all 24 pairs in each environment had identical result digests, and mixed hit counts were recomputed. These measurements deliberately include unequal process-start costs; they are not provider prompt-cache rates, model latency, tokens/dollars saved, end-to-end speedup or a live user study.
 
 The dated execution receipt also records six native specialist role assignments (domain, population, arithmetic, separate consumer, Office adapter and producer-side challenge) under a sole integrator. The challenge found real selection, scope, allocation and time defects in the first subject, then new before/after and entry counterexamples on the second. Original failures survived. The selector and spawn acceptance were recorded, but actual backend model assignment and paid cost were not independently measured. This demonstrates bounded division of work and challenge within one producer context; not independent cross-account or native product acceptance.
+
+
+## Historical December 2026 · Fewer calls does not necessarily mean less work
+
+The private applicant R2→R3 alternating composite-journey experiment recorded eight observed samples (two per transport/build) and 4,776 checks. At `30fa371f`, exchange count fell from 391 to 177 per journey: **54.73% fewer calls**, while bytes barely changed. Original sample comparison:
+
+| Transport | R2 elapsed | R3 elapsed | Calls R2 → R3 |
+| --- | ---: | ---: | ---: |
+| Local stdio MCP | 28.3518 s | 27.5667 s | 391 → 177 |
+| Local HTTP | 30.2508 s | 31.7379 s | 391 → 177 |
+
+A lower exchange count did not produce a universal latency, CPU or payload saving. The measured HTTP time increased, and the maximum frame changed from roughly 0.525 MB to 4.195 MB. The exact archived comparison and original package hashes were re-read on 2 January. This is an original local technical tradeoff, not model-token telemetry or a benchmark of a native host.
+
+A separate private SME E1 donor `c661f927` recorded 13 identical authorized artifact chunk requests. With reuse disabled it reconstructed 13 times; bounded reuse reconstructed once, 12/13 hit (92.31%), with the same output bytes. Paired HTML reconstruction medians were 42.583 ms cold versus 6.074 ms warm. The cache stores bounded digests, not permissions or raw payload; the recorded foreign, stale, ungranted, altered-source and revoked controls still refused access. This is local artifact processing, not a provider prompt-cache rate or an end-to-end latency guarantee.
