@@ -93,6 +93,14 @@ The bounded successor (`facf1c6c`) normalized the historical seeds while preserv
 
 This is a traceable historical repair and offline proposal-validator release, not a replay of the actual historical jobs, a guarantee of native cross-seat state mutation, or a public release of the private continuation state. The protected receipts and repository history remain in controlled custody.
 
+## Receiving a checkout is not accepting a product
+
+An earlier cross-seat preflight candidate (`4941aaa9`) added one read-only checkout verification script. It compares the requested repository, full commit, tree and worktree cleanliness; runtime versions and an exact remote-ref read are checked only when required by the assignment. Seven recorded controls used a real synthetic Git repository; six more used mocked remote responses. These are different test populations, not 13 actual remote handoffs.
+
+Subsequent source inspection identified an important limit: local CHECKOUT_MATCH is possible while remote_read is NOT_RUN, and runtime requirements are optional unless supplied. The receipt cannot certify remote access, push authority, writer binding, build, test execution or product acceptance. A bundle restored without a standard remote requires its own verified provenance rather than modifying the remote merely to satisfy preflight.
+
+The original draft and one-file source were read back at their exact identity. This is a historical handoff-tool demonstration and explicit acceptance boundary, not native cross-account orchestration or a public release of the private script.
+
 ## How to measure convergence honestly
 
 A portfolio-wide first-pass convergence rate has not been established. The cases above are intentionally selected; they cannot be used as the denominator for one. A prospective run register should bind each authorized implementation attempt to its initial candidate, exact acceptance predicate, output and reviewer result; separate first-pass acceptance, scoped repair, retained failure and unverified outcomes. Report actual elapsed time, fresh/cached input and output where available, and disclose missing receipts. Do not add retries as successes or infer quality from a warm cache.
