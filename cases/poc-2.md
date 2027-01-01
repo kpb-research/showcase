@@ -26,6 +26,19 @@ An independent Local browser receiver locked fresh inputs: a fee of Rp467,500 le
 
 [Merged PR #3](https://github.com/kpb-research/applicant-cash-reviewer/pull/3) adds six synthetic routes, including plain-bank applicant preparation where monthly surplus can coexist with a funding shortfall. Correction preserves unrelated facts and UNKNOWN issuer visibility. 46 tests and [both hosted browser suites on merged main](https://github.com/kpb-research/applicant-cash-reviewer/actions/runs/52125451907) passed. The earlier cash reviewer remains intact; this is not an issuer approval or application.
 
+## 31 December 2026 · Application intent: preserve economically independent dimensions
+
+The private intent-correction checkpoint `868427e` separated a first-card application from an assumed purchase. The earlier guide already calculated cash; the successor asked for the evidence relevant to the application, then offered a purchase scenario only when the user explicitly needed one. Four additional recorded synthetic route comparisons illustrate that a single approval score would lose information.
+
+| Route distinction | Evidence change | Consequence and preserved quantity |
+| --- | --- | --- |
+| Bank relationship vs income evidence | Payroll support weakens | Preparation changes from bounded next actions to review; burden stays 25%, monthly surplus IDR 3m and illustrative additional room IDR 0.6m. Business turnover is not silently added to personal net income. |
+| Utilization vs recurring obligations | Balance on a documented IDR 10m reference line changes 4m → 6m | Utilization 40% → 60%, available room 6m → 4m; recurring burden remains 20%. A later adverse payment signal separately triggers review. |
+| Permanent vs temporary facility | Permanent 8m, temporary total 12m, balance 4m, requested permanent total 10m | Documented current room 4m, temporary room 8m when valid, hypothetical requested room 6m. At expiry or with missing dates, room at need falls to the documented permanent 4m. No automatic conversion or approval. |
+| Cash already pledged vs a proposed block | Gross deposit 15m with proposed block 10m versus a reported balance already net of the block | Available cash remains 5m, not a second deduction. Requested 8m against pledge 10m gives an illustrative 80%; adverse evidence can still require review. |
+
+Original browser records were re-read, including the retained capacity, decision and separate conditional availability fields. The baseline and final **60 historical export hash records are byte-identical**, covering 15 synthetic records; eight consented revisions and 16 downloads were checked after app and browser restart. The 92 tests and 51 source checks were recorded at this predecessor checkpoint. The later R6 fee-disclosure change remains a separate local successor. These are meaningful application preparation and preservation results, not automated underwriting, native institution integration or human acceptance.
+
 ## Additional public review specification (not the executable slice)
 
 Use a fictional application. Complete the same preparation steps twice from separate copies of one starting state. Let the first save succeed; simulate a reported storage failure in the second.

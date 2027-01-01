@@ -28,6 +28,20 @@ A later local independent synthetic check raised the minimum requirement for one
 
 [Merged PR #5](https://github.com/kpb-research/buyer-constraints-reviewer/pull/5) expands the runnable buyer worksheet, including repair and unit-cost correction that can reverse the economic lead, and refuses conflicting evidence rather than silently resolving it. The 63 focused tests, independent scoped economic replay and [hosted main CI](https://github.com/kpb-research/buyer-constraints-reviewer/actions/runs/52124308043) passed. This is synthetic buying-decision evidence, not a measured market saving.
 
+## 31 December 2026 · Three legitimate buying answers, not one universal winner
+
+The earlier private generalized local engine (`7ef4ec4`) accepted a synthetic five-laptop comparison with an explicitly stated 8,900-point requirement, a 10m IDR ceiling and a named common multicore benchmark protocol. The historical editable CSV was independently read back on 2 January: each adjusted score equals its stated measurement times its declared comparison factor. These are fictional offers, not live listings or measured physical-device performance.
+
+| Option | All-in IDR | Adjusted points | Meets the 8,900 floor? | Decision distinction |
+| --- | ---: | ---: | --- | --- |
+| A | 10.0m | 9,300 | Yes | Highest measured capability within budget |
+| B | 8.0m | 8,832 | No; short by 68 | Highest capability per rupiah, but under the required floor |
+| C | 8.5m | 9,000 | Yes | Cheapest option meeting the floor |
+| D | 5.7m | Unknown | Unknown | Low price cannot establish fit without a measurement |
+| E | 9.8m | 8,924 | Yes | Eligible, but not the best on the selected measures |
+
+A score normalization factor of 0.92 reduced B's supplied 9,600 to 8,832; this is a declared comparison assumption, not proof of a universal OS performance penalty. The CSV and local mobile view distinguish price, eligibility and objective rather than equating best value with permission to buy. The earlier prototype recorded 39 focused tests, 51 saved CSV rows across 17 downloads and 18 signed downloads, with preserved original and corrected editions after restart. Those counts describe the tested local candidate, not a fresh independent receiver, live acquisition or product-wide acceptance. The later app-originated live-model pilot has its own separate scope.
+
 ## Additional review specification
 
 Synthetic illustration: case BUY-01 has offer A at 850 and offer B at 550. Update B to 530, save as revision 2, reopen, download once.
