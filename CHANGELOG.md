@@ -4,6 +4,8 @@ Selected public portfolio milestones, newest first. Dates describe verified rele
 
 ## 2027-01-02 · Flagship integration evidence
 
+- Recovered [applicant-action funding versus affordability and false-predecessor recovery](cases/poc-2.md#historical-23-december-2026--a-lower-monthly-payment-can-still-leave-an-unfunded-start) and [SME receipt-date-only cash correction](cases/poc-3.md#historical-23-december-2026--a-payment-date-can-reverse-cash-feasibility-without-changing-profit). 38 permitted index entries across two exact original archives, actual saved files and one distinct date change checked. Historic import/failure and scope limitations retained; no new product test, lending claim or public source release.
+
 - Reconciled the [exact historical version-addressed reviewer checkpoint](cases/reviewer-web.md#historical-december-2026--a-reviewer-must-be-able-to-return-to-the-exact-edition). Original ZIP, bundle and patch matched; eight recovered commits, all 30 blobs, ten unchanged synthetic records and four original UX readback indices verified. Historical admission/withdrawal semantics are source-inspected, not new behavioral tests. No missing CP05/E1 reconstruction, source release or current pin change.
 
 - Recovered the [original same-host independent trading process receiver](cases/poc-5.md#historical-23-december-2026--a-winning-outcome-cannot-authorize-an-earlier-risk-breach): risk-breach assessment retained after positive simulated payoff; six original first-export/restart pairs, distinct manual and blinded routes. Fifteen permitted index entries and two exact H3 matched; original receiver status scoped, human/market acceptance not asserted. No new runtime or private source release.
