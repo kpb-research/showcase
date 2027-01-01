@@ -65,7 +65,7 @@ A small business owner should be able to describe an idea, understand its econom
 
 ## 1 January 2027 · Measured activity update
 
-The two owner-reported profile displays totalled 20.3B tokens on 1 January; the mixed-date 14-profile estimate is 32.6B. This is not a unique-token census or a measure of engineering efficiency. The dated reconciliation also identifies 1,072 recovered commit SHAs and 146,734 nonblank lines in 11 selected trees. [Scope, skill counters and exact measurement notes](EVIDENCE-20270101.md#1-january-2027--measured-activity-update).
+The two owner-reported profile displays totalled 20.3B tokens on 1 January; the mixed-date 14-profile estimate is 32.6B. This is not a unique-token census or a measure of engineering efficiency. The dated reconciliation also identifies 1,072 recovered commit SHAs and 146,734 nonblank lines in 11 selected trees. [Scope, skill counters and exact measurement notes](EVIDENCE-20270101.md#1-january-2027--measured-activity-update) · [Public Git contribution snapshot](GIT-CONTRIBUTION-20270101.md).
 
 ## 1 January 2027 · Subsequent live model pilots
 
