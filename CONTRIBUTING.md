@@ -4,6 +4,8 @@ Choose one case from [the contribution map](CONTRIBUTIONS.md), run the pinned pu
 
 Before reporting a problem, check whether the same behavior is already recorded in the [engineering case notes](ENGINEERING-CASE-NOTES.md), [changelog](CHANGELOG.md) or [existing public issues](https://github.com/kpb-research/showcase/issues). A useful report distinguishes the observed failure from a proposed cause or possible fix.
 
+The [source map](SOURCE-MAP.md) points to the precise public source and tests. Use the repository issue form for a sanitized reviewer report; see [security reporting boundaries](SECURITY.md) before sharing sensitive findings.
+
 For a reproducible report, include:
 - Exact repository and commit, environment and launch command.
 - A minimal fictional input, expected decision, observed decision and output.

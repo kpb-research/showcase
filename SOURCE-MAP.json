@@ -1,0 +1,336 @@
+{
+  "scope": "Selected inspectable source entrypoints and test files in ten exact public reviewer trees. This index is not an exhaustive call graph, semantic validation, private source release, or production claim. Remote path and symbol inventory was read at assembly; CI checks mapping consistency against the release snapshot, not remote execution.",
+  "repositories": [
+    {
+      "repository": "kpb-research/outcome-os-a-reviewer",
+      "main_commit": "bc4e5df99b6f2328a9452c62b5414e275fdfcb8b",
+      "title": "Outcome OS A",
+      "source": [
+        {
+          "path": "kernel.js",
+          "symbols": [
+            "capacityIntake",
+            "capacityCorrect",
+            "capacityCommand"
+          ]
+        },
+        {
+          "path": "replay.cjs",
+          "symbols": [
+            "run",
+            "resume"
+          ]
+        },
+        {
+          "path": "workroom/record.py",
+          "symbols": [
+            "apply",
+            "download"
+          ]
+        }
+      ],
+      "tests": [
+        "tests/reproducibility.py",
+        "workroom/test_work.py"
+      ],
+      "boundary": "Count-based work and bounded revision/approval behavior; not a general semantic or native workroom claim."
+    },
+    {
+      "repository": "kpb-research/applicant-cash-reviewer",
+      "main_commit": "520a9eec000475279990ff29e3695ace2509f9fb",
+      "title": "Applicant preparation",
+      "source": [
+        {
+          "path": "p2slice/loan_math.py",
+          "symbols": [
+            "_loan_math"
+          ]
+        },
+        {
+          "path": "preparation/review.py",
+          "symbols": [
+            "review"
+          ]
+        },
+        {
+          "path": "preparation/sheet.py",
+          "symbols": [
+            "prepare",
+            "correct",
+            "reopen"
+          ]
+        }
+      ],
+      "tests": [
+        "tests/test_review.py",
+        "tests/test_corrections.py",
+        "tests/test_preparation.py",
+        "tests/test_worksheet_io.py"
+      ],
+      "boundary": "Synthetic funding and affordability, versioned preparation; not lender decisions."
+    },
+    {
+      "repository": "kpb-research/buyer-constraints-reviewer",
+      "main_commit": "a60e306dd715bb038a0c7d984c5153ee7d7a6614",
+      "title": "Buying decisions",
+      "source": [
+        {
+          "path": "rd1/order_cost.py",
+          "symbols": [
+            "parse",
+            "assess"
+          ]
+        },
+        {
+          "path": "rd1/buyer_policy.py",
+          "symbols": [
+            "extract"
+          ]
+        },
+        {
+          "path": "examples/buying/decisions.py",
+          "symbols": [
+            "evaluate"
+          ]
+        }
+      ],
+      "tests": [
+        "tests/test_constraints.py",
+        "tests/test_evidence_boundaries.py",
+        "checks/test_value.py"
+      ],
+      "boundary": "Bounded offer constraints, cost and comparisons; not live purchasing or market completeness."
+    },
+    {
+      "repository": "kpb-research/sme-cash-timing-reviewer",
+      "main_commit": "f704080d7092ff0f7a023df4069a03c0ba141ebb",
+      "title": "SME cash timing",
+      "source": [
+        {
+          "path": "smecash/order.py",
+          "symbols": [
+            "compute"
+          ]
+        },
+        {
+          "path": "smecash/term_core.py",
+          "symbols": [
+            "quote",
+            "peak"
+          ]
+        },
+        {
+          "path": "smecash/check.py",
+          "symbols": [
+            "check"
+          ]
+        }
+      ],
+      "tests": [
+        "tests/test_review.py",
+        "examples/browser_check.py"
+      ],
+      "boundary": "Synthetic cash rights, payment ordering and timing; collateral evaluation not included."
+    },
+    {
+      "repository": "kpb-research/reviewer-front-door",
+      "main_commit": "162b91f3a260d91fd93d077c983cbe8e575eb6f2",
+      "title": "Reviewer front door",
+      "source": [
+        {
+          "path": "Open_local.py",
+          "symbols": [
+            "main"
+          ]
+        },
+        {
+          "path": "kit/launch.py",
+          "symbols": [
+            "verify",
+            "serve",
+            "stop_all"
+          ]
+        }
+      ],
+      "tests": [
+        "tests/test_launcher.py",
+        "tests/static_check.py",
+        "tests/browser_check.py"
+      ],
+      "boundary": "Local reader/launcher; first-file and revision exercise, not a hosted service."
+    },
+    {
+      "repository": "kpb-research/trading-process-reviewer",
+      "main_commit": "643f9683579ba4a9837cdac092635837a34bb572",
+      "title": "Trading process",
+      "source": [
+        {
+          "path": "asof/episode.py",
+          "symbols": [
+            "visible",
+            "geometry",
+            "process"
+          ]
+        },
+        {
+          "path": "asof/manual.py",
+          "symbols": [
+            "evaluation"
+          ]
+        },
+        {
+          "path": "asof/risk.py",
+          "symbols": [
+            "full_fill",
+            "sampled_decline"
+          ]
+        }
+      ],
+      "tests": [
+        "test_review.py",
+        "test_timeline.py"
+      ],
+      "boundary": "Staged synthetic observations and risk/process evidence; no brokerage or advice."
+    },
+    {
+      "repository": "kpb-research/portfolio-reviewer",
+      "main_commit": "ff25fd773b0af1c08ef6966166bed097d1801345",
+      "title": "Integrated reviewer",
+      "source": [
+        {
+          "path": "review.py",
+          "symbols": [
+            "main"
+          ]
+        },
+        {
+          "path": "desk/pins.py",
+          "symbols": [
+            "verify_sources",
+            "setup"
+          ]
+        },
+        {
+          "path": "desk/runner.py",
+          "symbols": [
+            "run",
+            "reopen",
+            "verify_folder"
+          ]
+        },
+        {
+          "path": "desk/evidence.py",
+          "symbols": [
+            "smoke",
+            "verify"
+          ]
+        }
+      ],
+      "tests": [
+        "tests/test_harness.py",
+        "tests/browser.py",
+        "decisions/test_decisions.py"
+      ],
+      "boundary": "Public harness, pinned source and replay; separate from private application slices."
+    },
+    {
+      "repository": "kpb-research/ledger-reconciliation-reviewer",
+      "main_commit": "48c5e621a3a24ea609f6e698d6e02cdc23507c49",
+      "title": "Ledger and quantitative evidence",
+      "source": [
+        {
+          "path": "ledger.py",
+          "symbols": [
+            "compute"
+          ]
+        },
+        {
+          "path": "verify.py",
+          "symbols": [
+            "ledger_check",
+            "compare_correction",
+            "review"
+          ]
+        },
+        {
+          "path": "tear_sheet/engine.py",
+          "symbols": [
+            "analyze"
+          ]
+        },
+        {
+          "path": "tear_sheet/equity.py",
+          "symbols": [
+            "analyze_equity"
+          ]
+        }
+      ],
+      "tests": [
+        "test_reviewer.py",
+        "test_verify.py",
+        "tear_sheet/test_analysis.py"
+      ],
+      "boundary": "Synthetic cash and equity coverage; no invented NAV or incomplete-data return."
+    },
+    {
+      "repository": "kpb-research/decision-studio-reviewer",
+      "main_commit": "a9332d27fea0f34ad369442986d23edd08aa09ab",
+      "title": "Decision Studio",
+      "source": [
+        {
+          "path": "model.mjs",
+          "symbols": [
+            "calculate",
+            "crossover",
+            "timeWindow"
+          ]
+        },
+        {
+          "path": "snapshot.mjs",
+          "symbols": [
+            "snapshot",
+            "fromFile"
+          ]
+        },
+        {
+          "path": "report.mjs",
+          "symbols": [
+            "report"
+          ]
+        }
+      ],
+      "tests": [
+        "test_studio.mjs"
+      ],
+      "boundary": "Synthetic economic work-path comparison and portable state."
+    },
+    {
+      "repository": "kpb-research/continuation-receipt-reviewer",
+      "main_commit": "848b472f79b967087c010a4a3cfe2c1509abbee8",
+      "title": "Continuation receipt",
+      "source": [
+        {
+          "path": "continuation/update.py",
+          "symbols": [
+            "validate",
+            "propose"
+          ]
+        },
+        {
+          "path": "checks/model.py",
+          "symbols": [
+            "binding",
+            "attempt",
+            "verify"
+          ]
+        }
+      ],
+      "tests": [
+        "continuation/test_update.py",
+        "continuation/test_cli.py",
+        "checks/test_checks.py"
+      ],
+      "boundary": "Offline proposal checks only; no live dispatch, identity or authority."
+    }
+  ]
+}

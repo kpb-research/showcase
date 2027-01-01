@@ -84,6 +84,37 @@ def document_link_errors(root):
     return errors
 
 
+
+def source_map_errors(snapshot, inventory, markdown):
+    """Check the dated source map against the release pins and rendered links."""
+    expected = {row["repository"]: row["main_commit"] for row in snapshot["repositories"]}
+    rows = inventory.get("repositories", [])
+    got = {}
+    errors = []
+    for row in rows:
+        repo, pin = row["repository"], row["main_commit"]
+        if repo in got:
+            errors.append(f"duplicate repository: {repo}")
+        got[repo] = pin
+        base = f"https://github.com/{repo}/blob/{pin}/"
+        if not row["source"] or not row["tests"]:
+            errors.append(f"missing source or test references: {repo}")
+        for item in row["source"]:
+            target = base + item["path"]
+            matches = [line for line in markdown.splitlines() if f"]({target})" in line]
+            if not item["symbols"] or not any(
+                all(f"`{symbol}`" in line for symbol in item["symbols"])
+                for line in matches
+            ):
+                errors.append(f"source map missing linked entrypoints: {repo}/{item['path']}")
+        for test in row["tests"]:
+            if f"]({base}{test})" not in markdown:
+                errors.append(f"source map missing linked test: {repo}/{test}")
+    if got != expected:
+        errors.append("source map repository set or exact pin mismatch")
+    return errors
+
+
 def main():
     root = Path(__file__).resolve().parents[1]
     snapshot = json.loads((root / "RELEASES.json").read_text())
@@ -102,9 +133,12 @@ def main():
         assert row["main_ci_url"] == f'https://github.com/{repo}/actions/runs/{row["main_ci_run"]}'
         assert f'https://github.com/{repo}/commit/{sha}' in table
         assert row["main_ci_url"] in table
+    source_map = json.loads((root / "SOURCE-MAP.json").read_text())
+    map_errors = source_map_errors(snapshot, source_map, (root / "SOURCE-MAP.md").read_text())
+    assert not map_errors, map_errors
     errors = document_link_errors(root)
     assert not errors, errors
-    print("PASS: 10 exact repository/CI references, totals, local links and Markdown heading anchors; HTTP(S) syntax checked.")
+    print("PASS: 10 exact repository/CI references, totals, source map pin and link consistency, local links and Markdown heading anchors; HTTP(S) syntax checked.")
     print("Remote availability and visual rendering are verified separately.")
 
 

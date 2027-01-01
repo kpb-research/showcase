@@ -1,0 +1,53 @@
+name: Reviewer observation
+description: Report a reproducible behavior difference, confusing instruction, or broken reviewer link.
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Use fictional inputs only. Search existing reports first. Do not include real financial records, personal data, credentials, private prompts or sensitive security findings.
+  - type: input
+    id: target
+    attributes:
+      label: Reviewer repository and exact revision
+      description: Include the commit or dated reviewer edition so the observation can be reproduced.
+    validations:
+      required: true
+  - type: textarea
+    id: environment
+    attributes:
+      label: Environment and launch command
+      description: OS, runtime versions, browser if used, and how you started the reviewer.
+    validations:
+      required: true
+  - type: textarea
+    id: reproduce
+    attributes:
+      label: Steps and fictional input
+      description: Which case did you run, and which one fact did you change?
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: Expected result and retained facts
+    validations:
+      required: true
+  - type: textarea
+    id: observed
+    attributes:
+      label: Observed result
+      description: Include the first output or a redacted error, with its revision if visible. State whether this was a live browser observation, a CLI check, or a saved/reopened artifact.
+    validations:
+      required: true
+  - type: textarea
+    id: analysis
+    attributes:
+      label: Optional root-cause observation or limitation
+      description: Distinguish confirmed behavior from a proposed explanation.
+  - type: checkboxes
+    id: disclosure
+    attributes:
+      label: Public sharing
+      options:
+        - label: This report contains only fictional or public material, with no confidential information.
+          required: true

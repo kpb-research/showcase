@@ -17,7 +17,7 @@ Start with a working product, then inspect the implementation or method that mad
 | Decision economics | [Decision Studio](https://github.com/kpb-research/decision-studio-reviewer) | Compare alternatives without inventing a cost or outcome. |
 | Continuity | [Receipt replay](https://github.com/kpb-research/continuation-receipt-reviewer) | Retry, stale predecessor or changed duplicate are distinguished. |
 
-[Exact release pins and CI](RELEASE-EVIDENCE.md) · [Five-minute review route](REVIEW.md).
+[Exact release pins and CI](RELEASE-EVIDENCE.md) · [Source and function map](SOURCE-MAP.md) · [Five-minute review route](REVIEW.md).
 
 ## Inspect the engineering method
 
