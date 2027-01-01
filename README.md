@@ -23,7 +23,7 @@ python3.12 review.py doctor
 python3.12 review.py serve
 ```
 
-First setup fetches exact public source pins; subsequent exercises run offline. Open the printed loopback address. Change one fact, run it again, and compare the result or editable file. Ctrl+C stops the local reviewer. [Full launcher instructions](https://github.com/kpb-research/portfolio-reviewer/tree/ff25fd773b0af1c08ef6966166bed097d1801345) · [Reviewer guide](REVIEW.md)
+First setup fetches exact public source pins; subsequent exercises run offline. Open the printed loopback address. Change one fact, run it again, and compare the result or editable file. Ctrl+C stops the local reviewer. [Setup and troubleshooting](INSTALL.md) · [Full launcher instructions](https://github.com/kpb-research/portfolio-reviewer/tree/ff25fd773b0af1c08ef6966166bed097d1801345) · [Reviewer guide](REVIEW.md)
 
 ## Seven work samples
 
