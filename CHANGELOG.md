@@ -1,0 +1,40 @@
+# Changelog
+
+Selected public portfolio milestones, newest first. Dates describe verified release or documentation checkpoints, not all development activity. The exact public source pins and hosted checks are in [Release evidence](RELEASE-EVIDENCE.md). The private product history and historical receipts are separate.
+
+## 2027-01-01 · Evidence and reviewer experience
+
+### Added
+- Product-first portfolio entry and clearer reviewer navigation; prior detailed evidence remains available.
+- Original source-available Bukti Kerja proof-of-work app, bounded Phase Advisor and sanitized workflow receipt tools, with synthetic checks. [Contributions](CONTRIBUTIONS.md).
+- Historical live-model pilot summaries, paired offline allocation evidence, independent economic replays and human oversight examples. [Detailed evidence](EVIDENCE-20270101.md), [long-horizon engineering](LONG-HORIZON-EVIDENCE.md) and [engineering case notes](ENGINEERING-CASE-NOTES.md).
+- Concrete case notes for first-file and mobile usability, asynchronous regression, independent economic verification, semantic-gate diagnosis and source-linked portfolio revision.
+
+### Fixed
+- Navigation and malformed URL regression tests for the public index.
+- Reviewer presentation now separates run instructions, product cases, detailed evidence and this changelog. Earlier README heading links remain present; the previously published evidence body is preserved in the dated page.
+
+### Scope
+Evidence and documentation updates are not new private product releases. No public source pins were advanced by this Showcase presentation change. [Original proof app and SME replay commit](https://github.com/kpb-research/showcase/commit/d9550f9ff073ea5052ab8a74f3f5871ca9ae1fe7) · [Engineering case notes commit](https://github.com/kpb-research/showcase/commit/9ae229a33fbe74f60511bfbe869628a9382494dc) · [Portfolio revision evidence commit](https://github.com/kpb-research/showcase/commit/a70f174e48f6ff17d74ca524c319289e8884a0ff).
+
+## 2026-12-30 · Final public reviewer edition
+
+Six reviewer PRs advanced five public repository pins from the 28 December snapshot. All ten exact main revisions had passing hosted CI.
+
+| Changed reviewer | Previous main | Released main |
+| --- | --- | --- |
+| Outcome OS A | 2c71b591 | [bc4e5df9](https://github.com/kpb-research/outcome-os-a-reviewer/commit/bc4e5df99b6f2328a9452c62b5414e275fdfcb8b) |
+| Reviewer front door | b25d2b71 | [162b91f3](https://github.com/kpb-research/reviewer-front-door/commit/162b91f3a260d91fd93d077c983cbe8e575eb6f2) |
+| Integrated portfolio reviewer | c31386c6 | [ff25fd77](https://github.com/kpb-research/portfolio-reviewer/commit/ff25fd773b0af1c08ef6966166bed097d1801345) |
+| Ledger reconciliation | 372ccd45 | [48c5e621](https://github.com/kpb-research/ledger-reconciliation-reviewer/commit/48c5e621a3a24ea609f6e698d6e02cdc23507c49) |
+| Continuation receipt | 0ff1ef61 | [848b472f](https://github.com/kpb-research/continuation-receipt-reviewer/commit/848b472f79b967087c010a4a3cfe2c1509abbee8) |
+
+The release preserves the distinct earlier portable installation requirements. [30 December exact release table](RELEASE-EVIDENCE.md) · [Machine-readable snapshot](RELEASES.json).
+
+## 2026-12-28 · Public reviewer baseline
+
+Ten runnable public reviewer repositories at exact main revisions, 24 merged reviewer PRs, all ten with passing hosted main CI recorded at that checkpoint. [28 December release table](RELEASE-EVIDENCE-20261228.md) · [Machine-readable snapshot](RELEASES-20261228.json).
+
+Earlier provenance, recorded pilot outcomes and retained failures are documented in the [dated portfolio record](README-DETAIL-20261230.md). The Git history remains the source for individual changes; this changelog does not reconstruct unverified release dates.
+
+[Portfolio overview](README.md) · [How to review](REVIEW.md) · [Reproducibility and reporting](CONTRIBUTING.md)
