@@ -75,6 +75,14 @@ A separate 18 December PoC-2 candidate, `74dcf8b`, exercised one fictional R6 ca
 
 Eight first exports matched stored bytes. The recorded scoped checks covered separate app and MCP revisions, reload/restart, exact resource replay, refusal of unapproved, stale and cross-profile writes, and an unchanged repeated commit returning ALREADY_SAVED. A read-only specialist independently recomputed the financial expectations and inspected the first files; that was not a separate fresh independent product execution. Native host access, actual applicant acceptance and the overall release gate remained open. This is local credit-preparation evidence, not a credit decision or live lender connection.
 
+## Historical Outcome OS: a no-change instruction must not revoke approval
+
+The independent December AO-04 review of frozen candidate `5a808fc` retained **SCOPED_FAIL** even though many separate controls passed. Two complete cross-sentence clarification replies and one explicit pinned-source clarification remained held (A1). An instruction to retain already approved wording invalidated the prior approval and made the previously approved output unavailable (B1). Genuine missing-value protection and subsequent explicit resolution passed (B2).
+
+The reviewer used normal local Chrome and a separately frozen synthetic oracle; 37 Word and three PowerPoint files were opened, including 14 before/after Word pairs. The actual numeric corrections matched independent arithmetic, and separate restart, authority and selection controls passed. Those positive checks did not override the failed clarification and no-change gates. The candidate remained held.
+
+The engineering lesson is that preserving an approved decision is its own acceptance predicate: a system must distinguish a meaningful edit from an explicit no-op, and distinguish correct safety refusal from failure to complete a valid clarification. This is a separate historical negative result, not a regression demonstrated on the current portfolio or broad proof of native acceptance. No model provider was invoked in that scoped review.
+
 ## Outcome OS: diagnose the layer before spending again
 
 Ordinary-feasibility language could reach a correct calculation only with manual intervention. On an earlier semantic handoff, the independent receiver exercised 21 of 28 distinct turns; seven remained unreachable. A subsequent admission change let three complete documents and two follow-ups reach the offline proposer, but only one document passed verification and both follow-ups stopped before preview.
