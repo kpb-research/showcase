@@ -86,6 +86,14 @@ A separate earlier Outcome OS A candidate, `7059100`, demonstrated a local synth
 
 This is historical, bounded producer evidence on a separate frozen candidate, not a claim about the current public source, cross-product orchestration, native ChatGPT acceptance or independent human acceptance. The original receipt was PARTIAL at freeze; later private package custody/readback was recorded separately. No private files or source are published here.
 
+## Historical Codex app-server integration milestone — November 2026
+
+The private C25 Workbench v1.0.2 candidate (`7c7e88d`, 21 November) recorded actual local Codex CLI app-server/MCP calls. The app-server discovered three tool schemas, exercised inspect, execute and replay, rejected premature execution and revoked access, and reused a completed request without duplicating work.
+
+Two separately authenticated synthetic accounts exercised distinct roles: an amended worksheet changed the decision, required renewed approval, and could be accepted only by the authorized reviewer; a revoked session lost access. The exact package preserved 75/75 pinned D145 files and 89/89 pinned credit-preparation files. Three fresh-extraction smoke journeys passed in 14.636 seconds.
+
+This is a bounded historical local/native Codex app-server observation, not hosted ChatGPT connector or GUI installation acceptance, real human review, or live model inference. Provider execution was unavailable and attempted zero calls. No original private source, account records or receipts are published in this summary.
+
 ## The bigger product direction
 
 A small business owner should be able to describe an idea, understand its economics, decide what to buy, prepare financing options and leave with useful editable work. The individual engines contribute different kinds of economic judgment. The shared work record, corrections and approval should make those tools work together without requiring the user to orchestrate them. [Read the product direction](PRODUCT-DIRECTION.md).
