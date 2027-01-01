@@ -22,7 +22,7 @@ Three Sky Dive-assisted operator trials on December 26 reached their intended lo
 
 Stable context and focused receipts may also reduce costly repeated source discovery. A recorded receiver run reported 98.3% input cache reuse. A separate measured sample of nine execution profiles reported 97.2% weighted input cache reuse. Neither figure is a portfolio-wide current cache ratio, and the causal savings from the receipt workflow have not been isolated in a controlled experiment.
 
-The goal is useful, verifiable work per unit of time and compute, not artificially increasing token, commit or task counts. Private source records, account details and test oracles remain excluded.
+The goal is useful, verifiable work per unit of time and compute, not artificially increasing token, commit or task counts. [Selected long-horizon run measurements and failure-to-repair evidence](LONG-HORIZON-EVIDENCE.md) explain the measured scope and remaining first-pass convergence gap. Private source records, account details and test oracles remain excluded.
 
 ## Runnable supporting evidence
 

@@ -1,0 +1,32 @@
+# Long-horizon engineering: selected observations
+
+This work began with domain judgment, not software-engineering credentials. I set the problem, test the visible result, and decide when to correct, continue or stop; AI coding agents implement the changes. The point of a long turn is an accepted useful outcome, not a high token count.
+
+## Measured model-request reuse
+
+The following are recorded input-token measurements from separate, deduplicated execution traces, not estimates of portfolio-wide compute or savings.
+
+| Observed execution | Requests | Input tokens | Cached input | Fresh input | Output tokens |
+| --- | ---: | ---: | ---: | ---: | ---: |
+| Outcome OS A, long continuation | 122 | 18,388,128 | 18,158,400 (98.7507%) | 229,728 | 59,232 |
+| Separate xHigh continuation | 31 | 7,059,367 | 6,797,905 (96.296%) | 261,462 | 15,064 |
+
+An earlier nine-profile sample across 2,017 turns measured 97.214% weighted input-cache reuse. In the 31-request trace, the first request was 5.03% cached and the next 99.92%. These are separate scope-bound observations, not a synchronized 14-profile measurement. The owner used human steering between execution turns, preserving stable instructions and exact checkpoints where appropriate. Stable prefixes and continuity may contribute to reuse; no controlled causal effect has been measured.
+
+Displayed lifetime token counts include mixed dates and execution populations, and the recorded source footprint is a snapshot of selected trees, not net lines produced during those requests. Dividing those counts does not measure coding efficiency, retry churn, billed cost or individual engineering authorship. Cached input does not establish correctness, cheap output, equivalent subscription entitlement or actual platform compute allocation.
+
+## What failed, what changed, what was preserved
+
+| Selected case | Failure and diagnosis | Repair and evidence | Acceptance boundary |
+| --- | --- | --- | --- |
+| Applicant cash, fee presentation | A compact bilingual result implied insufficient funding when the full payout actually covered the need and separate fee cash was available. Earlier testing did not cover that distinction. | Three presentation files changed; original engine and previous five scenarios preserved. The successor displayed payout, separate fee coverage, actual shortfall and economic net distinctly. 12 focused tests, 40 screenshots and four byte-identical historical downloads after restart. | Scoped producer acceptance; not native or new independent human acceptance. |
+| Outcome OS, semantic intake and export | Earlier natural-language intake encountered HTTP 422 before calculation. In a subsequent live workshop case, changing rent invalidated the previous result and approval. | Scoped repair, independent mathematical facts: projected profit $192 became a $68 loss; break-even changed from 40 to 51 tickets; stale request rejected. Fresh approval and first editable Excel after restart, 19 formulas checked. | Three actual model calls in the workshop case; scoped producer verification, separate from current public source. |
+| Reviewer delivery | Independent receiver identified eight hard-coded walkthrough ports and two truncated evidence hyperlinks. Exact calculations and package bytes were intact. | Repair generated routes and full links, not engines; later public Showcase validator adds seven targeted anchor/path/URL regression cases. | Public repository CI confirms the new checks, not exhaustive visual or human acceptance of every page. |
+
+Public implementations and the specific boundaries are linked in the [contribution map](CONTRIBUTIONS.md), [engineering status](ENGINEERING-STATUS.md), [recorded live pilot](README-DETAIL-20261230.md#28-december-2026--live-ai-pilot-evidence) and [reviewer guide](REVIEW.md). Selected detailed receipts remain in controlled reviewer custody. No raw prompts, account identifiers, private sources or independent test oracles are published here.
+
+## How to measure convergence honestly
+
+A portfolio-wide first-pass convergence rate has not been established. The cases above are intentionally selected; they cannot be used as the denominator for one. A prospective run register should bind each authorized implementation attempt to its initial candidate, exact acceptance predicate, output and reviewer result; separate first-pass acceptance, scoped repair, retained failure and unverified outcomes. Report actual elapsed time, fresh/cached input and output where available, and disclose missing receipts. Do not add retries as successes or infer quality from a warm cache.
+
+The intended operational improvement is **cost per accepted outcome**, with correctness, user comprehension, revision integrity and justified stopping as the primary gates.
