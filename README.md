@@ -80,6 +80,12 @@ The original artifacts and full receipts remain in controlled reviewer custody. 
 
 [Recorded live AI pilot evidence, prior milestones, limitations and measured work](README-DETAIL-20261230.md#28-december-2026--live-ai-pilot-evidence) preserves the original dated overview in full, including failures. Recorded model-mediated trials are external pilot evidence; they do not establish native ChatGPT integration, general accuracy or human acceptance.
 
+## Historical multi-format delivery milestone — December 2026
+
+A separate earlier Outcome OS A candidate, `7059100`, demonstrated a local synthetic correction from 72 to 75 cards with renewed approval and revised Word, Excel and PowerPoint files. Its recorded producer receipt reports six original Office files read back, 6/6 paired tasks accepted versus 0/6 on the protected baseline, 30 downloads, four restarts and 12 stale denials. It also reports 14/14 offline replay groups, 51/51 Node tests and detection of 10/10 deliberate defects; these groups overlap and must not be summed.
+
+This is historical, bounded producer evidence on a separate frozen candidate, not a claim about the current public source, cross-product orchestration, native ChatGPT acceptance or independent human acceptance. The original receipt was PARTIAL at freeze; later private package custody/readback was recorded separately. No private files or source are published here.
+
 ## The bigger product direction
 
 A small business owner should be able to describe an idea, understand its economics, decide what to buy, prepare financing options and leave with useful editable work. The individual engines contribute different kinds of economic judgment. The shared work record, corrections and approval should make those tools work together without requiring the user to orchestrate them. [Read the product direction](PRODUCT-DIRECTION.md).
