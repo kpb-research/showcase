@@ -49,6 +49,14 @@ Kukuh authorized targeted repair of control metadata, then required a fresh, rea
 
 This is a historical, bounded procedural evidence record, not a new rerun, a semantic corpus validation, a calibrated model benchmark or evidence of perfectly isolated contexts. The original records and detailed recovery evidence remain in controlled custody.
 
+### Durable source preservation across input formats
+
+On 11 September WIB (Field Lab D01), an intake report counted 21 attachments but acknowledged that message-body text was not separately counted or persisted. Kukuh challenged the denominator and submitted a bounded correction: preserve the already verified attachments, materialize the body text with stable identities and hashes, and measure subsequent batches against actual preserved content.
+
+The recovery report records 29 additional body blocks and 50 total input occurrences. Its later read-only checks matched 29/29 body hashes, character counts and original-message text substrings. This illustrates a distinct intake problem: content visible in a conversation is not necessarily present in a durable evidence bundle.
+
+This is historical, bounded source preservation, not proof of full conversation completeness, semantic fidelity or measured savings. The agent disclosed and corrected the gap; Kukuh required the preservation gate. Original message contents and source identifiers remain in controlled custody.
+
 ### Source membership before model comparison
 
 On 10 September WIB (Field Lab D02), a shadow intake run reported PASS for 20 source occurrences. A subsequent challenger was instructed to preserve its result before reading earlier scores. Instead of accepting the previous totals, it retained a blocked result: 0/20 independently identifiable members, despite the existence of a larger manifest.
