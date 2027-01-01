@@ -59,6 +59,16 @@ Earlier, a manual trading browser test also caught action buttons behaving like 
 
 The private R9 candidate is in the reviewer kit, not a public source release. [Trading process](https://github.com/kpb-research/trading-process-reviewer) and [ledger reconciliation](https://github.com/kpb-research/ledger-reconciliation-reviewer) are separate runnable public exercises. Scope: historical local producer verification only, synthetic books; no broker integration, real performance, production authority or broad independent acceptance.
 
+## Historical Outcome OS independent approval and import replay
+
+The 1 December AO-08 independent reviewer adjudicated a separate frozen candidate, `142712b`, with no reviewer edits to the product branch. The F02 and F04 cases and required sentinels passed within their stated synthetic scope.
+
+- Selective retention: correcting attendance to 19 produced USD 186 while price, variable cost and fixed-cost source objects retained their histories. Stale exports were refused in four formats.
+- Partial correction: fixed cost USD 475 applied while the price amount remained unresolved. Verification, endorsement, approval and export were held across restart and a private import. An explicit USD 59 price with attendance 18 produced USD 263. The original and imported work required separate fresh approvals; accepting the original did not authorize the import. Corresponding TXT, Markdown, DOCX and PPTX downloads matched across records.
+- The independent run recorded 454 HTTP exchanges and 17 checked HTTP downloads; a separate Chrome run recorded 23 transitions and five actual downloads matching HTTP equivalents byte-for-byte. Six focused prior regression tests and fresh-store replay of both released cases passed. These are separate observation populations, not an additive test count.
+
+This was exact historical independent technical acceptance for F02/F04, not broad natural-language acceptance, later integrated A acceptance, hosted native integration or human use. Observed approvals used zero provider calls. The public [Outcome OS case](cases/outcome-os.md) remains a separate bounded reviewer edition.
+
 ## Outcome OS: diagnose the layer before spending again
 
 Ordinary-feasibility language could reach a correct calculation only with manual intervention. On an earlier semantic handoff, the independent receiver exercised 21 of 28 distinct turns; seven remained unreachable. A subsequent admission change let three complete documents and two follow-ups reach the offline proposer, but only one document passed verification and both follow-ups stopped before preview.
