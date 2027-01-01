@@ -54,3 +54,15 @@ A synthetic statement lists fees of 11 units; its matched ledger shows 10 units.
 **Evidence to inspect:** A source-linked reconciliation row for each transaction. No genuine trading or broker records are included.
 
 The public exercise is a sanitized review specification, not a recording, live demo, original test oracle, or rerun of the private build. Constructed values are not customer, applicant or broker data.
+
+
+## Historical 21 December 2026 · Test the trading method, not only the payoff
+
+The earlier private owner-preview `613f39dc` separated several distinct synthetic populations rather than claiming that visual evidence, size, risk and closed results are empirically linked.
+
+- Fixed 12-pair comparison: annotation-based judgment matched 11 outcomes versus 10 for the parameter method; within the decision deadline the counts reversed to 8 versus 10. The declared hypothesis was **NOT_SUPPORTED**. These are timing controls, not observed human speed or a model benchmark.
+- Same 10 losses, different path: the longest portfolio loss run moved from 1 to 10. The high-regime longest run moved 1→2 and low-regime 1→8, with each regime's loss count unchanged. Missing position direction remained unknown.
+- The held-out rare-payoff control used a declared 4R threshold. One of four flagged candidates reached it; candidate net was +3.52R, but without the largest +4.40R result it was −0.88R. The result demonstrates sensitivity to one extreme observation, not strategy edge or forecast probability.
+- A separate fixed synthetic execution path reconciled 1,720 reference gross cents less 430 sizing, 12 execution and 6 fee cents to 1,272 net cents. The recorded entry risk was 246 cents versus 328 budget; neither the positive result nor later evidence changes that entry comparison.
+
+The original producer reported 43 regression tests, 19 browser workshop reports, identical restoration and 17,580 synthetic numerical comparisons with zero recorded discrepancies. Those comparison counts are not independently executed tests. The later owner issue report remained unverified on this exact revision; the newer trading checkpoints are separate. On 2 January, the original evidence ZIP passed CRC, all 71 manifest hashes matched, and the first saved browser JSON matched its recorded digest; the arithmetic and hypothesis verdict were read back from those actual archived outputs. No real brokerage dataset, human skill assessment, causal attribution, native integration or production claim.

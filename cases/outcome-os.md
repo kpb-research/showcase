@@ -80,3 +80,14 @@ Open a synthetic draft with the price unset. Ask what the price is; close and re
 **Evidence to inspect:** The actual downloadable file and its revision, not an acknowledgement.
 
 The public exercise is a sanitized review specification, not a recording, live demo, original test oracle, or rerun of the private build. Constructed values are not customer, applicant or broker data.
+
+
+## Historical 21–22 December 2026 · Demand, promise and price are different facts
+
+In the private synthetic service-work checkpoint `18a477c3`, two briefs differed solely in the position of the request for Word. The earlier producer route already recognized photography and Word correctly, so the repair did not replace the router. It addressed the false equivalence between the requested quantity and the capacity the provider could promise, plus informational questions and compatible unit pricing.
+
+Both revised briefs recognized 17 requested photos and asked how many could actually be finished. Answering 12 yielded the deliverable scope without inventing money. A price question did not modify revision 2. Confirmation of $18 per photo produced an approved $216 proposal; a hypothetical 16 photos produced $288 without changing the approved scope. A real correction to 14 photos yielded $252, preserving the initial 17-request history, rate, gallery and deadline. The other brief remained identical. Stale and pre-approval downloads returned HTTP 409. The first newly approved Word after cold restart recorded 14 photos and $252, with four matching screen sections.
+
+The original 25 targeted producer tests passed. On 2 January the exact evidence ZIP and all 62 manifest entries matched, including the first Word digest, recorded office-edit/reopen control and saved revision JSON. This is an earlier bounded English service route, not general language or independent human acceptance. Download approval was not permission to send, buy or start production.
+
+A separate historical `8746730f` verification used an isolated offline Debian ARM64 VM on the same physical Mac and same operator. The checker recorded 55 runtime files and 11 relay files matching Git blobs, 47 evidence and 61 review entries matching manifests, and no rebuild or re-execution. The archived sequence preserved 91 → 0 → 153 notebooks across real edits; a scenario of 160 left the approved 91 unchanged. The exact first revision-3 Word was separately retrieved from owner storage and its original bytes verified on 2 January: 153 notebooks, $520.20, one delivery, download permission only. One other account's metadata read was unavailable, so this remains isolated technical verification rather than independent cross-account user acceptance. No new product or hosted test.

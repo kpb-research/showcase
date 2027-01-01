@@ -112,3 +112,10 @@ An independent declared synthetic source with complete marks, contract and obser
 | QD-12 / Winston · independent receiver / director | Replayed exact frozen candidate and independently verified 106 tests, PDF/text values/status, partial evidence, marked exposure and historical sizing/bootstrap. |
 
 This is the same Dot-only execution route: no new separate Work/Codex dispatch or paid model API call was used for this stage; allowance consumption was not measured. Private donor source, fixtures and independent oracles remain controlled. Public engine pins and sealed submission are unchanged.
+
+
+## Historical 22 December 2026 · A calendar is an evidence dimension
+
+On the earlier Business candidate `eee3d03e` with the frozen `1e0d7292` calculation core, a local automated receiver used three synthetic dated returns: +2%, −1%, +3%. The observations were Friday, Monday and Tuesday. With an unconfirmed calendar the interval after Friday was unresolved, so cumulative return remained HOLD (9 released / 40 held). Confirming the weekday calendar on the same CSV released cumulative **4.0094%** (22 released / 27 held): `(1.02 × 0.99 × 1.03 − 1) × 100`. The two exact report IDs and original bytes survived restart according to the recorded receiver.
+
+On 2 January the original receiver HTML digest matched, and the two embedded JSON reports plus synthetic CSV were extracted without executing the page. All three original SHA-256 values and both recorded byte sizes matched. The daily compounded calculation was checked independently. This is real archived receiver evidence with a declared observation calendar, not a claim about intraday returns, live accounts, missing-date imputation, full risk-ratio coverage or human acceptance. The separate private host review remained internal/local synthetic only.
