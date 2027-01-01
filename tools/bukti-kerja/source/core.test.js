@@ -1,0 +1,11 @@
+'use strict';
+const test=require('node:test'), assert=require('node:assert/strict'),B=require('./core.js');
+const p={id:'p',revision:'rev',scope:'Lokal',result:'Cocok',locator:'secret',actual:'observed',expected:'expected'};
+const c={id:'a',title:'A',revision:'rev',scope:'Lokal',expected:'expected',proofs:[p]};
+test('same target matches, no release grant',()=>assert.deepEqual(B.decide(c),['Ada bukti cocok','Bukti tercatat untuk target ini. Bukan persetujuan rilis.']));
+test('changed revision cannot inherit PASS',()=>assert.equal(B.decide({...c,revision:'rev2'})[0],'Belum terbukti'));
+test('changed scope cannot inherit PASS',()=>assert.equal(B.decide({...c,scope:'Native'})[0],'Belum terbukti'));
+test('changed expectations cannot inherit PASS',()=>assert.equal(B.decide({...c,expected:'new'})[0],'Belum terbukti'));
+test('contradiction retains negative evidence',()=>assert.equal(B.decide({...c,proofs:[p,{...p,id:'q',result:'Meleset'}]})[0],'Tertahan'));
+test('reject malformed, duplicate and unfamiliar scope',()=>{for(const x of [{version:0,items:[]},{version:1,items:[c,c]},{version:1,items:[{...c,scope:'XYZ'}]},{version:1,items:[{...c,proofs:[p,p]}]}])assert.throws(()=>B.validate(x))});
+test('versioned JSON roundtrip',()=>assert.deepEqual(B.validate(JSON.parse(JSON.stringify({version:1,items:[c]}))),{version:1,items:[c]}));

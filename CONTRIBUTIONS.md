@@ -21,6 +21,9 @@ Start with a working product, then inspect the implementation or method that mad
 
 ## Inspect the engineering method
 
+- [Bukti Kerja · Proof of work](tools/bukti-kerja/README.md): original offline app, revision-specific evidence, negative evidence and synthetic reload behavior.
+- [SME independent economic replays](SME-ECONOMIC-REPLAY.md): separate make/subcontract and equipment timing decisions with verified correction and restart artifacts.
+
 - [Phase Advisor](tools/phase-advisor/README.md): original no-dependency advisory helper and exact synthetic tests, not an autonomous dispatcher.
 - [Offline workflow receipt tools](tools/workflow-receipts/README.md): exact sanitized validators, templates and fictional fixtures; verify bytes and consistency, never authority or actual dispatch.
 - [Workflow and handoff](WORKFLOW.md): source binding, task-appropriate effort, revision identity, one writer, stop-loss and scoped readback.

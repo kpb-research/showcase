@@ -1,0 +1,47 @@
+const {chromium}=require('playwright'),assert=require('node:assert/strict'),fs=require('node:fs'),path=require('node:path');
+(async()=>{
+const browser=await chromium.launch({executablePath:'/usr/bin/chromium',args:['--no-sandbox']});
+try{
+ const context=await browser.newContext({viewport:{width:390,height:844},acceptDownloads:true});
+ const page=await context.newPage(),errors=[];page.on('pageerror', e=>errors.push(e.message));
+ await page.goto('http://127.0.0.1:8931/');
+ await page.getByRole('heading',{name:'Bukti Kerja',exact:true}).waitFor();
+ await page.getByText('Belum ada klaim.',{exact:true}).waitFor();
+ await page.getByRole('button',{name:'Muat contoh fiktif',exact:true}).click();
+ const first=page.locator('#claims article').first();
+ await first.getByText('Ada bukti cocok',{exact:true}).waitFor();
+ await first.getByText('Ubah target',{exact:true}).click();
+ await first.getByLabel('Revisi',{exact:true}).fill('rev-4');
+ await first.getByRole('button',{name:'Simpan target'}).click();
+ await first.getByText('Belum terbukti',{exact:true}).waitFor();
+ await first.getByText('Catat hasil pemeriksaan',{exact:true}).click();
+ await first.getByLabel('Yang benar-benar terlihat',{exact:true}).fill('Klaim fiktif uji');
+ await first.getByLabel('Lokasi bukti (privat)',{exact:true}).fill('PRIVATE_LOCATOR_FICTION');
+ await first.getByRole('button',{name:'Simpan hasil'}).click();
+ await first.getByText('Ada bukti cocok',{exact:true}).waitFor();
+ await page.reload();await first.getByText('Ada bukti cocok',{exact:true}).waitFor();
+ await page.getByRole('button',{name:'Buat ringkasan berbagi'}).click();
+ const preview=await page.locator('#preview-content').innerText();
+ assert(!preview.includes('PRIVATE')&&!preview.includes('Daftar relawan')&&!preview.includes('rev-4'));
+ let d=page.waitForEvent('download');await page.getByRole('button',{name:'Unduh ringkasan'}).click();
+ assert.equal(fs.readFileSync(await (await d).path(),'utf8'),preview);
+ d=page.waitForEvent('download');await page.getByRole('button',{name:'Unduh cadangan privat'}).click();
+ const backup=fs.readFileSync(await (await d).path(),'utf8');assert(backup.includes('PRIVATE_LOCATOR_FICTION'));
+ await page.locator('#input').setInputFiles({name:'backup.json',mimeType:'application/json',buffer:Buffer.from(backup)});
+ assert.equal(await page.locator('#preview-content').innerText(),'0 baru; 3 dilewati.');
+ await page.getByRole('button',{name:'Tambahkan',exact:true}).click();
+ assert.equal(await page.locator('#claims article').count(),3);
+ await page.locator('#input').setInputFiles({name:'bad.json',mimeType:'application/json',buffer:Buffer.from('{"version":999}')});
+ assert.match(await page.locator('#notice').innerText(),/ditolak/);
+ await page.evaluate(()=>navigator.serviceWorker.ready.then(()=>true));
+ await page.waitForFunction(()=>!!navigator.serviceWorker.controller);
+ await context.setOffline(true);await page.reload();await first.getByText('Ada bukti cocok',{exact:true}).waitFor();
+ assert(await page.evaluate(()=>document.documentElement.scrollWidth===innerWidth));
+ assert.deepEqual(errors,[]);
+ await context.setOffline(false);
+ const standalone=await context.newPage();await standalone.goto('file://'+path.join(process.cwd(),'BUKTI-KERJA.html'));
+ await standalone.getByRole('button',{name:'Muat contoh fiktif'}).click();
+ await standalone.locator('#claims article').first().getByText('Ada bukti cocok',{exact:true}).waitFor();
+ console.log('PASS: mobile layout, demo, revision invalidation, reseal at correct target, reload persistence, anonymized download, private backup, duplicate import, invalid import, offline SW reload, standalone HTML');
+}finally{await browser.close();}
+})().catch(e=>{console.error(e);process.exit(1)});

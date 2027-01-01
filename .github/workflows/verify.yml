@@ -26,3 +26,9 @@ jobs:
       - name: Test sanitized workflow receipt validators
         working-directory: tools/workflow-receipts
         run: python -B -m unittest discover -s scripts -p 'test_*.py' -v
+      - uses: actions/setup-node@249970729cb0ef3589644e2896645e5dc5ba9c38
+        with:
+          node-version: '24.24.0'
+      - name: Test original Bukti Kerja evidence logic
+        working-directory: tools/bukti-kerja/source
+        run: node --test core.test.js
