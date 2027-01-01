@@ -198,4 +198,22 @@ The isolated R5 Outcome B donor (`84ae7d51`) compared five deterministic policie
 
 Only adaptive and thorough completed the identical positive set and preserved the observed values, output formats, revisions and file digests. Adaptive reduced optional checks from seven to five (28.57%), but was slower cold. The repeated close-run warm measurements were also slightly slower for adaptive (39.65 versus 38.38 ms per complete), while restored warm measurements favored it (33.30 versus 35.98). No reliable speedup follows. Mandatory checks remained in every route; 45 cold attempts and 135 warm attempts over rotated rounds were recorded, with distinct timing boundaries.
 
+**Adaptive computing rule compliance — scoped functional evidence.** The recorded R5 policy obeyed the rule to retain mandatory verification, choose additional scrutiny for files, corrections, assisted interpretation and negative decisions, and avoid forcing an artifact for a simple answer. It achieved the same six complete outcomes and all three required refusals as thorough verification while invoking fewer optional checks. The separate [27 December paired offline allocation](#paired-offline-adaptive-allocation-evidence) likewise preserved all 12 matched accepted-body digests and reduced modeled resource units where the rule allowed it. These observations establish that the adaptive work-allocation rules were followed and functioned in these bounded executable comparisons. They do **not** establish that a named skill was auto-invoked, that a particular model or reasoning effort was actually selected, or that a backend dynamically routed the task. R5 records requested Astra Max separately from unknown actual selector/backend; there was no provider inference in the measured comparison. Measured completion and retained control evidence, not the model label, are the acceptance basis.
+
 The original evidence, editable and delivery ZIP digests matched on 2 January; all 51 editable archive entries and three delivery entries matched their indexed sizes and hashes. The original measured policy table was re-read. This is an isolated deterministic producer comparison, separate from the later typed resource donor benchmark, not an inference about model intelligence, cached tokens, real human handling time, native host integration or a deployed price advantage. No provider inference occurred in the matched test.
+
+## Historical December 2026 · A shorter retrieval can lose the decisive fact
+
+The isolated R3 and R4 Outcome B lineage (`44329519` → `ddbba350`) exposes two related tradeoffs. R3 first-exposure original wording achieved 4/18 developer predicates; shortened diagnostic controls achieved 18/18 but did not substitute for that failure. Subsequent original known-case reruns reached 14/18, 16/18 and 18/18. The second corpus moved from first-exposure 5/8 to known-case 8/8. These are successive bounded producer observations, not a blind accuracy improvement.
+
+An independently specified synthetic four-lot schedule changed only calibration rate 50 to 34; finish moved 15:43 to 16:16, deadline margin +22 to −11 minutes, and all 61 requested units were retained. Both editions contain 28 formulas. The original amended workbook and two Word files match their indexed artifact digests, and the recorded historic edition reopened unchanged. The R4 donor added scoped indexed retrieval over the same typed extraction and authority rules. For one recorded request with 13 required facts:
+
+| Method | Correct facts | Body bytes | Conflicting source found |
+| --- | ---: | ---: | --- |
+| Full allowed scan | 13/13 | 1,036 | Yes |
+| Lexical filter | 11/13 | 801 | No |
+| Indexed filter | 13/13 | 908 | Yes |
+
+The indexed variant reads fewer body bytes than the full scan while retaining the conflict; the smaller lexical read is not an improvement because it misses two facts and the decisive disagreement. The original comparison used a single local observation per method and query, not a general retrieval benchmark or a model token-cost measurement.
+
+On 2 January the original R3 evidence and R4 evidence/editable archive digests matched and 93, 155 and six indexed members respectively matched. The original retrieval and Office summary were read from those archives. These are earlier isolated donor capabilities, not a replacement of current A, independent flagship acceptance, native cross-seat operation, or new product execution.
