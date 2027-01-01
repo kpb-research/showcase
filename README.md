@@ -10,7 +10,7 @@ I design AI-assisted systems that turn economic judgment into decisions people c
 
 **One correction. A different decision.** A print shop loses 30 minutes of press time. Fifteen spare minutes become a fifteen-minute shortfall. Contribution remains $257.50. The previous approval expires; a fresh process produces the newly approved editable Word file. [See the recorded case and files](https://kpb-evidence.kukuh-pujo-basuki.chatgpt.site/current-portfolio-20261230.html).
 
-**New private engineering checkpoint:** [One economic WorkRecord, three decision engines and three editable formats](cases/outcome-os.md#1-january-2027--one-economic-workrecord-private-engineering-checkpoint). Producer integration passed within scope; independent first-pass acceptance remains open. This does not change the public runnable edition.
+**New private engineering checkpoint:** [One economic WorkRecord, three decision engines and three editable formats](cases/outcome-os.md#1-january-2027--one-economic-workrecord-private-engineering-checkpoint). Producer integration passed within scope; a later [independent blind review failed](cases/outcome-os.md#2-january-2027--independent-blind-first-pass-fail), exposing semantic admission limits. The public runnable edition is unchanged.
 
 ## Quickstart
 
