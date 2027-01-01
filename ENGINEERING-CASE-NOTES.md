@@ -99,6 +99,14 @@ Only the kit source changed; six of seven source facts and seven of ten document
 
 After renewed approval, the first Word download in managed Chrome (10,669 bytes) matched the local stdio MCP file byte for byte. The receiver verified both DOCX files, 26 paragraphs, seven source versions and ten cited sections. The independently frozen synthetic expectations and exact candidate were retained. This is separate **PASS_SCOPED** acceptance for a historical Cloud receiver, not native ChatGPT Desktop integration, a hosted service, an independent human test or proof that the later flagship contains that implementation. The server process restarted; the browser process and OS did not.
 
+## Historical Desktop bridge: read an approved outcome, do not claim a full native workflow
+
+A distinct local bridge (`5bb0fed3`, 23 December) wrapped the historic guest-subset candidate and recorded one fresh Codex Local conversation inside ChatGPT Desktop. The archived producer receipt and native event evidence show two read-only calls: retrieve the approved WorkRecord and open its Word resource. The observed revision was 3; the returned first Word artifact was 10,779 bytes, its seven source versions and owner edit were preserved, and the store did not change. Eight denial controls were recorded.
+
+The underlying synthetic record had been created, corrected and approved beforehand by the test launcher through the local API. In that separate scenario, a kit correction changed the count from 14 to 17; the resulting IDR 75,000 deficit was reported. The read-only conversation ran after a service restart. Its Word output is distinct from the 10,669-byte independent Cloud receiver output.
+
+The original 32-entry evidence ZIP was re-read with its exact published-in-custody digest and CRC intact. **PRIVATE_DESKTOP_LOCAL_MCP_PASS** is the producer's scoped recorded result. No independent repeat of the native host, human acceptance, native chat creation/edit/approval, manual Finder download, Microsoft Word visual inspection, hosted release or live model generation was established. This is historical native-surface read/open evidence, not proof that the latest Outcome OS is integrated into native ChatGPT.
+
 ## Outcome OS: diagnose the layer before spending again
 
 Ordinary-feasibility language could reach a correct calculation only with manual intervention. On an earlier semantic handoff, the independent receiver exercised 21 of 28 distinct turns; seven remained unreachable. A subsequent admission change let three complete documents and two follow-ups reach the offline proposer, but only one document passed verification and both follow-ups stopped before preview.
