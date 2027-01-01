@@ -4,6 +4,8 @@ Selected public portfolio milestones, newest first. Dates describe verified rele
 
 ## 2027-01-02 · Flagship integration evidence
 
+- Added the [original Linux information-completeness comparison](cases/quant-tear-sheet.md#original-linux-engine--information-completeness-before-integration), including the distinct summary/flows/equity/native controls, preserved missing-fee and duplicate behavior, and independently reconciled return arithmetic. Historical evidence only; no new tests or source release.
+
 - Reconciled original synthetic [buying objective](cases/poc-1.md#31-december-2026--three-legitimate-buying-answers-not-one-universal-winner), [applicant intent](cases/poc-2.md#31-december-2026--application-intent-preserve-economically-independent-dimensions) and [SME timing/investment](cases/poc-3.md#31-december-2026--one-dated-fact-can-change-an-economic-recommendation) observations. Preserved exact existing historical export hashes and separated underlying economic decisions from permission or approval. No new product execution or release.
 - Expanded the [reviewer evidence timeline](HISTORY.md) and four measured evidence lenses, distinguishing original work dates from publication dates and scope-bound task/compute observations. Product-first access and all existing evidence remain available.
 - Added [historical ratio attribution and cutoff controls](cases/poc-5.md#31-december-2026--regime-attribution-identical-standardized-pf-can-conceal-opposing-changes) and exact bounded bootstrap readback in the [Quant case](cases/quant-tear-sheet.md#synthetic-native-mt5-pdf-and-exposure-checkpoint). Original synthetic reports independently reconciled; no new product source, live results or inflated test counts.
