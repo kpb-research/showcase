@@ -57,6 +57,16 @@ The cleared public tools are inspectable and runnable within their documented sc
 
 Latest owner-reported lifetime profile displays: Kimi **13.9B** and Winston **6.4B**, or **20.3B** combined. Replacing just those two counters in the dated 14-profile inventory (28.490B total, 16.2B for this pair) gives approximately **32.6B combined displayed profile tokens**, retaining the other 12 profiles' last available observations. This is a mixed-date estimate, not a deduplicated token census, billed API usage, compute equivalence or measure of engineering quality. [Historical measurement scope and earlier observations](README-DETAIL-20261230.md#ai-assisted-usage).
 
+| Activity metric | Kimi | Winston | Updated pair | Approx. 14-profile inventory |
+| --- | ---: | ---: | ---: | ---: |
+| Displayed lifetime profile tokens | 13.9B | 6.4B | 20.3B | 32.6B |
+| Skills explored (summed per profile) | 98 | 99 | 197 | 722 |
+| Displayed skill uses | 2,210 | 2,293 | 4,503 | 10,314 |
+
+The skill estimates replace the prior two-profile counts (188 explored; 4,313 uses) within the 28 December inventory (713; 10,124), preserving the other profiles' last observed values. Explored skills are not a distinct-skill union.
+
+**Engineering reconciliation (1 January):** 1,072 unique recovered Git commit SHAs; 146,734 nonblank lines across 11 exact clean, deduplicated repository trees (106,957 source, 36,915 tests, 2,862 documentation). This snapshot has a different selection scope than the earlier historical footprint, and is not incremental code production or individual authorship. The earlier 3,652 measured Work/Codex runs (1,008 Astra), historical diff counts and public review milestones remain in the [dated detailed record](README-DETAIL-20261230.md#engineering-contribution-in-numbers).
+
 ## 28 December 2026 · Live AI pilot evidence
 
 [Recorded live AI pilot evidence, prior milestones, limitations and measured work](README-DETAIL-20261230.md#28-december-2026--live-ai-pilot-evidence) preserves the original dated overview in full, including failures. Recorded model-mediated trials are external pilot evidence; they do not establish native ChatGPT integration, general accuracy or human acceptance.
