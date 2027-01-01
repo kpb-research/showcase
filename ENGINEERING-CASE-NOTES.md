@@ -133,6 +133,14 @@ A later separate candidate, `0416f102`, addressed a real equal-value clarificati
 
 These distinct historical results show why an apparent harness failure, a product state-machine defect, and confusing but arithmetically correct feedback require different dispositions. They are scoped synthetic observations, not human or native ChatGPT acceptance, market acquisition, purchase permission or publication of the private product.
 
+## Applicant preparation: a failed receipt must not publish a half-saved revision
+
+The historical 23 December credit-preparation plugin 0.8.0 (`aa3afe9`) wrapped a frozen engine with two skills and ten tools. Its original producer receipt records 28 local test groups, 63 actual stdio MCP tool calls (26 expected error responses), and 16 real Codex CLI app-server tool calls across the ten tools. Those were explicit local tool calls, without a prompt or model reasoning turn.
+
+The frozen synthetic test deliberately aborted the real database transaction while publishing the revision-B receipt. Only revision A remained; B had no receipt and was not downloadable. Reconciliation then retried the exact B request once. Two revisions were saved, the process restarted, and the first revision-B JSON (32,028 bytes) matched the approved record, the direct MCP file, browser download and Codex app-server file byte for byte.
+
+A later separate Desktop host diagnostic in the register found zero of the ten required tools exposed: **HOST_BINDING_UNAVAILABLE**, no native calls and no acceptance. That blocker was not evidence of an arithmetic defect or a reason to invent a native result. The original local scope was **EXECUTABLE_LOCAL_VERIFIED**; human, native and overall release acceptance remained open. The earlier 14-tool applicant app/MCP receipt is a different candidate. No private plugin source, applicant data, production approval authority or native integration is released by this summary.
+
 ## Outcome OS: diagnose the layer before spending again
 
 Ordinary-feasibility language could reach a correct calculation only with manual intervention. On an earlier semantic handoff, the independent receiver exercised 21 of 28 distinct turns; seven remained unreachable. A subsequent admission change let three complete documents and two follow-ups reach the offline proposer, but only one document passed verification and both follow-ups stopped before preview.
