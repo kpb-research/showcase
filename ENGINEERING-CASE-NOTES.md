@@ -69,6 +69,12 @@ The 1 December AO-08 independent reviewer adjudicated a separate frozen candidat
 
 This was exact historical independent technical acceptance for F02/F04, not broad natural-language acceptance, later integrated A acceptance, hosted native integration or human use. Observed approvals used zero provider calls. The public [Outcome OS case](cases/outcome-os.md) remains a separate bounded reviewer edition.
 
+## Historical applicant correction across a local app and MCP
+
+A separate 18 December PoC-2 candidate, `74dcf8b`, exercised one fictional R6 case through an authenticated local application and a private stdio MCP companion (14 tools). Correcting the quoted monthly payment from IDR 880,500 to IDR 846,750 left the payout at IDR 13,512,500 and the funding gap at IDR 37,500. Improved monthly affordability did not cure the upfront cash shortfall.
+
+Eight first exports matched stored bytes. The recorded scoped checks covered separate app and MCP revisions, reload/restart, exact resource replay, refusal of unapproved, stale and cross-profile writes, and an unchanged repeated commit returning ALREADY_SAVED. A read-only specialist independently recomputed the financial expectations and inspected the first files; that was not a separate fresh independent product execution. Native host access, actual applicant acceptance and the overall release gate remained open. This is local credit-preparation evidence, not a credit decision or live lender connection.
+
 ## Outcome OS: diagnose the layer before spending again
 
 Ordinary-feasibility language could reach a correct calculation only with manual intervention. On an earlier semantic handoff, the independent receiver exercised 21 of 28 distinct turns; seven remained unreachable. A subsequent admission change let three complete documents and two follow-ups reach the offline proposer, but only one document passed verification and both follow-ups stopped before preview.
