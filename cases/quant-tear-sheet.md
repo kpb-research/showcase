@@ -40,6 +40,24 @@ A second private checkpoint (`32631ef`) tested an independently acquired, intent
 
 The next private successor (`9c47e28`) extends that same admission route to **55 native metrics**, 45 released and 10 evidence-dependent holds on the demo; 21 cohort summaries and 6,953 grouped close observations. Mixed-sign ties in broker-local close timestamps withhold streak metrics rather than asserting an arbitrary execution order. Cumulative closed-ticket P&L drawdown is not labeled account-equity drawdown. A separate 32-item EOD risk-family inventory identifies the needed inputs. An optional source-bound, operator-declared observed-equity sidecar reuses the daily-return engine without treating real data as fictional. A synthetic four-day independent witness matched TWR, drawdown, volatility, Sharpe, Sortino, annual geometric return, Calmar and Omega against separately computed arithmetic; annualized values are scenarios, not forecast performance. Real historical equity was not provided by the external demo; matched benchmark/actual leverage/forward capacity remain evidence-dependent. **101/101 tests passed independently** and four legacy reports remained byte-identical. No public runnable revision changed.
 
+### Original Linux engine · Information completeness before integration
+
+The independent Linux receiver on 1 January 2027 executed the original offline app `333af14` with its pinned core `1e0d7292`, before the newer Business integration. The archived synthetic input files and original claim-view outputs were reconciled on 2 January, not rerun. A single economic fixture changes its input completeness instead of changing the desired answer.
+
+| Input evidence | Original observed result |
+| --- | --- |
+| Summary balance only | Reported $10,561 remains available; realized P&L, residual and returns are held (3 released / 61 held). |
+| Closed-summary rows without supported execution evidence | Diagnosed `no_eligible_rows`, exit 2; no fabricated fills. |
+| Nine identified fills and classified flows, no observed equity | FIFO net $61, net external flow +$500, balance $10,561; reported-deal reconciliation and equity return held (13 released / 51 held). |
+| Add observed daily equity and valuation checkpoints | Flow-adjusted equity return **0.65890047%**, balance return **0.65543325%**, FIFO net still $61 (17 released / 47 held). |
+| Remove required fee evidence | FIFO net held; independently supported balance and external flow retained (11 released / 53 held). |
+| Duplicate the input file | Nine identified fills and the same observed economic values/status, not 18 (13 released / 51 held). |
+| Add equivalent native synthetic statement controls | Realized net $61, net external flow +$500, explained and printed balance $10,561, residual $0; no observed equity return (26 released / 50 held). |
+
+The controller independently recalculated the daily equity return using four flow-adjusted factors, with the declared early deposit and late withdrawal. The resulting 0.658900467397134% matches the archived output. For the native synthetic control, $10,000 + $500 + $61 = $10,561 exactly. The original source's general CSV profile sets its own synthetic flag false; these are nevertheless constructed test fixtures, not broker observations. Release/hold counts depend on source profile and are **metric claims, not test totals**. The native control adds a different evidence dimension; its source-specific return holds are not a regression. A zero-rate policy alone did not create a missing benchmark series.
+
+This is a concrete example of why the subsequent integration selects evidence-compatible behavior rather than silently filling missing fields. It predates the later native MT4/MT5 successor and is not proof of comprehensive risk ratios, live trading, OCR, broker authenticity, or forward capacity. No raw source files, fixtures, conduct of private accounts or test oracle are published here.
+
 ## Dot-only execution and owner steering
 
 The 1 January Quant work above was carried out through **Winston, KPB's Dot**, rather than a newly dispatched Work or Codex session. KPB set the product objective and corrected the evidence boundaries in conversation; Winston coordinated separate read/verification roles and one implementation writer. The following role IDs are readable provenance labels for this case, not platform account IDs or separate paid seats.
