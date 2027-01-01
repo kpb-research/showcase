@@ -5,6 +5,7 @@ Selected public portfolio milestones, newest first. Dates describe verified rele
 ## 2027-01-01 · Evidence and reviewer experience
 
 ### Added
+- Added the [synthetic native MT5/PDF and exposure checkpoint](cases/quant-tear-sheet.md#synthetic-native-mt5-pdf-and-exposure-checkpoint), including text-layer extraction, partial fees, duplicate admission, marked leverage, historical stress and bounded Monte Carlo smoke. Private-engine evidence only.
 - Added the [Dot-only Quant execution witness](cases/quant-tear-sheet.md#dot-only-execution-and-owner-steering): owner steering, parallel receiver roles, one writer, exact private checkpoints and allowance-measurement boundaries.
 - Private Quant cross-engine and external demo-format checkpoint: source-specific trade/adjustment classification, independent replay, advanced ticket-level analytics and declared EOD risk-family witness. [Quant case](cases/quant-tear-sheet.md#1-january-2027--private-cross-engine-and-native-format-evidence) (documentation only; public engine pins unchanged).
 - Product-first portfolio entry and clearer reviewer navigation; prior detailed evidence remains available. Added a dated project history and a task-oriented guide to the existing engineering tools. Added setup and troubleshooting notes for the pinned public reviewer and a guided first-file exercise.
