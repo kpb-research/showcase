@@ -4,6 +4,8 @@ Selected public portfolio milestones, newest first. Dates describe verified rele
 
 ## 2027-01-02 · Flagship integration evidence
 
+- Expanded the existing 28 December detached live-output pilots in the buying, applicant and SME case pages: unit-level negotiation, exact fee threshold, and the dated repayment ledger. Reconciled original cleared manifests, original applicant JSON downloads and independent arithmetic; existing test counts and source pins remain unchanged.
+
 - Added the [original Linux information-completeness comparison](cases/quant-tear-sheet.md#original-linux-engine--information-completeness-before-integration), including the distinct summary/flows/equity/native controls, preserved missing-fee and duplicate behavior, and independently reconciled return arithmetic. Historical evidence only; no new tests or source release.
 
 - Reconciled original synthetic [buying objective](cases/poc-1.md#31-december-2026--three-legitimate-buying-answers-not-one-universal-winner), [applicant intent](cases/poc-2.md#31-december-2026--application-intent-preserve-economically-independent-dimensions) and [SME timing/investment](cases/poc-3.md#31-december-2026--one-dated-fact-can-change-an-economic-recommendation) observations. Preserved exact existing historical export hashes and separated underlying economic decisions from permission or approval. No new product execution or release.

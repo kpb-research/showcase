@@ -50,3 +50,17 @@ Use a fictional application. Complete the same preparation steps twice from sepa
 **Evidence to inspect:** Both status values plus a reopened dossier for the successful attempt.
 
 The public exercise is a sanitized review specification, not a recording, live demo, original test oracle, or rerun of the private build. Constructed values are not customer, applicant or broker data.
+
+
+## 28 December 2026 · Exact fee boundary, independent from monthly affordability
+
+The earlier [detached live-output pilot](https://github.com/kpb-research/applicant-cash-reviewer/tree/520a9eec000475279990ff29e3695ace2509f9fb) used a fresh fictional roof-financing request already filed. A Rp12,750,000 principal against a Rp12,415,000 remaining need leaves precisely Rp335,000 for deductions. The observed first and revised editable JSONs preserved the following:
+
+| Fee | Net payout | Funding margin | Monthly remaining | Preparation action |
+| --- | ---: | ---: | ---: | --- |
+| Rp478,500 | Rp12,271,500 | −Rp143,500 | Rp1,082,500 | WAIT_IMPROVE |
+| Rp248,500 | Rp12,501,500 | +Rp86,500 | Rp1,082,500 | PROCEED_WITH_ACTIONS |
+
+Monthly remaining is Rp8,640,000 − Rp1,425,000 − Rp4,935,000 − Rp1,197,500. The correction changes the near-term funding margin by Rp230,000 and not the repayment. Written disbursement timing is still unknown; future monthly room and protected reserves cannot count toward a dated payment. A separate conflicting-fee case withheld unsupported figures and required review. The extraction reported all 39 values correctly, but one of 39 exact source sets failed the strict rubric; including the additional corroborating source in a separate diagnostic left the computed result identical. The strict failure is retained.
+
+Plain advice gave the more specific bank inquiry; the governed path demonstrated traceable calculation, editable revisions and replay. Direct readback of both original synthetic JSON downloads and all 134 manifest entries matched on 2 January; no new product run. Neither approach provides bank approval or a lending decision.
