@@ -49,6 +49,12 @@ Kukuh authorized targeted repair of control metadata, then required a fresh, rea
 
 This is a historical, bounded procedural evidence record, not a new rerun, a semantic corpus validation, a calibrated model benchmark or evidence of perfectly isolated contexts. The original records and detailed recovery evidence remain in controlled custody.
 
+## Historical release discipline — August 2026
+
+An earlier one-shot portfolio audit used two detached review lanes against a frozen set of 18 blocking gates. One lane passed 18/18 and the other passed 17/18. The failing gate concerned unintended privacy and source metadata embedded in an otherwise locked candidate. The controller retained HOLD after the two permitted correction loops; an aggregate score could not override the blocker, and that audited candidate was not authorized for external transmission.
+
+A separately dated 26 August archive (`beb73681`, 23,395,616 bytes) was later byte-verified, including an exact nested PoC-2 v1.2.4 archive matched against a separate Drive copy. These are historical identity and integrity observations, not proof that the earlier failed candidate was cured, that an external recipient reviewed it, or that the early technical implementation passed. Original packages, detailed metadata and private source remain in controlled custody.
+
 ## How to measure convergence honestly
 
 A portfolio-wide first-pass convergence rate has not been established. The cases above are intentionally selected; they cannot be used as the denominator for one. A prospective run register should bind each authorized implementation attempt to its initial candidate, exact acceptance predicate, output and reviewer result; separate first-pass acceptance, scoped repair, retained failure and unverified outcomes. Report actual elapsed time, fresh/cached input and output where available, and disclose missing receipts. Do not add retries as successes or infer quality from a warm cache.
