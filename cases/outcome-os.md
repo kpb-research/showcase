@@ -2,6 +2,27 @@
 
 **Decision rule:** A request for information is not approval to apply a price.
 
+## 1 January 2027 · One economic WorkRecord (private engineering checkpoint)
+
+A synthetic small manufacturer asks whether to buy production equipment or continue outsourcing. Instead of separate buying, applicant-credit and SME applications, the private Outcome OS successor calls the existing compatible engines through typed local adapters and binds their results to one revision-aware WorkRecord. The owner's selection and approval remain explicit; personal applicant cash is kept separate from enterprise liquidity.
+
+| Synthetic decision evidence | Initial | Corrected |
+| --- | ---: | ---: |
+| Downside monthly volume | 1,500 | 1,000 |
+| Downside buying advantage over outsourcing | IDR 19.6m | −IDR 16.4m |
+| Minimum cash before savings | IDR 4.4m | IDR 4.4m |
+| Decision | Prepare purchase | Continue outsourcing |
+
+The threshold is 1,228 units per month. The cheapest qualifying offer and stated throughput-per-price leader differ. The separate applicant-credit path distinguishes payout sufficiency from fee cash and monthly affordability; it does not confer lending approval. This illustrates why investment economics, liquidity and affordability must not be collapsed into a single green score.
+
+The local producer completed one ordinary composer journey: correction, stale approval and three stale downloads rejected (HTTP 409), new approval, server/browser restart and first current downloads. The original three files remained byte-identical. Each approved revision contains an editable Word proposal, Excel with **327 formulas**, and a six-slide PowerPoint derived from the same economic state. Both workbooks recalculated without mismatch. The repair preserved the original four engine checkouts; **680/680 host checks passed** and the final receipt's 277 entries were verified. Private candidate `bf672be`; prior frozen failure and recovery remain preserved.
+
+**Independent first-pass HOLD:** a new receiver exposed a scenario-intent misclassification; a bounded repair resolved that opening but the receiver still had to repeat already supplied cash/date evidence. Clarified completion is not first-pass success. A separate live-model pottery regression completed three Responses API calls; equipment Director inference did not run after a scope approval denial. The integrated equipment and applicant paths use deterministic local adapters. No claim of native ChatGPT, native Office, actual bank approval, human acceptance or native multiplayer.
+
+**Engineering provenance:** KPB defined the economic intent and constraints; Winston (Dot) preflighted exact source pins, staged the implementation/evaluation contract and monitored a single Local Main Codex writer. The writer used isolated domain specialists and a separate receiver, preserving a failed freeze and a bounded correction. The recorded main-writer turn started at GPT-6.3 Astra Ultra; a later Persistence selector alone does not establish an execution change. Parent-turn telemetry recorded 165 distinct token-count events, 79,225,899 input tokens, of which 78,660,380 were cached (**99.286%**), plus 71,724 output tokens. This is scoped main-writer telemetry, excluding subagents, not a cost or model-quality benchmark. The three application API requests were measured separately and had no cached input.
+
+This is **private-engineering evidence, not a public release**. The public runnable Outcome edition and its release pins below are unchanged; no private source, original test fixtures, oracle, or applicant records are provided here.
+
 ## What was observed privately
 
 Historical independent synthetic check on an earlier build (AO-08): a question left the price unset and export locked after restart. An explicit price of USD 59, followed by the required verification and approval, produced an exported USD 263 result. The independent review inspected the downloads. This result does not cover the current integration.

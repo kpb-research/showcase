@@ -2,6 +2,10 @@
 
 Selected public portfolio milestones, newest first. Dates describe verified release or documentation checkpoints, not all development activity. The exact public source pins and hosted checks are in [Release evidence](RELEASE-EVIDENCE.md). The private product history and historical receipts are separate.
 
+## 2027-01-02 · Flagship integration evidence
+
+- Documented the [private one-WorkRecord economic integration](cases/outcome-os.md#1-january-2027--one-economic-workrecord-private-engineering-checkpoint), with three pinned domain adapters, decision-changing correction, three editable formats, restart, independent counterexample and bounded repair. Main-writer telemetry is separate from actual application API receipts. No release pins advanced.
+
 ## 2027-01-01 · Evidence and reviewer experience
 
 ### Added
