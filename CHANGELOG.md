@@ -4,6 +4,8 @@ Selected public portfolio milestones, newest first. Dates describe verified rele
 
 ## 2027-01-02 · Flagship integration evidence
 
+- Recovered four original December evidence groups: [service scope and offline Word readback](cases/outcome-os.md#historical-2122-december-2026--demand-promise-and-price-are-different-facts), [trading method falsification and tail concentration](cases/poc-5.md#historical-21-december-2026--test-the-trading-method-not-only-the-payoff), and [calendar-dependent Quant return](cases/quant-tear-sheet.md#historical-22-december-2026--a-calendar-is-an-evidence-dimension). Original archive and embedded artifact digests matched, with separate acceptance limits. No new product runs or release.
+
 - Added a [historical 21–22 December applicant recovery](cases/poc-2.md#historical-2122-december-2026--recover-one-applicant-revision-without-mixing-offers), [transport parity](ENGINEERING-CASE-NOTES.md#historical-applicant-transport-parity-preserve-correct-errors-not-false-matches), [storage-safe recovery packaging](WORKFLOW.md#historical-recovery-packaging--verify-storage-before-claiming-persistence), and [review-time economics](cases/reviewer-web.md#the-reviewers-own-time-has-an-economic-cost). Exact original artifacts and pinned calculation readback; no new application runs or release.
 
 - Recovered [original saved Quant review and scoped local Codex host evidence](cases/quant-tear-sheet.md#historical-23-december-2026--a-saved-financial-review-not-a-second-calculation): five original package hashes, withdrawal classification, independent profit-factor arithmetic and limited read-only resource transport. No new native or product acceptance claim.
