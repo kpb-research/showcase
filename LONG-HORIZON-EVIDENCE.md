@@ -49,6 +49,14 @@ Kukuh authorized targeted repair of control metadata, then required a fresh, rea
 
 This is a historical, bounded procedural evidence record, not a new rerun, a semantic corpus validation, a calibrated model benchmark or evidence of perfectly isolated contexts. The original records and detailed recovery evidence remain in controlled custody.
 
+### Source membership before model comparison
+
+On 10 September WIB (Field Lab D02), a shadow intake run reported PASS for 20 source occurrences. A subsequent challenger was instructed to preserve its result before reading earlier scores. Instead of accepting the previous totals, it retained a blocked result: 0/20 independently identifiable members, despite the existence of a larger manifest.
+
+Kukuh required a source-set freeze, not an immediate rerun. After exact membership and hashes were fixed, he authorized a replay with the prior-score restriction retained. The recovery report records 20/20 source snapshots matching their frozen hashes and original bytes. This supports a distinct evaluation-control principle: matching aggregate counts cannot establish that two evaluations used identical inputs.
+
+The replay established deterministic intake integrity only. Model/effort identifiers disagree across historical records; no comparative model ranking, blind semantic evaluation, provider cost or performance conclusion is claimed. The underlying source contents and detailed records remain private.
+
 ## Historical release discipline — August 2026
 
 An earlier one-shot portfolio audit used two detached review lanes against a frozen set of 18 blocking gates. One lane passed 18/18 and the other passed 17/18. The failing gate concerned unintended privacy and source metadata embedded in an otherwise locked candidate. The controller retained HOLD after the two permitted correction loops; an aggregate score could not override the blocker, and that audited candidate was not authorized for external transmission.
