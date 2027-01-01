@@ -4,6 +4,7 @@ Selected public portfolio milestones, newest first. Dates describe verified rele
 
 ## 2027-01-02 · Flagship integration evidence
 
+- Added [historical first-answer transfer evidence](cases/outcome-os.md#historical-precursor--24-december-2026--useful-first-answer-versus-a-valid-transaction) and [scoped local collaboration burden](LONG-HORIZON-EVIDENCE.md#historical-scoped-collaboration--24-december-2026), with original archives and recorded limits reconciled. No new product run or release.
 - Recorded the [independent blind first-pass failure and six fresh diagnostics](cases/outcome-os.md#2-january-2027--independent-blind-first-pass-fail). The private frozen candidate remains failed for broader offline acceptance; public release pins are unchanged.
 - Documented [a cold-context postmortem counterexample](LONG-HORIZON-EVIDENCE.md#2-january-2027--continuation-is-not-always-cheaper) and the owner’s evidence-first steering decision. No new engineering release.
 - Documented the [private one-WorkRecord economic integration](cases/outcome-os.md#1-january-2027--one-economic-workrecord-private-engineering-checkpoint), with three pinned domain adapters, decision-changing correction, three editable formats, restart, independent counterexample and bounded repair. Main-writer telemetry is separate from actual application API receipts. No release pins advanced.
