@@ -55,6 +55,12 @@ An earlier one-shot portfolio audit used two detached review lanes against a fro
 
 A separately dated 26 August archive (`beb73681`, 23,395,616 bytes) was later byte-verified, including an exact nested PoC-2 v1.2.4 archive matched against a separate Drive copy. These are historical identity and integrity observations, not proof that the earlier failed candidate was cured, that an external recipient reviewed it, or that the early technical implementation passed. Original packages, detailed metadata and private source remain in controlled custody.
 
+## Cross-seat continuity and source reconciliation — December 2026
+
+A recorded 31 December portfolio reconciliation checked 539/539 indexed commits for reachability, matched 36 refs and checked SHA/header identity for 44 explicit Git bundles. Its 673-item source/adoption register classified 226 KEEP, 17 superseded with proof, 160 intentionally deferred, one adoption candidate and 269 unverified. Unverified is not equivalent to a missing function or a regression. Two protected bundle rows remained metadata-only rather than being reopened.
+
+A separate 22 December recovery receipt independently located all 693/693 specified unique file hashes in the exact recovered package bytes. These are scope-bound custody checks, not additional original commits, a general completeness guarantee, successful runtime acceptance, or proof of seamless native cross-account handoff. They are not added to the later 1,072 recovered commit identities. The source register, original bundles and restricted records remain in controlled custody.
+
 ## How to measure convergence honestly
 
 A portfolio-wide first-pass convergence rate has not been established. The cases above are intentionally selected; they cannot be used as the denominator for one. A prospective run register should bind each authorized implementation attempt to its initial candidate, exact acceptance predicate, output and reviewer result; separate first-pass acceptance, scoped repair, retained failure and unverified outcomes. Report actual elapsed time, fresh/cached input and output where available, and disclose missing receipts. Do not add retries as successes or infer quality from a warm cache.
