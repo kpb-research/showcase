@@ -101,6 +101,10 @@ Subsequent source inspection identified an important limit: local CHECKOUT_MATCH
 
 The original draft and one-file source were read back at their exact identity. This is a historical handoff-tool demonstration and explicit acceptance boundary, not native cross-account orchestration or a public release of the private script.
 
+### Targeted source retrieval in a cold-start handoff
+
+A 1 December synthetic two-arm assessment used six controlled decision situations. The note-only arm resolved four and safely held two because their exact scope was missing. The same note with three permitted original source passages (991 bytes) resolved all six. Neither arm made an unsupported decision or requested owner intervention. The added passages clarified that rejecting visual options did not cancel the requested document, and withdrawing publication permission did not cancel authorized private preparation. Both original JSON response bodies were subsequently reconstructed and matched their recorded SHA-256 digests. This is a small, deliberately incomplete-note comparison, not a general model benchmark or evidence of lower error rates. Model, effort, latency, token use and cost were not measured; no product execution or mutation occurred.
+
 ## How to measure convergence honestly
 
 A portfolio-wide first-pass convergence rate has not been established. The cases above are intentionally selected; they cannot be used as the denominator for one. A prospective run register should bind each authorized implementation attempt to its initial candidate, exact acceptance predicate, output and reviewer result; separate first-pass acceptance, scoped repair, retained failure and unverified outcomes. Report actual elapsed time, fresh/cached input and output where available, and disclose missing receipts. Do not add retries as successes or infer quality from a warm cache.
