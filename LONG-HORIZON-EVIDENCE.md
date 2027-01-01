@@ -153,3 +153,19 @@ The local archival audit compared the available R9 62-call inventory against ori
 The groups recorded zero cached input. The six recorded usage estimates total $0.225080; they must not be added to a global headline without full request identity reconciliation. The cases illustrate the distinction between a correct model calculation, a valid proposed fact, an approved decision and an actual editable deliverable.
 
 No additional generation, source release, native integration or acceptance is claimed by the archival summaries.
+
+
+## Historical December 2026 · Evidence-keyed local result reuse
+
+The isolated B measurement donor `a208d1f` recorded a useful distinction between repeated deterministic work and mixed support requests. Six local sessions each started cold then repeated a verified review 99 times: 594/600 cache hits (99%). The mixed 23-evaluation workload returned only 10 hits (43.48%) because changed evidence, cutoff, source support, permission or authority must invalidate reuse. A stale answer counts as failure; approval is checked cold.
+
+The original benchmark compared six matched synthetic cases in four alternating rounds, excluding priming. Bypass performed both Python calculation and fresh Node-process evaluation; warm lookup avoided both. The recorded medians were:
+
+| Exact historical environment | Bypass | Warm lookup | Paired cases |
+| --- | ---: | ---: | ---: |
+| Staged local | 49.780 ms | 0.252 ms | 24 |
+| Clean restored clone | 42.262 ms | 0.225 ms | 24 |
+
+On 2 January both saved sample arrays were read from the exact archive. Independent median calculations matched; all 24 pairs in each environment had identical result digests, and mixed hit counts were recomputed. These measurements deliberately include unequal process-start costs; they are not provider prompt-cache rates, model latency, tokens/dollars saved, end-to-end speedup or a live user study.
+
+The dated execution receipt also records six native specialist role assignments (domain, population, arithmetic, separate consumer, Office adapter and producer-side challenge) under a sole integrator. The challenge found real selection, scope, allocation and time defects in the first subject, then new before/after and entry counterexamples on the second. Original failures survived. The selector and spawn acceptance were recorded, but actual backend model assignment and paid cost were not independently measured. This demonstrates bounded division of work and challenge within one producer context; not independent cross-account or native product acceptance.
