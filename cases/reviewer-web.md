@@ -24,6 +24,12 @@ The later private Web A candidate recorded a scoped local receiver: 17 downloads
 
 [Decision Studio](https://github.com/kpb-research/decision-studio-reviewer) provides an independent local browser exercise for expected value and revision integrity, not the latest private front door. It contains seven unchanged original source files, a narrowly adapted standalone page, seven Node tests, and desktop/mobile Chromium checks for the first HTML/JSON download, reload, reopen, tampered evidence and incomplete inputs. The fictional baseline is $48 vs $74; 73% vs 74% changes the decision. It does not resolve the original Reviewer Web wrong-case counterexample or establish hosted recipient access.
 
+### The reviewer's own time has an economic cost
+
+At the pinned [Decision Studio revision](https://github.com/kpb-research/decision-studio-reviewer/tree/a9332d27fea0f34ad369442986d23edd08aa09ab), the published original model values a usable result at $120 and reviewer time at $24/hour. Draft costs $12 plus 90 minutes and has 80% usability, giving 96 − 12 − 36 = $48 expected net. Checked costs $32 plus 20 minutes with 95% usability, giving 114 − 32 − 8 = $74. The $26 advantage is an assumption-driven comparison, not a measured productivity premium.
+
+Two useful independent controls: at 73% checked usability, draft leads by $0.40; at 74%, checked leads by $0.80. Keep usability at 95% and raise checked review time to 85 minutes for an exact tie; at 86 minutes draft leads by $0.40. The original seven test definitions include both crossovers, blank-versus-zero, exact first saved link/JSON, tampered arithmetic rejection, and a scriptless report tied to the revision digest. These are the existing published tests, not new runs. The controller recomputed these small arithmetic examples from the pinned model. This offers a reproducible decision exercise without a model key, paid inference, or private data.
+
 ## Earlier public review exercise (specification only)
 
 Start on a synthetic Conflict case. Select Corrected once while an unrelated response is finishing, then download once. Repeat with the response arriving in the opposite order.

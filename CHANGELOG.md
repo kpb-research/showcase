@@ -4,6 +4,8 @@ Selected public portfolio milestones, newest first. Dates describe verified rele
 
 ## 2027-01-02 · Flagship integration evidence
 
+- Added a [historical 21–22 December applicant recovery](cases/poc-2.md#historical-2122-december-2026--recover-one-applicant-revision-without-mixing-offers), [transport parity](ENGINEERING-CASE-NOTES.md#historical-applicant-transport-parity-preserve-correct-errors-not-false-matches), [storage-safe recovery packaging](WORKFLOW.md#historical-recovery-packaging--verify-storage-before-claiming-persistence), and [review-time economics](cases/reviewer-web.md#the-reviewers-own-time-has-an-economic-cost). Exact original artifacts and pinned calculation readback; no new application runs or release.
+
 - Recovered [original saved Quant review and scoped local Codex host evidence](cases/quant-tear-sheet.md#historical-23-december-2026--a-saved-financial-review-not-a-second-calculation): five original package hashes, withdrawal classification, independent profit-factor arithmetic and limited read-only resource transport. No new native or product acceptance claim.
 
 - Expanded the existing 28 December detached live-output pilots in the buying, applicant and SME case pages: unit-level negotiation, exact fee threshold, and the dated repayment ledger. Reconciled original cleared manifests, original applicant JSON downloads and independent arithmetic; existing test counts and source pins remain unchanged.

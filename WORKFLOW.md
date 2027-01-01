@@ -45,3 +45,10 @@ The goal is useful, verifiable work per unit of time and compute, not artificial
 ## Documentation references
 
 The public guide uses the concise entry and reproduction-focused reporting of [OpenAI Codex](https://github.com/openai/codex) as an editorial reference, and Lauren Tan's [pstack](https://github.com/cursor/plugins/tree/main/pstack) as an example of organizing methods by the task they solve. The KPB workflow and tools here are original; no third-party skill or implementation was copied, imported or presented as native. Their comparison reinforces the existing emphasis on a concrete defect, bounded repair, independent verification and clear remaining limits. The [failure-to-regression map](CONTRIBUTIONS.md#failure-to-regression-current-delta) identifies what this portfolio actually implements and what still needs evidence.
+
+
+## Historical recovery packaging · Verify storage before claiming persistence
+
+On 21 December 2026, the SME producer's original Cloud workspace, workspace root and temporary directory all failed a write probe with a read-only filesystem error. Rather than count another view of the same disk as an independent receiver, the producer prepared a private single-package launcher for the unchanged `5e88bde7` prototype. The archived verification ran the existing checker against 14 previously downloaded synthetic files in recorded order; altered export, replaced input and duplicate-save controls were refused. A received-kit smoke correctly refused an unverified temporary filesystem. The Linux dependency dry-run resolved locked tools without installing them.
+
+On 2 January the original outer archive digest matched the dated receipt and all seven manifest entries inside matched; launcher, verifier and active inner archive were retained. This is historical packaging and failure-diagnosis evidence: receiver storage, device reboot, physical macOS/Windows execution and human acceptance remained NOT_RUN. A prepared recovery kit and an independent durable outcome are different claims. The original product was not changed for this handoff.

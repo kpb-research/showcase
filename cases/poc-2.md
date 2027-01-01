@@ -64,3 +64,19 @@ The earlier [detached live-output pilot](https://github.com/kpb-research/applica
 Monthly remaining is Rp8,640,000 − Rp1,425,000 − Rp4,935,000 − Rp1,197,500. The correction changes the near-term funding margin by Rp230,000 and not the repayment. Written disbursement timing is still unknown; future monthly room and protected reserves cannot count toward a dated payment. A separate conflicting-fee case withheld unsupported figures and required review. The extraction reported all 39 values correctly, but one of 39 exact source sets failed the strict rubric; including the additional corroborating source in a separate diagnostic left the computed result identical. The strict failure is retained.
 
 Plain advice gave the more specific bank inquiry; the governed path demonstrated traceable calculation, editable revisions and replay. Direct readback of both original synthetic JSON downloads and all 134 manifest entries matched on 2 January; no new product run. Neither approach provides bank approval or a lending decision.
+
+
+## Historical 21–22 December 2026 · Recover one applicant revision without mixing offers
+
+The private candidate `0263fa93` preserves two separate synthetic applicant dossiers. For the first quote, a Rp18m principal, Rp17.6m need and unchanged Rp847,323 monthly payment over 24 months give these two observed downloads:
+
+| Fee deducted | Net payout | Funding margin | Monthly cash after costs |
+| --- | ---: | ---: | ---: |
+| Rp180,000 | Rp17,820,000 | +Rp220,000 | Rp2,502,677 |
+| Rp540,000 | Rp17,460,000 | −Rp140,000 | Rp2,502,677 |
+
+The total 24 payments remain Rp20,335,752; the amount including the deducted fee changes from Rp20,515,752 to Rp20,875,752 (the fee is already deducted from payout, not charged again separately). The second dossier retains its own terms, Rp17,730,000 net payout and Rp1,097,677 monthly payment over 18 months. An unknown fee withholds only the affected conclusion.
+
+The predecessor allowed a late response from a different document to activate a download. The successor's recorded local tests isolated three delayed responses, cleared predecessor identity on two resets, and checked seven V2 transitions. A separate 22 December Linux technical restoration replayed three saves, two dossiers and two app processes with exact HTTP readback. It reproduced all three original downloads, while its new intake browser route was blocked by a missing Chromium binary and was not accepted. The earlier producer Chromium and stdio checks remain distinct from that receiver restoration.
+
+The original offline kit (20,580,208 bytes) was independently reconciled on 2 January: **468/468 file hashes**, two exact outer archive copies, matching original first, revised and separate export hashes, and independent arithmetic. The stored product remained frozen. A separate prior-version kit was retained to reopen incompatible historical files without converting them silently. No new product test, credit approval, native ChatGPT or human acceptance is claimed.

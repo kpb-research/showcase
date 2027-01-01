@@ -192,3 +192,8 @@ The cases expose different failure predicates: correct arithmetic is not correct
 [Engineering status](ENGINEERING-STATUS.md) · [Long-horizon evidence](LONG-HORIZON-EVIDENCE.md) · [Contribution map](CONTRIBUTIONS.md)
 
 The detailed historical receipts remain in controlled custody. This document does not redistribute private source, independent test oracles, account identifiers or raw prompts. No new execution, provider spend, or deployment is claimed.
+
+
+## Historical applicant transport parity: preserve correct errors, not false matches
+
+On the private 21 December `0263fa93` candidate, the recorded local HTTP/MCP technical matrix compared 426 request pairs. All **419/419 invalid requests** were rejected without an artifact; 424/426 pairs matched the expected error code. Two discrepancies were traced to the test expectation, not valid execution: the supplied values were arrays, so a type error was inappropriate. The actual BAD_ENUM and HASH_MISMATCH responses were retained. Four supplemental controls agreed, including shaped-but-tampered rerun results. The accepted path required the correct predecessor; wrong predecessor, modified history, terminal/projection fields and changed values were rejected even after digest recomputation. This is evidence of scoped transport/identity behavior, not proof that all application or model semantics passed. The original archived result and manifest were re-read, not rerun. See the [historical applicant recovery](cases/poc-2.md#historical-2122-december-2026--recover-one-applicant-revision-without-mixing-offers).
