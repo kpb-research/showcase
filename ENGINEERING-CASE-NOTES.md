@@ -10,6 +10,14 @@ At 390 CSS pixels, a stationary click beginning on the Corrected control produce
 
 The independent receipt retained 34 parsed physical downloads, 34 review traces and 38 screenshots. A high producer assertion count and a repaired keyboard path could not override the failed pointer criterion. This is a historical exact-candidate counterexample, not a claim that the current public reviewer still exhibits this defect or that a later producer-only fix earned independent acceptance. It also does not establish native Safari or hosted acceptance.
 
+## Historical 9–11 December · Stable case selection before download
+
+The earlier Site B foundation candidate `9d4781f` passed 20/20 recorded producer browser predicates, but a separate Linux WebKitGTK receiver found two material failures: a disputed zero could be admitted as PROCEED_WITH_ACTIONS while the issuer remained unknown, and navigation to a missing edition retained the previous document title even while the body correctly withheld download. Ten records across nine cases, navigation, actual file reopen and scoped responsive observations passed separately. The independent verdict remained FAIL. Native Safari, Sites and human acceptance were not run.
+
+The later `54fbd7e` producer successor directly addressed the stationary-pointer regression of `f876610` above by giving the controls a persistent position and invalidating superseded asynchronous callbacks. On the same four CSS widths, producer-recorded movement changed from 258.906, 234.906, 150 and 179.656 px in Chromium (WebKitGTK: 268.484, 234.891, 150 and 179.641 px) to **0 px** on both engines. At each width the successor first download was the corrected synthetic zero rather than the obsolete Rp700,000 conflict. Deliberately dragging off the control preserved the conflicting record. A weakened early-activation guard was rejected by this cancellation witness; changing file bytes or leaving a retired download URL active was also detected.
+
+The producer recorded 18/18 Chromium and 16/16 WebKitGTK input/schedule checks, five pointer checks on each, and 12 repeated-navigation schedules with 216 state observations per engine. Ten first downloads were physically reopened. The catalog and ten synthetic records remained byte-identical to the parent. On 2 January both the original 9 December independent evidence and later producer evidence archive digests matched, with 63/63 and 295/295 manifest entries verified. These are distinct exact historical candidates and evidence scopes. The later producer result does not constitute independent successor acceptance, native Safari, human review, or Site B publication.
+
 ## First-file correctness and mobile usability
 
 [Run the reviewer front door](https://github.com/kpb-research/reviewer-front-door/tree/162b91f3a260d91fd93d077c983cbe8e575eb6f2).
