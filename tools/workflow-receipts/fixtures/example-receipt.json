@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "unit": "synthetic-method-edge",
+  "candidate": "fixture-candidate-4",
+  "environment": "fixture-observer",
+  "destination": "fixture:private-intake",
+  "contract_sha256": "1c0b2df2fe94a4469e8e691b3344210c876a96a65e03eabcf3b2dc88dae551c2",
+  "actor": "fixture-observer-A",
+  "role": "observer",
+  "action": "observe",
+  "state": "BLOCKED",
+  "blocker": "The applicable method decision is outstanding.",
+  "consumed": null,
+  "claims": [],
+  "proofs": {},
+  "files": {},
+  "missing_files": [],
+  "deposit": "NONE",
+  "next_actor": "fixture-domain-director",
+  "next_action": "Resolve the original scope-bound method conflict.",
+  "next_gate": "A signed-off dated decision for this exact scope."
+}

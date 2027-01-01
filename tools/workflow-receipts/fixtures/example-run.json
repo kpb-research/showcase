@@ -1,0 +1,391 @@
+{
+  "schema": "workflow.run-receipt/1",
+  "lane": "sample",
+  "task_id": "sample-task",
+  "assignment_id": "sample-assignment",
+  "run_id": "sample-run",
+  "receipt_id": "sample-receipt-1",
+  "sequence": 1,
+  "previous_receipt_sha256": null,
+  "scope": "Synthetic offline demonstration",
+  "authority_locator": "fixture:sample-decision",
+  "candidate_identity": "sample-candidate",
+  "registry_revision": "example-1",
+  "runbook_revision": "example-1",
+  "destination": "fixture:sample-output",
+  "state": "PREPARED",
+  "recorded_at": "2026-01-01T12:00:00Z",
+  "started_at": null,
+  "ended_at": null,
+  "actor": {
+    "account": "UNKNOWN",
+    "workspace": "UNKNOWN",
+    "session": "UNKNOWN",
+    "role": "UNKNOWN",
+    "surface": "UNKNOWN",
+    "binding_status": "UNKNOWN",
+    "binding_source": "UNKNOWN",
+    "drive_principal": "UNKNOWN"
+  },
+  "recovery": {
+    "baseline": "UNKNOWN",
+    "commit": "UNKNOWN",
+    "tree": "UNKNOWN",
+    "branch": "UNKNOWN",
+    "checkout": "UNKNOWN",
+    "wip": "UNKNOWN",
+    "rollback": "UNKNOWN",
+    "last_operation": "UNKNOWN",
+    "previous_writer": "UNKNOWN",
+    "budget_consumed": "UNKNOWN"
+  },
+  "result": {
+    "completed": [],
+    "remaining": [],
+    "limitations": [],
+    "tests": [],
+    "corrections": [],
+    "next_actor": "sample-observer",
+    "next_action": "Confirm the synthetic scope",
+    "next_gate": "Example gate",
+    "next_instruction": "Use only the included synthetic files.",
+    "skill_plugin_obligations": []
+  },
+  "telemetry": {
+    "model_requested": {
+      "status": "UNKNOWN",
+      "value": null,
+      "unit": null,
+      "source": null,
+      "reason": "Not yet observed",
+      "basis": null
+    },
+    "advisor_requested": {
+      "status": "UNKNOWN",
+      "value": null,
+      "unit": null,
+      "source": null,
+      "reason": "Not yet observed",
+      "basis": null
+    },
+    "effort_requested": {
+      "status": "UNKNOWN",
+      "value": null,
+      "unit": null,
+      "source": null,
+      "reason": "Not yet observed",
+      "basis": null
+    },
+    "fast_requested": {
+      "status": "UNKNOWN",
+      "value": null,
+      "unit": null,
+      "source": null,
+      "reason": "Not yet observed",
+      "basis": null
+    },
+    "model_selector": {
+      "status": "UNKNOWN",
+      "value": null,
+      "unit": null,
+      "source": null,
+      "reason": "Not yet observed",
+      "basis": null
+    },
+    "effort_selector": {
+      "status": "UNKNOWN",
+      "value": null,
+      "unit": null,
+      "source": null,
+      "reason": "Not yet observed",
+      "basis": null
+    },
+    "fast_selector": {
+      "status": "UNKNOWN",
+      "value": null,
+      "unit": null,
+      "source": null,
+      "reason": "Not yet observed",
+      "basis": null
+    },
+    "execution_model": {
+      "status": "UNKNOWN",
+      "value": null,
+      "unit": null,
+      "source": null,
+      "reason": "Not yet observed",
+      "basis": null
+    },
+    "execution_effort": {
+      "status": "UNKNOWN",
+      "value": null,
+      "unit": null,
+      "source": null,
+      "reason": "Not yet observed",
+      "basis": null
+    },
+    "execution_provider": {
+      "status": "UNKNOWN",
+      "value": null,
+      "unit": null,
+      "source": null,
+      "reason": "Not yet observed",
+      "basis": null
+    },
+    "backend_configuration": {
+      "status": "UNKNOWN",
+      "value": null,
+      "unit": null,
+      "source": null,
+      "reason": "Not yet observed",
+      "basis": null
+    },
+    "surface": {
+      "status": "UNKNOWN",
+      "value": null,
+      "unit": null,
+      "source": null,
+      "reason": "Not yet observed",
+      "basis": null
+    },
+    "os_runtime": {
+      "status": "UNKNOWN",
+      "value": null,
+      "unit": null,
+      "source": null,
+      "reason": "Not yet observed",
+      "basis": null
+    },
+    "input_size": {
+      "status": "UNKNOWN",
+      "value": null,
+      "unit": null,
+      "source": null,
+      "reason": "Not yet observed",
+      "basis": null
+    },
+    "allowance_before": {
+      "status": "UNKNOWN",
+      "value": null,
+      "unit": null,
+      "source": null,
+      "reason": "Not yet observed",
+      "basis": null
+    },
+    "allowance_after": {
+      "status": "UNKNOWN",
+      "value": null,
+      "unit": null,
+      "source": null,
+      "reason": "Not yet observed",
+      "basis": null
+    },
+    "elapsed_seconds": {
+      "status": "UNKNOWN",
+      "value": null,
+      "unit": null,
+      "source": null,
+      "reason": "Not yet observed",
+      "basis": null
+    },
+    "active_seconds": {
+      "status": "UNKNOWN",
+      "value": null,
+      "unit": null,
+      "source": null,
+      "reason": "Not yet observed",
+      "basis": null
+    },
+    "wait_seconds": {
+      "status": "UNKNOWN",
+      "value": null,
+      "unit": null,
+      "source": null,
+      "reason": "Not yet observed",
+      "basis": null
+    },
+    "rework_seconds": {
+      "status": "UNKNOWN",
+      "value": null,
+      "unit": null,
+      "source": null,
+      "reason": "Not yet observed",
+      "basis": null
+    },
+    "owner_active_seconds": {
+      "status": "UNKNOWN",
+      "value": null,
+      "unit": null,
+      "source": null,
+      "reason": "Not yet observed",
+      "basis": null
+    },
+    "ready_to_accepted_seconds": {
+      "status": "UNKNOWN",
+      "value": null,
+      "unit": null,
+      "source": null,
+      "reason": "Not yet observed",
+      "basis": null
+    },
+    "freeze_to_review_seconds": {
+      "status": "UNKNOWN",
+      "value": null,
+      "unit": null,
+      "source": null,
+      "reason": "Not yet observed",
+      "basis": null
+    },
+    "input_tokens": {
+      "status": "UNKNOWN",
+      "value": null,
+      "unit": null,
+      "source": null,
+      "reason": "Not yet observed",
+      "basis": null
+    },
+    "output_tokens": {
+      "status": "UNKNOWN",
+      "value": null,
+      "unit": null,
+      "source": null,
+      "reason": "Not yet observed",
+      "basis": null
+    },
+    "reasoning_tokens": {
+      "status": "UNKNOWN",
+      "value": null,
+      "unit": null,
+      "source": null,
+      "reason": "Not yet observed",
+      "basis": null
+    },
+    "cached_input_tokens": {
+      "status": "UNKNOWN",
+      "value": null,
+      "unit": null,
+      "source": null,
+      "reason": "Not yet observed",
+      "basis": null
+    },
+    "cache_hit_ratio": {
+      "status": "UNKNOWN",
+      "value": null,
+      "unit": null,
+      "source": null,
+      "reason": "Not yet observed",
+      "basis": null
+    },
+    "provider_cost": {
+      "status": "UNKNOWN",
+      "value": null,
+      "unit": null,
+      "source": null,
+      "reason": "Not yet observed",
+      "basis": null
+    },
+    "other_cost": {
+      "status": "UNKNOWN",
+      "value": null,
+      "unit": null,
+      "source": null,
+      "reason": "Not yet observed",
+      "basis": null
+    },
+    "estimated_cost": {
+      "status": "UNKNOWN",
+      "value": null,
+      "unit": null,
+      "source": null,
+      "reason": "Not yet observed",
+      "basis": null
+    },
+    "tool_calls": {
+      "status": "UNKNOWN",
+      "value": null,
+      "unit": null,
+      "source": null,
+      "reason": "Not yet observed",
+      "basis": null
+    },
+    "tool_failures": {
+      "status": "UNKNOWN",
+      "value": null,
+      "unit": null,
+      "source": null,
+      "reason": "Not yet observed",
+      "basis": null
+    },
+    "model_calls": {
+      "status": "UNKNOWN",
+      "value": null,
+      "unit": null,
+      "source": null,
+      "reason": "Not yet observed",
+      "basis": null
+    },
+    "iterations": {
+      "status": "UNKNOWN",
+      "value": null,
+      "unit": null,
+      "source": null,
+      "reason": "Not yet observed",
+      "basis": null
+    },
+    "correction_batches": {
+      "status": "UNKNOWN",
+      "value": null,
+      "unit": null,
+      "source": null,
+      "reason": "Not yet observed",
+      "basis": null
+    },
+    "retries": {
+      "status": "UNKNOWN",
+      "value": null,
+      "unit": null,
+      "source": null,
+      "reason": "Not yet observed",
+      "basis": null
+    },
+    "owner_interventions": {
+      "status": "UNKNOWN",
+      "value": null,
+      "unit": null,
+      "source": null,
+      "reason": "Not yet observed",
+      "basis": null
+    },
+    "context_transfers": {
+      "status": "UNKNOWN",
+      "value": null,
+      "unit": null,
+      "source": null,
+      "reason": "Not yet observed",
+      "basis": null
+    },
+    "material_findings_before": {
+      "status": "UNKNOWN",
+      "value": null,
+      "unit": null,
+      "source": null,
+      "reason": "Not yet observed",
+      "basis": null
+    },
+    "material_findings_after": {
+      "status": "UNKNOWN",
+      "value": null,
+      "unit": null,
+      "source": null,
+      "reason": "Not yet observed",
+      "basis": null
+    }
+  },
+  "evidence": [],
+  "delivery": {
+    "state": "NONE",
+    "missing": []
+  },
+  "artifacts": [],
+  "blocker": null
+}

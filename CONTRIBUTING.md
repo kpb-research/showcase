@@ -1,0 +1,13 @@
+# Reproducing and reviewing the work
+
+Choose one case from [the contribution map](CONTRIBUTIONS.md), run the pinned public edition with fictional inputs, and report what changed.
+
+For a reproducible report, include:
+- Exact repository and commit, environment and launch command.
+- A minimal fictional input, expected decision, observed decision and output.
+- Which fact changed and what must remain unchanged.
+- Whether the result was an application/browser observation, deterministic test, or saved/reopened artifact; include limitations.
+
+Before proposing a change, locate the failing behavior, preserve the predecessor, and prefer one bounded repair with a regression case. Use `python3 -B scripts/verify_showcase.py` for this index and `python3 -B -m unittest discover -s tests -v` for the link regression cases. The source projects have their own test instructions.
+
+Do not submit broker records, keys, identifiers, personal data, private prompts, hidden test oracles, copyrighted third-party datasets or other restricted material. Do not use public issues for sensitive vulnerabilities or records. Public source here is provided for inspection and the stated reviewer exercises; this guide does not grant an additional redistribution license or imply production support.

@@ -18,3 +18,11 @@ jobs:
           python-version: '3.12'
       - name: Verify release index and documentation links
         run: python -I -B scripts/verify_showcase.py
+      - name: Test documentation regression controls
+        run: python -B -m unittest discover -s tests -v
+      - name: Test original phase advisor
+        working-directory: tools/phase-advisor
+        run: python -B -m unittest discover -s tests -v
+      - name: Test sanitized workflow receipt validators
+        working-directory: tools/workflow-receipts
+        run: python -B -m unittest discover -s scripts -p 'test_*.py' -v

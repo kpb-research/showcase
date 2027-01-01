@@ -1,33 +1,112 @@
 """Validate the dated public release index and local documentation links."""
+import ipaddress
 import json
 import re
 from pathlib import Path
-from urllib.parse import unquote
+from urllib.parse import unquote, urlsplit
 
-root = Path(__file__).resolve().parents[1]
-snapshot = json.loads((root / "RELEASES.json").read_text())
-rows = snapshot["repositories"]
-assert len(rows) == len({row["repository"] for row in rows}) == 10
-assert sum(row["merged_reviewer_prs"] for row in rows) == snapshot["merged_reviewer_prs"]
-assert sum(row["main_ci_conclusion"] == "success" for row in rows) == snapshot["repositories_with_green_main"] == 10
-table = (root / "RELEASE-EVIDENCE.md").read_text()
-overview = (root / "README.md").read_text()
-assert f'{snapshot["merged_reviewer_prs"]} merged reviewer PRs' in overview
-assert "all ten repositories with passing hosted CI" in overview
-for row in rows:
-    repo = row["repository"]
-    sha = row["main_commit"]
-    assert repo.startswith("kpb-research/") and re.fullmatch(r"[0-9a-f]{40}", sha)
-    assert row["main_ci_url"] == f'https://github.com/{repo}/actions/runs/{row["main_ci_run"]}'
-    assert f'https://github.com/{repo}/commit/{sha}' in table
-    assert row["main_ci_url"] in table
-for md in root.rglob("*.md"):
-    if ".git" in md.parts:
-        continue
-    for target in re.findall(r'\]\(([^)]+)\)', md.read_text()):
-        if re.match(r"^[a-z]+:", target, re.I) or target.startswith("#"):
+
+def heading_anchors(text):
+    # Scope: ATX headings in these Markdown docs; skip fenced examples.
+    anchors = set()
+    fence = None
+    for line in text.splitlines():
+        marker = re.match(r'^\s{0,3}(`{3,}|~{3,})', line)
+        if marker:
+            char = marker.group(1)[0]
+            if fence is None:
+                fence = char
+            elif fence == char:
+                fence = None
             continue
-        local = unquote(target.split("#", 1)[0].split("?", 1)[0])
-        assert (md.parent / local).exists(), (md.relative_to(root), target)
-print("PASS: 10 distinct exact repository/CI references, totals and local documentation links.")
-print("The dated remote CI snapshot is verified separately against GitHub before publication.")
+        if fence:
+            continue
+        heading = re.match(r'^\s{0,3}#{1,6}\s+(.+?)\s*#*\s*$', line)
+        if not heading:
+            continue
+        title = heading.group(1)
+        title = re.sub(r'\[([^]]+)\]\([^)]+\)', r'\1', title)
+        base = re.sub(r'[^\w -]', '', title.lower()).replace(' ', '-')
+        slug = base
+        suffix = 1
+        while slug in anchors:
+            slug = f'{base}-{suffix}'
+            suffix += 1
+        anchors.add(slug)
+    return anchors
+
+
+def valid_web_target(target):
+    try:
+        parts = urlsplit(target)
+        host = parts.hostname
+        if not host or any(c.isspace() for c in target):
+            return False
+        if host == 'localhost':
+            return True
+        try:
+            ipaddress.ip_address(host)
+            return True
+        except ValueError:
+            labels = host.split('.')
+            return len(labels) >= 2 and all(
+                re.fullmatch(r'[A-Za-z0-9](?:[A-Za-z0-9-]*[A-Za-z0-9])?', label)
+                for label in labels
+            )
+    except ValueError:
+        return False
+
+
+def document_link_errors(root):
+    errors = []
+    for md in sorted(root.rglob('*.md')):
+        if '.git' in md.parts:
+            continue
+        targets = re.findall(r'\]\(([^)]+)\)', md.read_text())
+        targets += re.findall(r'\bhref=["\']([^"\']+)["\']', md.read_text(), flags=re.I)
+        for target in targets:
+            if re.match(r'^https?:', target, re.I):
+                if not valid_web_target(target):
+                    errors.append((md.relative_to(root), target, 'malformed HTTP(S) target'))
+                continue
+            if re.match(r'^[a-z][a-z0-9+.-]*:', target, re.I):
+                continue
+            path, _, fragment = target.partition('#')
+            local = unquote(path.split('?', 1)[0])
+            destination = (md.parent / local).resolve() if local else md.resolve()
+            if not destination.is_relative_to(root.resolve()):
+                errors.append((md.relative_to(root), target, 'local target outside repository'))
+            elif not destination.exists():
+                errors.append((md.relative_to(root), target, 'missing local target'))
+            elif fragment and destination.suffix.lower() == '.md':
+                if unquote(fragment) not in heading_anchors(destination.read_text()):
+                    errors.append((md.relative_to(root), target, 'missing Markdown heading anchor'))
+    return errors
+
+
+def main():
+    root = Path(__file__).resolve().parents[1]
+    snapshot = json.loads((root / "RELEASES.json").read_text())
+    rows = snapshot["repositories"]
+    assert len(rows) == len({row["repository"] for row in rows}) == 10
+    assert sum(row["merged_reviewer_prs"] for row in rows) == snapshot["merged_reviewer_prs"]
+    assert sum(row["main_ci_conclusion"] == "success" for row in rows) == snapshot["repositories_with_green_main"] == 10
+    table = (root / "RELEASE-EVIDENCE.md").read_text()
+    overview = (root / "README.md").read_text()
+    assert f'{snapshot["merged_reviewer_prs"]} merged reviewer PRs' in overview
+    assert "all ten repositories with passing hosted CI" in overview
+    for row in rows:
+        repo = row["repository"]
+        sha = row["main_commit"]
+        assert repo.startswith("kpb-research/") and re.fullmatch(r"[0-9a-f]{40}", sha)
+        assert row["main_ci_url"] == f'https://github.com/{repo}/actions/runs/{row["main_ci_run"]}'
+        assert f'https://github.com/{repo}/commit/{sha}' in table
+        assert row["main_ci_url"] in table
+    errors = document_link_errors(root)
+    assert not errors, errors
+    print("PASS: 10 exact repository/CI references, totals, local links and Markdown heading anchors; HTTP(S) syntax checked.")
+    print("Remote availability and visual rendering are verified separately.")
+
+
+if __name__ == "__main__":
+    main()

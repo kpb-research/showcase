@@ -1,0 +1,29 @@
+{
+  "schema": 1,
+  "unit": "synthetic-method-edge",
+  "authority_source": "fixture:director/clause-2",
+  "candidate": "fixture-candidate-4",
+  "environment": "fixture-observer",
+  "destination": "fixture:private-intake",
+  "recipient": "fixture-receiver",
+  "roles": {
+    "observer": "fixture-observer-A"
+  },
+  "actions": {
+    "observer": [
+      "observe"
+    ]
+  },
+  "requires": {
+    "observe": [
+      "method"
+    ]
+  },
+  "gate_rules": {
+    "method": {
+      "kind": "method_decision",
+      "actor": "fixture-domain-director"
+    }
+  },
+  "files": {}
+}

@@ -1,0 +1,67 @@
+{
+  "packet": {
+    "assignment_id": "<existing task and scoped unit>",
+    "decision_id": "<exact authorized Director or Main decision>",
+    "decision_revision": "<current revision>",
+    "issuer_role": "DIRECTOR",
+    "issuer_session": "<actual bound Director session>",
+    "action": "CODEX_BUILD",
+    "recipient": {
+      "principal": "<native account>",
+      "workspace": "<native workspace>",
+      "session": "<native task id>",
+      "role": "WRITER",
+      "surface": "CODEX"
+    },
+    "candidate": "<exact current identity or explicitly non-code scope>",
+    "destination": "<existing folder id>",
+    "reviewed_receipt_sha256": "<exact stopped turn receipt hash if applicable; null otherwise>",
+    "prompt_sha256": "<actual bytes hash>",
+    "prompt_bytes": 0,
+    "requested_model": "<actual selected/requested model label>",
+    "pro_requested": false,
+    "pro_authority_ref": null,
+    "may_mutate": true,
+    "review_input_sha256": null
+  },
+  "current": {
+    "assignment_id": "<existing task and scoped unit>",
+    "decision_id": "<current approved decision>",
+    "decision_revision": "<current revision>",
+    "issuer_role": "DIRECTOR",
+    "issuer_session": "<actual bound Director session>",
+    "recipient": {
+      "principal": "<native account>",
+      "workspace": "<native workspace>",
+      "session": "<native task id>",
+      "role": "WRITER",
+      "surface": "CODEX"
+    },
+    "candidate": "<exact current identity>",
+    "destination": "<existing folder id>",
+    "scope_status": "OPEN",
+    "next_action": "CODEX_BUILD",
+    "last_stopped_engineering_receipt_sha256": null,
+    "director_reviewed_receipt_sha256": null,
+    "readiness": {
+      "authority": "<evidence locator>",
+      "recipient": "<evidence locator>",
+      "access": "<evidence locator>",
+      "capacity": "<evidence locator>",
+      "transport": "<evidence locator>",
+      "sole_writer": "<evidence locator>",
+      "checkout_wip": "<evidence locator>",
+      "budget": "<evidence locator>",
+      "runtime": "<evidence locator>"
+    },
+    "remaining_mutation_budget": "AUTHORIZED_WITHIN_SCOPE",
+    "independent_reviewer_ref": null,
+    "freeze_ref": null,
+    "pro_authority_ref": null,
+    "seen_dispatch_keys": [],
+    "submission_uncertain": false,
+    "review_input_sha256": null,
+    "inflight_dispatch_key": null,
+    "approved_telemetry_clause_sha256": null
+  }
+}

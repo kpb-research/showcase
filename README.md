@@ -2,7 +2,7 @@
 
 I design AI-assisted systems that turn economic judgment into decisions people can inspect, correct and use. I define the product and domain logic, set the acceptance criteria and steer the work; AI coding agents implement and test it.
 
-[**Open the reviewer experience**](https://kpb-evidence.kukuh-pujo-basuki.chatgpt.site/current-portfolio-20261230.html) · [Quickstart](#quickstart) · [Products](#seven-work-samples) · [Engineering system](#engineering-system) · [Release evidence](RELEASE-EVIDENCE.md)
+[**Open the reviewer experience**](https://kpb-evidence.kukuh-pujo-basuki.chatgpt.site/current-portfolio-20261230.html) · [Quickstart](#quickstart) · [Products](#seven-work-samples) · [Engineering system](#engineering-system) · [Contributions](CONTRIBUTIONS.md) · [Release evidence](RELEASE-EVIDENCE.md)
 
 <p align="center">
   <img src="https://kpb-evidence.kukuh-pujo-basuki.chatgpt.site/evidence/20261230/A1/reopened.png" alt="Public Outcome OS A reviewer edition: reopened fictional print-shop workroom with corrected capacity and approved editable Word output" width="76%">
