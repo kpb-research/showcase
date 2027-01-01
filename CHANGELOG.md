@@ -4,6 +4,7 @@ Selected public portfolio milestones, newest first. Dates describe verified rele
 
 ## 2027-01-02 · Flagship integration evidence
 
+- Expanded the [reviewer evidence timeline](HISTORY.md) and four measured evidence lenses, distinguishing original work dates from publication dates and scope-bound task/compute observations. Product-first access and all existing evidence remain available.
 - Added [historical ratio attribution and cutoff controls](cases/poc-5.md#31-december-2026--regime-attribution-identical-standardized-pf-can-conceal-opposing-changes) and exact bounded bootstrap readback in the [Quant case](cases/quant-tear-sheet.md#synthetic-native-mt5-pdf-and-exposure-checkpoint). Original synthetic reports independently reconciled; no new product source, live results or inflated test counts.
 - Added [historical first-answer transfer evidence](cases/outcome-os.md#historical-precursor--24-december-2026--useful-first-answer-versus-a-valid-transaction) and [scoped local collaboration burden](LONG-HORIZON-EVIDENCE.md#historical-scoped-collaboration--24-december-2026), with original archives and recorded limits reconciled. No new product run or release.
 - Recorded the [independent blind first-pass failure and six fresh diagnostics](cases/outcome-os.md#2-january-2027--independent-blind-first-pass-fail). The private frozen candidate remains failed for broader offline acceptance; public release pins are unchanged.

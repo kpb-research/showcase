@@ -30,6 +30,8 @@ Change a fact, observe the consequence, then inspect the output or replay agains
 
 Read each case card's decision rule, expected result and negative control. The [CSV](synthetic-vectors.csv) is a small reasoning check, not a test log.
 
+For a technical or hiring review, the [chronological evidence guide](HISTORY.md) connects the product journey, domain decisions, scoped efficiency measurements and independent acceptance boundaries.
+
 The strongest evidence is the actual first file or result a user receives after the relevant correction or restart. Check its revision and material contents. A successful transport, plausible UI or passing test count cannot replace that check.
 
 An independent finding applies to the build and environment reviewed. The linked source editions are runnable, scoped exercises; complete applications, production deployment and product-wide acceptance are separate evidence levels.
