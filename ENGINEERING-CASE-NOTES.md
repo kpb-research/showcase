@@ -115,6 +115,14 @@ The underlying synthetic record had been created, corrected and approved beforeh
 
 The original 32-entry evidence ZIP was re-read with its exact published-in-custody digest and CRC intact. **PRIVATE_DESKTOP_LOCAL_MCP_PASS** is the producer's scoped recorded result. No independent repeat of the native host, human acceptance, native chat creation/edit/approval, manual Finder download, Microsoft Word visual inspection, hosted release or live model generation was established. This is historical native-surface read/open evidence, not proof that the latest Outcome OS is integrated into native ChatGPT.
 
+## Productive financing: verify the decision survives real process restarts
+
+A separate historical 23 December local receiver on `90dd221d` used a new fictional order and independently set its calculation expectations. At the payment date, available cash of IDR 3.15 million faced a debit of IDR 22.22 million, creating a temporary IDR 19.07 million gap and a DEFER recommendation. Changing only the effective settlement date to before the debit made the make-in-house plan conditionally feasible; 28 other facts were retained.
+
+Three browser/server processes reused the same private SQLite store on APFS without restore. Two revisions and receipts remained available, 52 recorded events agreed between HTML and JSON, and four first exports matched the stored state. Two local MCP sessions checked the revised state; stale HTTP and MCP attempts were refused, without creating a third revision.
+
+This earlier independent **PASS_SCOPED_LOCAL_DURABLE_RECEIVER** complements the later SME economic replays. It is evidence of a durable state and dated-cash decision, not a lender decision, hardware reboot/power-loss test, native integration or release of the original private candidate. The original source and protected receiver materials remain in controlled custody.
+
 ## Outcome OS: diagnose the layer before spending again
 
 Ordinary-feasibility language could reach a correct calculation only with manual intervention. On an earlier semantic handoff, the independent receiver exercised 21 of 28 distinct turns; seven remained unreachable. A subsequent admission change let three complete documents and two follow-ups reach the offline proposer, but only one document passed verification and both follow-ups stopped before preview.
