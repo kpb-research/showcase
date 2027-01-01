@@ -12,7 +12,7 @@ Selected public portfolio milestones, newest first. Dates describe verified rele
 - A pinned source/function and test map for all ten public reviewers, documentation consistency checks and a structured reviewer issue form. Added the reading tree and a scoped maintainer PR checklist.
 
 ### Fixed
-- Navigation and malformed URL regression tests for the public index.
+- Navigation and malformed URL regression tests for the public index. An independent source-isolated reviewer journey identified three documentation ambiguities: the integrated versus standalone Outcome pin, recorded hero versus runnable example, and prefilled first-run inputs. Clarified all three; no engine or release-pin change.
 - Reviewer presentation now separates run instructions, product cases, detailed evidence and this changelog. Earlier README heading links remain present; the previously published evidence body is preserved in the dated page.
 
 ### Scope

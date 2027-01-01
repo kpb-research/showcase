@@ -12,6 +12,8 @@ I design AI-assisted systems that turn economic judgment into decisions people c
 
 ## Quickstart
 
+The recorded print-shop example above is separate from the local Quickstart. The first runnable exercise demonstrates the same correction and approval pattern with fictional counts: 56 → 62 → 60 against capacity 60.
+
 Run eight fictional exercises locally from the public integrated reviewer. Requires Python 3.12, Node.js 24, Git and a modern browser. No account, model key or paid API.
 
 ```sh
@@ -29,7 +31,7 @@ First setup fetches exact public source pins; subsequent exercises run offline. 
 
 | Product | What to try | Source & evidence |
 | --- | --- | --- |
-| **Outcome OS A** | Correct a work request, retire approval, approve and reopen an editable document. | [Run / source](https://github.com/kpb-research/outcome-os-a-reviewer/tree/bc4e5df99b6f2328a9452c62b5414e275fdfcb8b) · [Case](cases/outcome-os.md) |
+| **Outcome OS A** | Correct a work request, retire approval, approve and reopen an editable document. | [Standalone source](https://github.com/kpb-research/outcome-os-a-reviewer/tree/bc4e5df99b6f2328a9452c62b5414e275fdfcb8b) · [Integrated exercise source](https://github.com/kpb-research/outcome-os-a-reviewer/tree/512a6ee43aab4271ceecf1c89d6cf77b0a22dfdc) · [Case](cases/outcome-os.md) |
 | **Buying decisions** | Change one offer's requirement; keep capability, price, uncertainty and other offers distinct. | [Run / source](https://github.com/kpb-research/buyer-constraints-reviewer/tree/a60e306dd715bb038a0c7d984c5153ee7d7a6614) · [Case](cases/poc-1.md) |
 | **Applicant cash** | Change a fee without changing recurring cash affordability. | [Run / source](https://github.com/kpb-research/applicant-cash-reviewer/tree/520a9eec000475279990ff29e3695ace2509f9fb) · [Case](cases/poc-2.md) |
 | **SME cash timing** | Move a receipt across a due date; inspect the funding gap. | [Run / source](https://github.com/kpb-research/sme-cash-timing-reviewer/tree/f704080d7092ff0f7a023df4069a03c0ba141ebb) · [Case](cases/poc-3.md) |
@@ -37,7 +39,7 @@ First setup fetches exact public source pins; subsequent exercises run offline. 
 | **Quantitative trade review** | Separate actual fills, balance, cash flows and equity; withhold unsupported numbers. | [Run / source](https://github.com/kpb-research/ledger-reconciliation-reviewer/tree/48c5e621a3a24ea609f6e698d6e02cdc23507c49) · [Case](cases/quant-tear-sheet.md) |
 | **Reviewer front door** | Change a decision and check that the first Word or JSON file matches current approval. | [Run / source](https://github.com/kpb-research/reviewer-front-door/tree/162b91f3a260d91fd93d077c983cbe8e575eb6f2) · [Case](cases/reviewer-web.md) |
 
-These are runnable, scoped public reviewer editions, not claims of the full private applications or production deployment. The integrated harness connects eight exercises across ten pinned repositories.
+These are runnable, scoped public reviewer editions, not claims of the full private applications or production deployment. The integrated harness connects eight exercises across ten pinned repositories and retains its own [dependency contract](https://github.com/kpb-research/portfolio-reviewer/blob/ff25fd773b0af1c08ef6966166bed097d1801345/contracts/integration.txt). These dependency pins can differ from the corresponding standalone release.
 
 ## Engineering system
 

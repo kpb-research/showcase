@@ -4,11 +4,11 @@ For the currently published reviewer route, [open the 30 December portfolio](htt
 
 ## First exercise: Outcome OS A
 
-Run the public [integrated reviewer](README.md#quickstart) and select Outcome OS A. This is a short walkthrough, not a measured completion time.
+Run the public [integrated reviewer](README.md#quickstart) and select Outcome OS A. This exercise uses the [earlier pinned Outcome source](https://github.com/kpb-research/outcome-os-a-reviewer/tree/512a6ee43aab4271ceecf1c89d6cf77b0a22dfdc), not the separate standalone edition or the recorded print-shop example. This is a short walkthrough, not a human completion-time measurement.
 
-1. Change the fictional Cobalt count from 17 to 23. Juniper stays 39 and delivered Sable is excluded. The total changes from 56 to 62 against capacity 60; the old approval no longer applies.
+1. Leave the prefilled **Cobalt · original** (17), **Cobalt · corrected** (23), and Juniper (39) values unchanged. Select **Run correction**. Delivered Sable is excluded; total changes from 56 to 62 against capacity 60, and the old approval no longer applies.
 2. Select **Word file** and inspect the actual first editable document. Open **Inspect run & files** to compare its material content and retained owner instruction against the current revision. Choose **Save run** to keep the portable record.
-3. Change Cobalt to 21 and rerun: exact fit at 60. Leave Juniper blank to test the withholding behavior. A stated zero is different from missing evidence. The earlier file must not remain authorized for the changed input.
+3. Change only **Cobalt · corrected** to 21 and select **Run correction** again: exact fit at 60. Leave Juniper blank to test the withholding behavior. A stated zero is different from missing evidence. The earlier file must not remain authorized for the changed input.
 4. Stop and restart the launcher; open either saved run using **Open saved run** in the same edition. Confirm it restores the intended input and file. A correctly refused stale or damaged record is not a failure.
 
 The steps above follow the [pinned upstream walkthrough](https://github.com/kpb-research/portfolio-reviewer/tree/ff25fd773b0af1c08ef6966166bed097d1801345). Actual human, native and general product acceptance remain separate.

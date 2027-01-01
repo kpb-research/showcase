@@ -2,7 +2,7 @@
 
 [Run the reviewer](REVIEW.md) · [Setup](INSTALL.md) · [Exact release evidence](RELEASE-EVIDENCE.md) · [Machine-readable map](SOURCE-MAP.json)
 
-Start with the product and then inspect the specific function that changes the result. The links below are pinned to the released public revision. The named functions are reading entrypoints, not promises of a stable public API. The test links identify verification sources, not new test executions.
+Start with the product and then inspect the specific function that changes the result. The function and test tables below map the separately released public repository revisions. The integrated Quickstart retains an earlier dependency contract; inspect the exact exercise source before attributing a result to a standalone implementation. The named functions are reading entrypoints, not promises of a stable public API. The test links identify verification sources, not new test executions.
 
 ## Read the portfolio as a tree
 
@@ -31,7 +31,9 @@ These entries are grouped by reading purpose, not a dependency graph. Follow a p
 
 ### Outcome OS A
 
-[Run and read the pinned README](https://github.com/kpb-research/outcome-os-a-reviewer/blob/bc4e5df99b6f2328a9452c62b5414e275fdfcb8b/README.md) · [Exact tree](https://github.com/kpb-research/outcome-os-a-reviewer/tree/bc4e5df99b6f2328a9452c62b5414e275fdfcb8b)
+**Integrated exercise:** [exact executed tree 512a6ee](https://github.com/kpb-research/outcome-os-a-reviewer/tree/512a6ee43aab4271ceecf1c89d6cf77b0a22dfdc) · [launcher dependency contract](https://github.com/kpb-research/portfolio-reviewer/blob/ff25fd773b0af1c08ef6966166bed097d1801345/contracts/integration.txt#L3). The count-based Quickstart uses this earlier source.
+
+**Standalone release (the map below):** [Run and read the pinned README](https://github.com/kpb-research/outcome-os-a-reviewer/blob/bc4e5df99b6f2328a9452c62b5414e275fdfcb8b/README.md) · [Exact tree](https://github.com/kpb-research/outcome-os-a-reviewer/tree/bc4e5df99b6f2328a9452c62b5414e275fdfcb8b)
 
 | Source path | Entry points |
 | --- | --- |
