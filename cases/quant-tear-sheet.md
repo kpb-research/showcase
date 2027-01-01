@@ -55,3 +55,23 @@ The 1 January Quant work above was carried out through **Winston, KPB's Dot**, r
 | QD-07 / Winston · independent receiver / director | Executed fresh frozen-source archives, independent arithmetic, source-admission counterexamples, and a four-day EOD sidecar witness. | 101/101 tests and independent numerical comparisons; proof published only as documentation. |
 
 The work used read-only source checks, isolated local and cloud execution, deterministic Python and the public market-data endpoint. No new Work/Codex run was dispatched for these steps and no paid model API call was used. This is an **execution-route observation**, not a measured zero-allowance, zero-cost or unlimited-compute claim; subscription usage meters and actual platform model/effort were not independently measured for the Dot turns. It also does not imply that the entire earlier portfolio was built with Dots. Public engine pins and the sealed reviewer package remain unchanged. Exact private receipts and original source evidence remain separate.
+
+### Synthetic native MT5, PDF and exposure checkpoint
+
+KPB requested a controlled, complete-data synthetic witness for the remaining input dimensions, with 20 Monte Carlo paths as a reproducibility smoke test. Winston's Linux receiver generated new text and text-bearing PDF statements using the actual original parser's profile, preserved a failed page-coverage check, then verified both complete and missing-fee variants. A separate source-only evaluator sealed the declared broker-event, marked exposure and historical-sizing oracles.
+
+The private successor `54c17f4` adopts the pinned compatible donor projection through one local intake surface while keeping source semantics distinct. Four synthetic MT5 text/PDF cases agree on supported metric values/status. The complete case has three fills, two partial-close matches, signed trade charges, a separate administrative posting, a documented deposit, and zero unexplained residual. Missing fees preserve the known subtotal and printed balance but not unsupported net or FIFO. Overlapping text and PDF produce three economic fills rather than double-counting six raw occurrences. PDF acceptance uses actual text-layer extraction, not OCR.
+
+An independent declared synthetic source with complete marks, contract and observed equity supports effective leverage and cap headroom at the supplied cutoff. A separate historical downscaling scenario matches the exact independent factor under a specified entry-balance proxy. Mixed FX/administrative scope, missing marks or observed equity continue to hold the affected fields. A deterministic, fixed-seed 20-path bootstrap matches a separately computed synthetic P&L oracle. Twenty paths demonstrate executable reproducibility only, not forward risk, tail estimation, or capacity.
+
+**106/106 tests passed independently; all four legacy benchmark outputs remained byte-identical.** This adds scoped MT5 native text/PDF and declared broker-event support, not arbitrary broker exports, live-account authentication, full heterogeneous reconciliation, actual OCR, or forward AUM capacity.
+
+| Additional provenance role | Verified action |
+| --- | --- |
+| QD-08 / KPB | Requested synthetic completeness and bounded Monte Carlo smoke. |
+| QD-09 / Winston · Linux receiver | Constructed and ran native text/PDF witnesses, retained failed page-coverage evidence. |
+| QD-10 / Winston · source-only evaluator | Created and checked independent FX, fee, marked exposure and cap stress fixtures; separately sealed 20-path oracle. |
+| QD-11 / Winston · single writer | Integrated source-bound compatible MT5/declared-event projection with private successor. |
+| QD-12 / Winston · independent receiver / director | Replayed exact frozen candidate and independently verified 106 tests, PDF/text values/status, partial evidence, marked exposure and historical sizing/bootstrap. |
+
+This is the same Dot-only execution route: no new separate Work/Codex dispatch or paid model API call was used for this stage; allowance consumption was not measured. Private donor source, fixtures and independent oracles remain controlled. Public engine pins and sealed submission are unchanged.
