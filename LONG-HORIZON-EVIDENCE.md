@@ -106,3 +106,28 @@ The original draft and one-file source were read back at their exact identity. T
 A portfolio-wide first-pass convergence rate has not been established. The cases above are intentionally selected; they cannot be used as the denominator for one. A prospective run register should bind each authorized implementation attempt to its initial candidate, exact acceptance predicate, output and reviewer result; separate first-pass acceptance, scoped repair, retained failure and unverified outcomes. Report actual elapsed time, fresh/cached input and output where available, and disclose missing receipts. Do not add retries as successes or infer quality from a warm cache.
 
 The intended operational improvement is **cost per accepted outcome**, with correctness, user comprehension, revision integrity and justified stopping as the primary gates.
+
+## Additional recorded orchestration and live-inference lessons
+
+### Optimize accepted work, not operations
+
+- A December paired experiment reduced one lesson from four operations to three. Across 20 alternating pairs median Node server CPU fell only 1.07%, with 11 wins; the acceptance thresholds were 10% and 15 wins. The controller retained full recalculation. Child Python CPU was excluded; one operator played both roles. This is separate from the previously published modeled allocation table, not measured inference savings.
+- A budget-planning regression allowed two simulated starts totaling 3,432 units under a 3,431 ceiling. A repair counted failed attempts and disallowed retry just below the combined limit while admitting the boundary for both known and unknown prior usage. No provider calls or actual charge were involved.
+- A scripted owner-path comparison measured 16 to 13 actions through the decision and 28 to 22 through the first Word file, while contributor actions stayed at two. This measures steps in a known synthetic journey, not observed time savings or human usability. The owner still supplied units, rules and professional meaning.
+
+### Six additional historical API receipt groups
+
+The local archival audit compared the available R9 62-call inventory against original receipts and recorded 19 additional historical generation records across the following six groups. Exact source custody, response digests where available, and usage records are private. Token-pair and digest comparisons provide evidence of non-overlap with the available register, not a comprehensive account-wide census. The figures are usage-derived estimates, not billed invoices. No new model calls were made.
+
+| Date and case | Recorded calls | Result | Estimated USD |
+| --- | ---: | --- | ---: |
+| 25 Dec — press capacity | 1 | Producer corrected nine runs from 16 to 18 minutes; demand 162 against 145, stale approval retired, reapproved Word reflected 17-minute shortfall. Wider offline routing remained held. | 0.006952 |
+| 25 Dec — museum program | 1 | A model calculation fitted 460 + 395 + 45 = 900 seconds, but the host refused the draft. Cold Word download returned 409. Offline follow-up preserved alternatives; original live delivery failed. | 0.013832 |
+| 25 Dec — historical source | 1 | Model total 156 against 165, but a paragraph break blocked review. A later local control showed an obsolete value could reverse the decision; repaired offline behavior held the substitution. No live Word delivered. | 0.012936 |
+| 30 Dec — over-budget edit (initial) | 5 | A valid $53 factual correction was refused against a $52 budget, leaving the approved $48 record unchanged. Dependent live step skipped. Failure retained. | 0.055096 |
+| 30 Dec — separate correction follow-up | 6 | In fresh cases higher shipping changed $63.30 to $72.80; waiver changed $44.75 to $39.75. Prior approvals expired; first restarted Word files reflected stop/reapproval decisions. Host/controller, not model, retained authority. | 0.063760 |
+| 30 Dec — buying delivery amendment | 5 | Delivery cost correction changed the leading qualifying offer by Rp130,000; the other offer stayed unchanged. Controller-gated synthetic offer comparison; no browser/native search or autonomous acquisition. | 0.072504 |
+
+The groups recorded zero cached input. The six recorded usage estimates total $0.225080; they must not be added to a global headline without full request identity reconciliation. The cases illustrate the distinction between a correct model calculation, a valid proposed fact, an approved decision and an actual editable deliverable.
+
+No additional generation, source release, native integration or acceptance is claimed by the archival summaries.
