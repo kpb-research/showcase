@@ -2,6 +2,14 @@
 
 A passing test matters when it guards a useful result. These are selected, recorded cases from 26–28 December 2026, linking a concrete failure to the correction or remaining blocker. Start with the [runnable reviewer](REVIEW.md); the notes below explain the engineering behind it.
 
+## Earlier independent browser counterexample: one millisecond changed the first file
+
+On 10 December, producer candidate `f876610` passed 214/214 scoped Chromium assertions across 26 scenarios, compared with 181/214 on its predecessor. The independent reviewer froze expectations before inspecting the successor and used a separate real Linux WebKitGTK 2.54.3 environment. The earlier keyboard failure was closed at both mobile widths, but the independent verdict remained **FAIL**.
+
+At 390 CSS pixels, a stationary click beginning on the Corrected control produced the correct revised JSON when release preceded asynchronous settlement at 152 ms. In the recorded paired trial, when the response settled before release at 153 ms, the control moved about 235 CSS pixels: the same intended activation retained the old conflicting record and its first download. The fictional overdue balance in the correct artifact was IDR 0, versus IDR 700,000 in the obsolete one. The pointer failure was reproduced at 320, 390 and 1120 CSS pixels.
+
+The independent receipt retained 34 parsed physical downloads, 34 review traces and 38 screenshots. A high producer assertion count and a repaired keyboard path could not override the failed pointer criterion. This is a historical exact-candidate counterexample, not a claim that the current public reviewer still exhibits this defect or that a later producer-only fix earned independent acceptance. It also does not establish native Safari or hosted acceptance.
+
 ## First-file correctness and mobile usability
 
 [Run the reviewer front door](https://github.com/kpb-research/reviewer-front-door/tree/162b91f3a260d91fd93d077c983cbe8e575eb6f2).
