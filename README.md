@@ -94,6 +94,18 @@ Two separately authenticated synthetic accounts exercised distinct roles: an ame
 
 This is a bounded historical local/native Codex app-server observation, not hosted ChatGPT connector or GUI installation acceptance, real human review, or live model inference. Provider execution was unavailable and attempted zero calls. No original private source, account records or receipts are published in this summary.
 
+## Economic decision evidence beyond the public exercises
+
+These later and historical local results use fictional data, with source-bound receipts and saved outputs held in the separate reviewer kit. They do not enlarge the scope of the pinned public runtimes.
+
+| Candidate | Decision or verification observed |
+| --- | --- |
+| Trading regime analysis, `5995acf` | Raw profit factor changes from 26/17 (approximately 1.529) to 14/23 (approximately 0.609) as the higher-PF regime share falls from 80% to 20%. Within-regime PF remains 2.0 and 0.4; fixed 50:50 weighted gain/loss PF remains 1.0. The engine identifies a composition-only change, not evidence of edge decay. A zero-loss regime withholds unsupported PF attribution rather than dividing by zero. |
+| Quantitative review, `618919c` | Extending a fictional review cutoff from 12:00 to 13:00 changes selected-window net from +$35 to +$115. Cohort A remains at −$45; the complete trade history stays at +$205. A separate fictional 557-day equity-path report is also preserved. The window and equity examples are different artifacts. |
+| Original historical Quant Linux runtime, `333af14` | Independent Debian Linux x86-64 receiver installed 35 pinned wheels offline, processed two synthetic PDFs into three unique fills, and calculated $14.20 realized net, $1,114.20 closing balance and zero reconciliation residual. JSON, PDF and DOCX artifact bytes matched after restart; a wrong artifact hash was rejected. This is a distinct historical runtime, not a test of the later Quant candidate. |
+
+These observations demonstrate bounded arithmetic, attribution, revision and portability behavior. They do not establish actual trading returns, investment skill, an edge, live broker integration, comprehensive browser acceptance or production readiness. Private originals and raw source records are excluded from this summary.
+
 ## The bigger product direction
 
 A small business owner should be able to describe an idea, understand its economics, decide what to buy, prepare financing options and leave with useful editable work. The individual engines contribute different kinds of economic judgment. The shared work record, corrections and approval should make those tools work together without requiring the user to orchestrate them. [Read the product direction](PRODUCT-DIRECTION.md).
