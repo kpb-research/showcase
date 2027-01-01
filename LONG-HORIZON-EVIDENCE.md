@@ -25,6 +25,22 @@ Displayed lifetime token counts include mixed dates and execution populations, a
 
 Public implementations and the specific boundaries are linked in the [contribution map](CONTRIBUTIONS.md), [engineering status](ENGINEERING-STATUS.md), [recorded live pilot](README-DETAIL-20261230.md#28-december-2026--live-ai-pilot-evidence) and [reviewer guide](REVIEW.md). Selected detailed receipts remain in controlled reviewer custody. No raw prompts, account identifiers, private sources or independent test oracles are published here.
 
+## Paired offline adaptive-allocation evidence
+
+A separate 27 December Outcome OS comparison contains 24 original offline run records: 24/24 accepted, with identical body digests in all 12 matched pairs. The control and adaptive paths produced the same accepted body within these synthetic exercises.
+
+| Scenario | Baseline | Adaptive | Observed change |
+| --- | --- | --- | --- |
+| Simple | 5 operations; 1,348 units | 4 operations; 1,097 units | 18.6% fewer modeled units |
+| Complex | 10 operations; 3,016 units | 10 operations; 3,016 units | Unchanged |
+| Evidence-limited | 11 operations; 3,069 reserved units; 4 lost attempts | 9 operations; 2,533 reserved units; 3 lost attempts | 17.5% fewer modeled reserved units |
+
+There were zero provider calls and zero provider cost in these offline comparisons. These units are simulation accounting, not measured live tokens, latency, dollars saved or evidence of actual model-tier routing. The observed result supports adapting effort to task complexity while preserving output, within the tested scope; it is not proof of general live efficiency.
+
+## Recorded API pilot inventory
+
+The separately prepared technical appendix identifies 62 recorded generation requests across 12 groups, including one incomplete control. The aggregate usage-based cost estimate is approximately $2.6464. This is a selected historical inventory, not total account usage, an invoice or a new experiment. It is not additive to overlapping earlier pilot summaries or the long-continuation input-token traces above. Detailed reviewer records remain in controlled custody.
+
 ## How to measure convergence honestly
 
 A portfolio-wide first-pass convergence rate has not been established. The cases above are intentionally selected; they cannot be used as the denominator for one. A prospective run register should bind each authorized implementation attempt to its initial candidate, exact acceptance predicate, output and reviewer result; separate first-pass acceptance, scoped repair, retained failure and unverified outcomes. Report actual elapsed time, fresh/cached input and output where available, and disclose missing receipts. Do not add retries as successes or infer quality from a warm cache.
