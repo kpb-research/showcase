@@ -53,7 +53,9 @@ The cleared public tools are inspectable and runnable within their documented sc
 
 **10 runnable reviewer repositories, 30 merged reviewer PRs and all ten repositories with passing hosted CI on exact main revisions.** [Exact release evidence](RELEASE-EVIDENCE.md) · [Machine-readable pins](RELEASES.json).
 
-**Read more:** [Historical and economic evidence](EVIDENCE-20270101.md) · [Product engineering case notes](ENGINEERING-CASE-NOTES.md) · [Long-horizon evidence](LONG-HORIZON-EVIDENCE.md) · [Changelog](CHANGELOG.md).
+**Documentation:** [Engineering tools](tools/README.md) · [Workflow](WORKFLOW.md) · [Project history](HISTORY.md) · [Changelog](CHANGELOG.md).
+
+**Evidence:** [Historical and economic results](EVIDENCE-20270101.md) · [Engineering case notes](ENGINEERING-CASE-NOTES.md) · [Long-horizon evidence](LONG-HORIZON-EVIDENCE.md).
 
 ## The bigger product direction
 

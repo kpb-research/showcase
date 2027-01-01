@@ -5,7 +5,7 @@ Selected public portfolio milestones, newest first. Dates describe verified rele
 ## 2027-01-01 · Evidence and reviewer experience
 
 ### Added
-- Product-first portfolio entry and clearer reviewer navigation; prior detailed evidence remains available.
+- Product-first portfolio entry and clearer reviewer navigation; prior detailed evidence remains available. Added a dated project history and a task-oriented guide to the existing engineering tools.
 - Original source-available Bukti Kerja proof-of-work app, bounded Phase Advisor and sanitized workflow receipt tools, with synthetic checks. [Contributions](CONTRIBUTIONS.md).
 - Historical live-model pilot summaries, paired offline allocation evidence, independent economic replays and human oversight examples. [Detailed evidence](EVIDENCE-20270101.md), [long-horizon engineering](LONG-HORIZON-EVIDENCE.md) and [engineering case notes](ENGINEERING-CASE-NOTES.md).
 - Concrete case notes for first-file and mobile usability, asynchronous regression, independent economic verification, semantic-gate diagnosis and source-linked portfolio revision.

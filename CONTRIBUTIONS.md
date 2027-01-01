@@ -21,6 +21,8 @@ Start with a working product, then inspect the implementation or method that mad
 
 ## Inspect the engineering method
 
+[Choose an engineering tool](tools/README.md) · [Project history](HISTORY.md).
+
 - [Bukti Kerja · Proof of work](tools/bukti-kerja/README.md): original offline app, revision-specific evidence, negative evidence and synthetic reload behavior.
 - [SME independent economic replays](SME-ECONOMIC-REPLAY.md): separate make/subcontract and equipment timing decisions with verified correction and restart artifacts.
 

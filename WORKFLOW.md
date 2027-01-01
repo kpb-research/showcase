@@ -12,6 +12,20 @@ In the late-stage portfolio sprint, I estimate roughly 80–90% of project-run d
 
 Different assistant conversations can act as controller and engineering reviewer. Scheduled receipt checks and a shared queue reduce copy/paste and allow handoffs between authorized environments. Responses have sometimes been delayed or absent. The queue therefore uses an explicit checkpoint and verifies delivery rather than assuming native agent-to-agent coordination. Dispatch, recipient-readable receipt custody and candidate acceptance are separate checks. When a controller cannot reach a cleared receipt, an authorized decision-critical summary and the missing locator preserve continuity without inventing an acceptance result. Before closing a lane, the controller asks one concrete question: what fresh counterexample or user-facing defect could still change the decision? A useful answer becomes a bounded next increment; otherwise the existing evidence supports stopping.
 
+## Choose the next engineering move
+
+These are working patterns, not slash commands or an automatically installed mode. Choose the smallest one that can change the decision.
+
+| Situation | First move | Finish when |
+| --- | --- | --- |
+| User-facing behavior is wrong | Reproduce the actual first result; separate domain arithmetic, model interpretation, host verification and presentation. | A focused regression reaches the expected result without changing unrelated behavior. |
+| A product decision is not yet clear | Bind source facts, compare alternatives and identify the one missing fact that could change the recommendation. | The owner can decide, or the uncertainty remains explicitly withheld. |
+| A long-running task is interrupted | Read the exact candidate, last checkpoint and receipt. Keep the same writer and verified state. | One authorized continuation is established without recreating accepted work. |
+| An independent reviewer disagrees | Retain the failure; test the discriminating condition before another repair. | The reviewer can distinguish success from the original failure on the relevant candidate. |
+| The next increment is complete | Verify the exposed artifact/source, record scope and publish only the cleared release. | Exact evidence and the stated release gate agree. |
+
+Kimi coordinates the product and presentation; Winston challenges engineering and evidence; Codex carries out the bounded implementation. The owner sets material outcomes and release authority. Parallelize genuinely separate questions, not competing changes to one candidate. The [runnable tool guide](tools/README.md) shows the checks a reviewer can try, and the [chronology](HISTORY.md) records how this workflow developed.
+
 ## Public release gate
 
 For new public reviewer releases I require hosted CI PASS on the exact PR head before merge, verify the intended target and expected-head guard, then read back the merged tree and confirm hosted main CI. Eight latest reviewer PRs followed this process. [Current exact release evidence](RELEASE-EVIDENCE.md) records ten green public main revisions; earlier milestones without hosted CI remain accurately labeled. A green build is a reproducibility gate, not human or native product acceptance.
@@ -27,3 +41,7 @@ The goal is useful, verifiable work per unit of time and compute, not artificial
 ## Runnable supporting evidence
 
 [Continuation receipt reviewer](https://github.com/kpb-research/continuation-receipt-reviewer) publishes the original offline proposal helper and seven original unit tests, a fictional lane index, one fresh-process CLI test covering replay and rejection controls, and the static AI Field Lab exhibit. The helper checks a receipt predecessor and exact candidate IDs, rejects changed duplicate receipts, and prevents a review-stage proposal from naming a different candidate. It does not dispatch agents, authenticate evidence, inspect actual Git objects, persist state or establish native collaboration. The Field Lab appendix uses illustrative examples and has no measured telemetry or external resources.
+
+## Documentation references
+
+The public guide uses the concise entry and reproduction-focused reporting of [OpenAI Codex](https://github.com/openai/codex) as an editorial reference, and Lauren Tan's [pstack](https://github.com/cursor/plugins/tree/main/pstack) as an example of organizing methods by the task they solve. The KPB workflow and tools here are original; no third-party skill or implementation was copied, imported or presented as native. Their comparison reinforces the existing emphasis on a concrete defect, bounded repair, independent verification and clear remaining limits. The [failure-to-regression map](CONTRIBUTIONS.md#failure-to-regression-current-delta) identifies what this portfolio actually implements and what still needs evidence.
