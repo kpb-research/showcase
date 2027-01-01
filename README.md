@@ -53,6 +53,10 @@ The cleared public tools are inspectable and runnable within their documented sc
 
 **10 runnable reviewer repositories, 30 merged reviewer PRs and all ten repositories with passing hosted CI on exact main revisions.** [Exact release evidence](RELEASE-EVIDENCE.md) · [Machine-readable pins](RELEASES.json).
 
+## 1 January 2027 · Measured activity update
+
+Latest owner-reported lifetime profile displays: Kimi **13.9B** and Winston **6.4B**, or **20.3B** combined. Replacing just those two counters in the dated 14-profile inventory (28.490B total, 16.2B for this pair) gives approximately **32.6B combined displayed profile tokens**, retaining the other 12 profiles' last available observations. This is a mixed-date estimate, not a deduplicated token census, billed API usage, compute equivalence or measure of engineering quality. [Historical measurement scope and earlier observations](README-DETAIL-20261230.md#ai-assisted-usage).
+
 ## 28 December 2026 · Live AI pilot evidence
 
 [Recorded live AI pilot evidence, prior milestones, limitations and measured work](README-DETAIL-20261230.md#28-december-2026--live-ai-pilot-evidence) preserves the original dated overview in full, including failures. Recorded model-mediated trials are external pilot evidence; they do not establish native ChatGPT integration, general accuracy or human acceptance.
