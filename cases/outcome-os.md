@@ -23,6 +23,24 @@ The local producer completed one ordinary composer journey: correction, stale ap
 
 This is **private-engineering evidence, not a public release**. The public runnable Outcome edition and its release pins below are unchanged; no private source, original test fixtures, oracle, or applicant records are provided here.
 
+## 2 January 2027 · Independent blind first-pass FAIL
+
+A fresh independent Mac receiver evaluated the frozen private economic integration using withheld cases, without new model calls or product source changes. Its scoped offline verdict was **FAIL**: 22 failed steps, 16 blocked by prerequisites, one unsupported and zero passed out of 39 steps. No numeric product results were observed. The 133 independently checked reference arithmetic assertions validate the evaluation reference, not product success. Guided controls do not count toward the blind first pass; workbook-inspector compatibility was held. The original independent cases, expected answers and detailed records remain in separate private custody.
+
+The controller then tested six newly authored diagnostic inputs without reading the blind cases or changing the candidate. The results identified concrete implementation boundaries:
+
+| Fresh diagnostic | Observed behavior | Lesson |
+| --- | --- | --- |
+| Ordinary request to compare leasing an oven with third-party production, asking for three editable formats | HTTP 422; the legacy route refused PowerPoint. Adding the explicit word “equipment” changed the route to HTTP 201, with incomplete evidence held. | Semantic intent must be understood before selecting a calculator; a keyword is not an economic decision. |
+| Explicitly separate enterprise budget and individual borrowing in one message | HTTP 422 asked for separate messages. | Preserve separate borrower authority and amounts, while improving natural-language decomposition. |
+| Two named suppliers with prices | HTTP 201; budget and installation flags admitted, both prices missing. | Entity resolution must bind each quoted fact to the intended supplier, without guessing. |
+| Ordinary business expansion and financial projection request | HTTP 422 asked for an item/quantity and buying/selling/quote classification. | A useful workroom must not force an unrelated single-item calculator path. |
+| Assessment on a new calendar date | HOLD; the adapter explicitly required a March 2026 assessment and April payments. | Date assumptions are a capability boundary; never silently move a financing schedule. |
+
+The first row contains two controlled probes. The other rows are four separate probes. These reproductions establish several causal admission, identity and temporal constraints in the integration layer, not a trace of all 22 receiver failures. The current semantic reviewer operates after deterministic candidate extraction, so it cannot recover an intent or source fact never admitted. The earlier producer's scoped tests remain historical evidence rather than proof of broader generalization. No numerical defect in the three donor engines is established by the blind result, since no product numeric results were observed.
+
+**Owner steering:** actively investigate a suspected failure, reproduce it where possible, establish justified confidence, and only then choose the repair. The next proposed design is semantic-first intent and source-linked fact proposals, deterministic calculation and strict owner authority, with fresh independent acceptance. The failed private candidate remains frozen. This is evidence of a falsified integration claim and a reproducible diagnosis, not a repaired release, a native-host claim or human acceptance.
+
 ## What was observed privately
 
 Historical independent synthetic check on an earlier build (AO-08): a question left the price unset and export locked after restart. An explicit price of USD 59, followed by the required verification and approval, produced an exported USD 263 result. The independent review inspected the downloads. This result does not cover the current integration.
