@@ -183,3 +183,19 @@ The private applicant R2→R3 alternating composite-journey experiment recorded 
 A lower exchange count did not produce a universal latency, CPU or payload saving. The measured HTTP time increased, and the maximum frame changed from roughly 0.525 MB to 4.195 MB. The exact archived comparison and original package hashes were re-read on 2 January. This is an original local technical tradeoff, not model-token telemetry or a benchmark of a native host.
 
 A separate private SME E1 donor `c661f927` recorded 13 identical authorized artifact chunk requests. With reuse disabled it reconstructed 13 times; bounded reuse reconstructed once, 12/13 hit (92.31%), with the same output bytes. Paired HTML reconstruction medians were 42.583 ms cold versus 6.074 ms warm. The cache stores bounded digests, not permissions or raw payload; the recorded foreign, stale, ungranted, altered-source and revoked controls still refused access. This is local artifact processing, not a provider prompt-cache rate or an end-to-end latency guarantee.
+
+## Historical December 2026 · Equal completed work is the right denominator
+
+The isolated R5 Outcome B donor (`84ae7d51`) compared five deterministic policies over the same nine fictional package decisions: six legitimate tasks and three required refusals. Complete outcomes were 1, 2, 4, 6 and 6 for simple, typed, guided, adaptive and thorough routes. All five correctly refused the three adverse requests. The policy arms are explicitly bounded variants; treating their unequal completion counts as an equivalent workload would be misleading.
+
+| Matched policy | Complete out of 6 | Operator actions | Optional checks | Cold wall ms per complete | Warm wall ms per complete |
+| --- | ---: | ---: | ---: | ---: | ---: |
+| Simple | 1 | 10 | 0 | 209.22 | 33.92 |
+| Typed | 2 | 11 | 1 | 101.49 | 24.23 |
+| Guided | 4 | 18 | 2 | 63.35 | 19.49 |
+| Adaptive | 6 | 23 | 5 | 104.07 | 33.30 |
+| Thorough | 6 | 23 | 7 | 96.23 | 35.98 |
+
+Only adaptive and thorough completed the identical positive set and preserved the observed values, output formats, revisions and file digests. Adaptive reduced optional checks from seven to five (28.57%), but was slower cold. The repeated close-run warm measurements were also slightly slower for adaptive (39.65 versus 38.38 ms per complete), while restored warm measurements favored it (33.30 versus 35.98). No reliable speedup follows. Mandatory checks remained in every route; 45 cold attempts and 135 warm attempts over rotated rounds were recorded, with distinct timing boundaries.
+
+The original evidence, editable and delivery ZIP digests matched on 2 January; all 51 editable archive entries and three delivery entries matched their indexed sizes and hashes. The original measured policy table was re-read. This is an isolated deterministic producer comparison, separate from the later typed resource donor benchmark, not an inference about model intelligence, cached tokens, real human handling time, native host integration or a deployed price advantage. No provider inference occurred in the matched test.
