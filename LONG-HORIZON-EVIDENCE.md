@@ -41,6 +41,14 @@ There were zero provider calls and zero provider cost in these offline compariso
 
 The separately prepared technical appendix identifies 62 recorded generation requests across 12 groups, including one incomplete control. The aggregate usage-based cost estimate is approximately $2.6464. This is a selected historical inventory, not total account usage, an invoice or a new experiment. It is not additive to overlapping earlier pilot summaries or the long-continuation input-token traces above. Detailed reviewer records remain in controlled custody.
 
+## Historical human oversight — September 2026
+
+A recorded source-reconciliation case (Field Lab D03, 11 September WIB) illustrates what human supervision contributed before the later software portfolio. The initial producer claimed that global accounting reconciled for 606 preserved record occurrences. Kukuh required a separate checker not to trust the producer's PASS or supplied totals. That checker found that the ledger omitted 333 occurrences and that independently recomputed totals and recorded control states disagreed.
+
+Kukuh authorized targeted repair of control metadata, then required a fresh, read-only independent check rather than treating the repair's self-reported PASS as acceptance. The subsequent separate-session checker reported 606/606 hashes, 145/145 original-message materializations and 3,696 checks. The defect was diagnosed and repaired by agents; the owner's contribution was imposing the acceptance boundary, authorizing the bounded repair and insisting on the new verification.
+
+This is a historical, bounded procedural evidence record, not a new rerun, a semantic corpus validation, a calibrated model benchmark or evidence of perfectly isolated contexts. The original records and detailed recovery evidence remain in controlled custody.
+
 ## How to measure convergence honestly
 
 A portfolio-wide first-pass convergence rate has not been established. The cases above are intentionally selected; they cannot be used as the denominator for one. A prospective run register should bind each authorized implementation attempt to its initial candidate, exact acceptance predicate, output and reviewer result; separate first-pass acceptance, scoped repair, retained failure and unverified outcomes. Report actual elapsed time, fresh/cached input and output where available, and disclose missing receipts. Do not add retries as successes or infer quality from a warm cache.
