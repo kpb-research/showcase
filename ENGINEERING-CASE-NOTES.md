@@ -41,6 +41,24 @@ The historical receipt records 41 regression tests, 57 reverse-order reopens, 20
 
 The independent expectations were locked before candidate inspection. Original holdout inputs and expected outputs remain private; the linked public successors use their own runnable synthetic exercises.
 
+## Portfolio evidence: follow a correction to its source
+
+The 31 December local PoC-5 candidate (5995acf) included a bounded synthetic two-book, one-period portfolio evidence desk. Correcting one fee from 45 to 95 fictional SYN cents created a parented new report generation, rather than replacing the earlier report.
+
+| Reconciled field (synthetic cents) | Generation 1 | Generation 2 |
+| --- | ---: | ---: |
+| Gross realized result | 2,500 | 2,500 |
+| Fees | 100 | 150 |
+| Net realized result | 2,400 | 2,350 |
+| Closing cash/balance | 202,400 | 202,350 |
+| Closing NAV / linked TWR | Unknown | Unknown |
+
+The second book lacked a closing mark: cash reconciled, but equity and return could not be certified. Of 53 source-linked claims, 27 were canonically byte-identical; 26 changed in value, support or provenance. Nine cohort JSON files and both portfolio JSON/HTML generation pairs reopened byte-identically after restart. Original report digests were re-read against the recorded reconciliation.
+
+Earlier, a manual trading browser test also caught action buttons behaving like form submissions. The writer corrected button types, made risk visible in the first viewport and preserved the failure. The earlier five plan, decision and outcome artifacts reopened exactly; manual QA was retained rather than repeated.
+
+The private R9 candidate is in the reviewer kit, not a public source release. [Trading process](https://github.com/kpb-research/trading-process-reviewer) and [ledger reconciliation](https://github.com/kpb-research/ledger-reconciliation-reviewer) are separate runnable public exercises. Scope: historical local producer verification only, synthetic books; no broker integration, real performance, production authority or broad independent acceptance.
+
 ## Outcome OS: diagnose the layer before spending again
 
 Ordinary-feasibility language could reach a correct calculation only with manual intervention. On an earlier semantic handoff, the independent receiver exercised 21 of 28 distinct turns; seven remained unreachable. A subsequent admission change let three complete documents and two follow-ups reach the offline proposer, but only one document passed verification and both follow-ups stopped before preview.
