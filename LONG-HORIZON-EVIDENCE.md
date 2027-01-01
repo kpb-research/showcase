@@ -85,6 +85,14 @@ A separate isolated synthetic verifier was built as a new parentless root contai
 
 The verifier and test blobs were subsequently confirmed byte-identical to the ones in the [public ledger reviewer reproducibility release](https://github.com/kpb-research/ledger-reconciliation-reviewer/tree/372ccd45faf7de1124b536b6847324be05022ba4). This is a concrete source-level bridge between earlier engineering and public review, not a claim that the private Quant product, broker inputs, native app binding or historical archive were released. The wider quantitative application remains a separate evidence boundary.
 
+## Repair historical continuation receipts without rewriting lineage
+
+In a 23 December workflow-tools regression, the historical seed validator failed four of six checks: two failures, two errors. Overlong next-step text and a filtered URL query were incompatible with the new validation contract. The earlier 6/6 passing result belonged to a different candidate and was not carried forward.
+
+The bounded successor (`facf1c6c`) normalized the historical seeds while preserving their original receipt identities, source identity, stage, candidate and tree. Seven of seven tests passed on both a fresh checkout and the restored bundle; all six historical seeds validated and replayed as NO_CHANGE. The original source update and test files were subsequently confirmed byte-identical to the [public continuation reviewer](https://github.com/kpb-research/continuation-receipt-reviewer/tree/0ff1ef61c1cf9d433b237b8fa453e02a43176254).
+
+This is a traceable historical repair and offline proposal-validator release, not a replay of the actual historical jobs, a guarantee of native cross-seat state mutation, or a public release of the private continuation state. The protected receipts and repository history remain in controlled custody.
+
 ## How to measure convergence honestly
 
 A portfolio-wide first-pass convergence rate has not been established. The cases above are intentionally selected; they cannot be used as the denominator for one. A prospective run register should bind each authorized implementation attempt to its initial candidate, exact acceptance predicate, output and reviewer result; separate first-pass acceptance, scoped repair, retained failure and unverified outcomes. Report actual elapsed time, fresh/cached input and output where available, and disclose missing receipts. Do not add retries as successes or infer quality from a warm cache.
