@@ -67,6 +67,15 @@ The skill estimates replace the prior two-profile counts (188 explored; 4,313 us
 
 **Engineering reconciliation (1 January):** 1,072 unique recovered Git commit SHAs; 146,734 nonblank lines across 11 exact clean, deduplicated repository trees (106,957 source, 36,915 tests, 2,862 documentation). This snapshot has a different selection scope than the earlier historical footprint, and is not incremental code production or individual authorship. The earlier 3,652 measured Work/Codex runs (1,008 Astra), historical diff counts and public review milestones remain in the [dated detailed record](README-DETAIL-20261230.md#engineering-contribution-in-numbers).
 
+## 1 January 2027 · Subsequent live model pilots
+
+Two later, owner-cleared synthetic producer trials extend the recorded live-model evidence. They are scoped to separate private candidates, not the public runnable revisions above.
+
+- **Outcome OS A, candidate `75f5eb2`:** Three actual API calls supported a workshop case. Correcting rent changed projected profit from $192 to a $68 loss; prior approval was invalidated and the newly approved editable Excel was reopened after restart. [Decision and regression evidence](LONG-HORIZON-EVIDENCE.md#what-failed-what-changed-what-was-preserved).
+- **Buying decisions, candidate `d79459a`:** One actual API acquisition call in the retest separated two MacBook Air configurations priced at $1,299 and $1,499 in an official Apple price-list PDF. Changing metric weights from 60/40 to 80/20 on the same source snapshot changed normalized capability leadership without a further market search; the value leader stayed unchanged. The figures are documented MSRP, not live checkout offers. Correction, signed export and restart were verified within this scope.
+
+The original artifacts and full receipts remain in controlled reviewer custody. Neither case establishes native ChatGPT integration, universal accuracy, human acceptance or production deployment.
+
 ## 28 December 2026 · Live AI pilot evidence
 
 [Recorded live AI pilot evidence, prior milestones, limitations and measured work](README-DETAIL-20261230.md#28-december-2026--live-ai-pilot-evidence) preserves the original dated overview in full, including failures. Recorded model-mediated trials are external pilot evidence; they do not establish native ChatGPT integration, general accuracy or human acceptance.
