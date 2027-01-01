@@ -181,6 +181,10 @@ These selected archival cases were recovered from dated local and receiver recor
 
 A separate October 2026 Personal Cloud historical review recorded horizontal overflow in 48 of 132 page/width observations (all 24 frozen pages at 320 and 390 px). Wrapping an unbroken digest label on a disposable copy resolved those 48 affected observations. The archived original was unchanged. This summary comes from the separately reconciled historical review handoff; the original archive and native or human acceptance are not asserted.
 
+### When exact replay preserves an incorrect decision
+
+An independent 3 December buying-workflow review changed a single offer's minimum memory requirement from 16 GB to 32 GB. The second offer's unknown-fit status remained unchanged, but its required memory and explanation also changed. Price, currency and source attribution remained correctly separated. The signed export reopened in a fresh process and replay returned MATCH, faithfully preserving the unintended change. A separate wrong-variant input was rejected with HTTP 400 and left the entire case unchanged. The reviewer held the historical candidate; replay integrity alone did not establish semantic correctness. The original 39-entry evidence manifest has been independently verified. The later offer-local correction in the 24 December case is separate evidence. No current-product or hosted acceptance is implied.
+
 The cases expose different failure predicates: correct arithmetic is not correct authority, evidence identity, usability or a valid first file. Their test counts and overlapping lineages must not be added as independent product coverage.
 
 ---
