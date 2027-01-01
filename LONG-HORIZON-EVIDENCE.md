@@ -25,6 +25,10 @@ Displayed lifetime token counts include mixed dates and execution populations, a
 
 Public implementations and the specific boundaries are linked in the [contribution map](CONTRIBUTIONS.md), [engineering status](ENGINEERING-STATUS.md), [recorded live pilot](README-DETAIL-20261230.md#28-december-2026--live-ai-pilot-evidence) and [reviewer guide](REVIEW.md). Selected detailed receipts remain in controlled reviewer custody. No raw prompts, account identifiers, private sources or independent test oracles are published here.
 
+## Dot-only engineering witness
+
+On 1 January, KPB directed Winston through a three-engine Quant benchmark, an actual external demo-format counterexample, and a native risk-family extension. Independent receiver roles ran in parallel; one implementation writer advanced the exact private lineage, and Winston performed fresh frozen-source verification. The successive 89, 96 and 101 test checkpoints preserved four earlier reports byte-for-byte. The [step-by-step actor attribution and execution boundary](cases/quant-tear-sheet.md#dot-only-execution-and-owner-steering) distinguish Dot orchestration from a separately dispatched Work/Codex session and do not infer allowance or compute savings without meter evidence. This was not a public source release.
+
 ## Paired offline adaptive-allocation evidence
 
 A separate 27 December Outcome OS comparison contains 24 original offline run records: 24/24 accepted, with identical body digests in all 12 matched pairs. The control and adaptive paths produced the same accepted body within these synthetic exercises.
