@@ -28,6 +28,7 @@ Start with a working product, then inspect the implementation or method that mad
 - [Offline workflow receipt tools](tools/workflow-receipts/README.md): exact sanitized validators, templates and fictional fixtures; verify bytes and consistency, never authority or actual dispatch.
 - [Workflow and handoff](WORKFLOW.md): source binding, task-appropriate effort, revision identity, one writer, stop-loss and scoped readback.
 - [Sky Dive operator trials](SKYDIVE.md): observed failures and limitations of computer-use handoffs; not a general speed benchmark.
+- [Product engineering case notes](ENGINEERING-CASE-NOTES.md): measured reviewer UX, asynchronous regression, independent economic checks and semantic-gate diagnosis.
 - [Engineering status](ENGINEERING-STATUS.md): actual limitations and predecessor failures. [Historical live pilot evidence](README-DETAIL-20261230.md#28-december-2026--live-ai-pilot-evidence) distinguishes model calls from deterministic replay.
 - [Product direction](PRODUCT-DIRECTION.md): proposed cross-product orchestration, not an existing native integration.
 
