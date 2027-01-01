@@ -39,3 +39,20 @@ Fictional worksheet (units): May need 60 / eligible reserve 70; June need 90 / e
 **Evidence to inspect:** The exported period, cash gap and distinct rights status; not the HTTP status.
 
 The public exercise is a sanitized review specification, not a recording, live demo, original test oracle, or rerun of the private build. Constructed values are not customer, applicant or broker data.
+
+
+## 28 December 2026 · Same closing cash, missed repayment
+
+A separate fresh fictional order was evaluated in the [pinned SME calculation](https://github.com/kpb-research/sme-cash-timing-reviewer/tree/f704080d7092ff0f7a023df4069a03c0ba141ebb) from actual live-extracted inputs, then replayed in detached Python. Moving only the clearing date from 28 February to 2 March 2028 produced:
+
+| Financed in-house, IDR | Original | Corrected |
+| --- | ---: | ---: |
+| Before first repayment | 17,857,900 | 1,375,000 |
+| After first repayment | 14,766,997 | −1,715,903 |
+| Funding gap | 0 | 1,715,903 |
+| Closing free cash, April | 8,295,191 | 8,295,191 |
+| Decision | Conditional PLAN | DEFER |
+
+The first repayment of Rp3,090,903 cannot be met from Rp1,375,000. The deficit is a funding need, not an implied overdraft or bank-approved facility. An independent challenge removing permission to use opening cash left actual spendable cash unknown and produced ASK rather than fabricating a funded ledger. The entire planned charge was Rp319,909, principal retired Rp9,090,300, and ending debt zero conditional on all scheduled payments being met. The initial advice independently anticipated this same timing sensitivity.
+
+The three original extractions matched all 63 values and their operative citations per input before transport; only the date or authority field changed in each variant. Fresh processes reproduced the three saved results byte-identically. The existing fixed browser/CLI controls were separate and did not accept the fresh custom order. The historical cleared evidence and manifest matched on 2 January; no new product test, custom-order UI, signed revision, real lender or live integrated runtime claimed.

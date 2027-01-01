@@ -53,3 +53,12 @@ Synthetic illustration: case BUY-01 has offer A at 850 and offer B at 550. Updat
 **Evidence to inspect:** The first export, both offer IDs and prices, and the revision number.
 
 This additional specification is illustrative, not a recording, original test oracle, or rerun of the private build. Constructed values are not customer, applicant or broker data.
+
+
+## 28 December 2026 · From economic leader to an actionable buying decision
+
+A fresh fictional digitizing desk needed at least 114 validated jobs/hour within $1,250. In a detached live-output replay on [the public calculation pin](https://github.com/kpb-research/buyer-constraints-reviewer/tree/a60e306dd715bb038a0c7d984c5153ee7d7a6614), the 180 jobs/hour / $1,800 new reference exceeded budget. A used 120 jobs/hour offer cost $915 all-in; a 144 jobs/hour offer originally cost $1,026. The latter led value by 7.02%, for inspection only. A single repair-cost change from $26 to $173 moved its all-in total to $1,173 and reversed the economic lead. The exact repair tie is $98. A becomes the economic leader, not an automatic purchase recommendation.
+
+The independent receiver observed A's effective ask of $830 versus a trimmed first quartile of $820, and an all-in $915 versus an objective ceiling of $900. A declared $27 personal willingness adjustment raises only the personal ceiling to $927; the separate asking-price test still calls for negotiation. Corrected B needs $119 on the asking-price basis and at least $71 on the all-in basis; those discounts overlap rather than add. With both freight quotes withdrawn, stale printed totals are not evidence: no all-in leader or unit approval remains, while conditional asking-price evidence is retained.
+
+Both plain live advisory and structured input replay made the correct initial decision. The latter separately demonstrated exact rational calculations, a single-leaf correction, signed revision history and three byte-identical reopened revisions. The earlier 321/321 recorded host comparisons remain the same evidence, not additional tests. The original cleared receiver summary and evidence manifest were reverified on 2 January; arithmetic independently checked. No real market offer, inspection, external seller action, integrated live runtime or superiority of model reasoning is claimed.
