@@ -88,6 +88,10 @@ A separate earlier Outcome OS A candidate, `7059100`, demonstrated a local synth
 
 This is historical, bounded producer evidence on a separate frozen candidate, not a claim about the current public source, cross-product orchestration, native ChatGPT acceptance or independent human acceptance. The original receipt was PARTIAL at freeze; later private package custody/readback was recorded separately. No private files or source are published here.
 
+### Separate historical Outcome B resource donor
+
+The isolated Outcome OS B donor candidate `a208d1f` recorded a typed measurement/resource reference runtime in December 2026. The producer receipt identifies 17 editable examples, 180 original unit-test methods, 8,440 event comparisons, 176 wire controls and 65 selection controls. Six interrupted-save cases, concurrent retries and file mutations were exercised; twelve original ZIPs reopened byte-for-byte from the restored checkout. These are different observed populations, not an additive test total. This is a local synthetic donor only: independent reviewer acceptance and adoption into flagship A were not established. No donor source, account information or protected test data is published here.
+
 ## Historical Codex app-server integration milestone — November 2026
 
 The private C25 Workbench v1.0.2 candidate (`7c7e88d`, 21 November) recorded actual local Codex CLI app-server/MCP calls. The app-server discovered three tool schemas, exercised inspect, execute and replay, rejected premature execution and revoked access, and reused a completed request without duplicating work.
