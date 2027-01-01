@@ -4,6 +4,8 @@ Selected public portfolio milestones, newest first. Dates describe verified rele
 
 ## 2027-01-02 · Flagship integration evidence
 
+- Recovered [original saved Quant review and scoped local Codex host evidence](cases/quant-tear-sheet.md#historical-23-december-2026--a-saved-financial-review-not-a-second-calculation): five original package hashes, withdrawal classification, independent profit-factor arithmetic and limited read-only resource transport. No new native or product acceptance claim.
+
 - Expanded the existing 28 December detached live-output pilots in the buying, applicant and SME case pages: unit-level negotiation, exact fee threshold, and the dated repayment ledger. Reconciled original cleared manifests, original applicant JSON downloads and independent arithmetic; existing test counts and source pins remain unchanged.
 
 - Added the [original Linux information-completeness comparison](cases/quant-tear-sheet.md#original-linux-engine--information-completeness-before-integration), including the distinct summary/flows/equity/native controls, preserved missing-fee and duplicate behavior, and independently reconciled return arithmetic. Historical evidence only; no new tests or source release.

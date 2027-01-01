@@ -10,6 +10,23 @@ A separate private synthetic reference run exercises all three outcomes. It is n
 
 A separate local saved-review source slice demonstrates the distinction between unresolved and confirmed reconciliation without changing booked trade P&L. A packaging smoke check regenerated five saved synthetic HTML views exactly and rejected invalid input chains. This is not full broker ingestion, an independently accepted native integration, an investment return or a validated trading edge.
 
+## Historical 23 December 2026 · A saved financial review, not a second calculation
+
+The original private standalone revision `186c9575` preserved three intentionally synthetic MT5 PDF statements and five saved review packets. A separate local reader and isolated Linux restoration demonstrated a concrete accounting distinction: eight closes earned $33.50 gross less $18.00 costs, or **+$15.50 net**, while the balance fell $121.75.
+
+| Review state | Economic result |
+| --- | --- |
+| Signed cash movement −$137.25, purpose unclassified | Trading net +$15.50 survives; ledger residual UNKNOWN (flow coverage). |
+| Same amount explicitly identified as withdrawal | $4,825.50 + $15.50 − $137.25 = $4,703.75; residual $0, MATCH. |
+| Missing opening balance | Closing balance and individual trade outcomes survive; change and residual UNKNOWN (balance endpoints). |
+| Filter to six closes | Net +$2.50 and PF 35/32.50 = 14/13; full eight-close PF 51.50/36 = 103/72. Statement period is unchanged. |
+
+The historical receiver reopened three packets before stopping the process and two after restart, with all five exact bytes matched. The separate offline Chromium reader returned all five HTML and three source-PDF downloads, rejected an altered input, and reported no horizontal overflow from 320 to 1366 CSS pixels. An automated accessibility scan reported zero violations with incomplete contrast coverage; physical devices and human acceptance were not tested.
+
+The local Codex app-server proof is distinct from a native ChatGPT interaction. The installed private plugin exposed one fixed-inventory stdio tool and five exact allowed review pairs; five calls and resource reads matched stored producer outputs, without a model turn. The separate SDK client recorded 21 denials and eight startup refusals. No general vault access, caller-supplied paths or second financial calculation was provided by this fixed reader. Native user-prompt selection, ChatGPT tool events and embedded rendering remained NOT_RUN.
+
+On 2 January the original 28,821,045-byte standalone archive matched its recorded SHA-256; 50/50 custody manifest entries and five original HTML byte hashes matched. The controller independently reconciled the arithmetic above from the recorded synthetic outcomes. Not a new analytical run, public private-engine release, account NAV return or proof of trading skill. The public reviewer below remains a separate runnable edition.
+
 ## Runnable ledger reconciliation reviewer
 
 [Open the published ledger reviewer](https://github.com/kpb-research/ledger-reconciliation-reviewer). A fictional account earns $80 in trading while a documented $225 withdrawal lowers its balance by $145. Change the classification and reconciliation becomes UNKNOWN; a complete record with unexplained $13.37 residual is different again. The exact release passed independent 22/22 tests, three byte-identical original source blobs and deterministic rebuild, with producer desktop/mobile browser checks. It is separate from the full private engine.
