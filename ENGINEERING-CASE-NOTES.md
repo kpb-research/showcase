@@ -123,6 +123,16 @@ Three browser/server processes reused the same private SQLite store on APFS with
 
 This earlier independent **PASS_SCOPED_LOCAL_DURABLE_RECEIVER** complements the later SME economic replays. It is evidence of a durable state and dated-cash decision, not a lender decision, hardware reboot/power-loss test, native integration or release of the original private candidate. The original source and protected receiver materials remain in controlled custody.
 
+## Buying decisions: diagnose the test harness, then keep product feedback separate
+
+On 23 December, an independent receiver of historical buying candidate `14eaa8a5` retained a HOLD after its browser harness stopped at case selection following restart. A different fresh synthetic case passed; it did not substitute for the missing gate.
+
+The follow-up independently reproduced a false ambiguity in the receiver harness: a newline changed between two reads of the button label, while the accessible target and case identifier remained unique. The original failed DOM was not retained, so the diagnosis applies to the reproduced failure only. Changing only the receiver selector allowed the two remaining gates to complete on the unchanged product candidate. One offer's 1,000 g measured weight exceeded its 999 g limit by 1 g; the unaffected offer kept its own limit and decision evidence. The first signed revision-24 export had 24 revisions and 23 parent links, UI and MCP replay matched, and an explicit unchanged answer created zero new revisions. The initial HOLD remains in the history.
+
+A later separate candidate, `0416f102`, addressed a real equal-value clarification defect: an explicit answer must consume its pending scoped proposal even when the numeric value does not change. Its recorded independent receiver passed 23/23 decision states, with first signed export and five replays after restart, yet buyer-feedback acceptance remained **HOLD**: the UI falsely described 1,000→1,000 g as a change and omitted the minimum qualifier for a RAM question. The previous candidate's result is not inherited by the successor.
+
+These distinct historical results show why an apparent harness failure, a product state-machine defect, and confusing but arithmetically correct feedback require different dispositions. They are scoped synthetic observations, not human or native ChatGPT acceptance, market acquisition, purchase permission or publication of the private product.
+
 ## Outcome OS: diagnose the layer before spending again
 
 Ordinary-feasibility language could reach a correct calculation only with manual intervention. On an earlier semantic handoff, the independent receiver exercised 21 of 28 distinct turns; seven remained unreachable. A subsequent admission change let three complete documents and two follow-ups reach the offline proposer, but only one document passed verification and both follow-ups stopped before preview.
