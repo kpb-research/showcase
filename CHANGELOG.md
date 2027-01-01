@@ -5,7 +5,7 @@ Selected public portfolio milestones, newest first. Dates describe verified rele
 ## 2027-01-01 · Evidence and reviewer experience
 
 ### Added
-- Private Quant cross-engine and external demo-format checkpoint: source-specific trade/adjustment classification, independent replay and non-regression evidence. [Quant case](cases/quant-tear-sheet.md#1-january-2027--private-cross-engine-and-native-format-evidence) (documentation only; public engine pins unchanged).
+- Private Quant cross-engine and external demo-format checkpoint: source-specific trade/adjustment classification, independent replay, advanced ticket-level analytics and declared EOD risk-family witness. [Quant case](cases/quant-tear-sheet.md#1-january-2027--private-cross-engine-and-native-format-evidence) (documentation only; public engine pins unchanged).
 - Product-first portfolio entry and clearer reviewer navigation; prior detailed evidence remains available. Added a dated project history and a task-oriented guide to the existing engineering tools. Added setup and troubleshooting notes for the pinned public reviewer and a guided first-file exercise.
 - Original source-available Bukti Kerja proof-of-work app, bounded Phase Advisor and sanitized workflow receipt tools, with synthetic checks. [Contributions](CONTRIBUTIONS.md).
 - Historical live-model pilot summaries, paired offline allocation evidence, independent economic replays and human oversight examples. [Detailed evidence](EVIDENCE-20270101.md), [long-horizon engineering](LONG-HORIZON-EVIDENCE.md) and [engineering case notes](ENGINEERING-CASE-NOTES.md).
