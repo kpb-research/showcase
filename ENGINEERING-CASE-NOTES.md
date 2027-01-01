@@ -83,6 +83,14 @@ The reviewer used normal local Chrome and a separately frozen synthetic oracle; 
 
 The engineering lesson is that preserving an approved decision is its own acceptance predicate: a system must distinguish a meaningful edit from an explicit no-op, and distinguish correct safety refusal from failure to complete a valid clarification. This is a separate historical negative result, not a regression demonstrated on the current portfolio or broad proof of native acceptance. No model provider was invoked in that scoped review.
 
+## Independent Cloud reviewer: the same approved Word from browser and MCP
+
+In an isolated synthetic 23 December receiver run on `480440da`, a workshop had 17 attendees, 13 paying participants and four guests. A correction from four guests bringing their own materials to one changed the required kits from 13 to 16. Revenue stayed IDR 1,781,000; cost increased IDR 138,000. The projected IDR 83,000 surplus became an IDR 55,000 deficit.
+
+Only the kit source changed; six of seven source facts and seven of ten document sections remained unchanged, including an owner edit. A contradictory explicit kit count was refused with HTTP 422 without changing the saved record. The stale approval was denied with HTTP 409 after correction and again after a new server process reopened the saved record. The stale MCP actions were also refused.
+
+After renewed approval, the first Word download in managed Chrome (10,669 bytes) matched the local stdio MCP file byte for byte. The receiver verified both DOCX files, 26 paragraphs, seven source versions and ten cited sections. The independently frozen synthetic expectations and exact candidate were retained. This is separate **PASS_SCOPED** acceptance for a historical Cloud receiver, not native ChatGPT Desktop integration, a hosted service, an independent human test or proof that the later flagship contains that implementation. The server process restarted; the browser process and OS did not.
+
 ## Outcome OS: diagnose the layer before spending again
 
 Ordinary-feasibility language could reach a correct calculation only with manual intervention. On an earlier semantic handoff, the independent receiver exercised 21 of 28 distinct turns; seven remained unreachable. A subsequent admission change let three complete documents and two follow-ups reach the offline proposer, but only one document passed verification and both follow-ups stopped before preview.
