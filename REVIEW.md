@@ -22,8 +22,11 @@ Change a fact, observe the consequence, then inspect the output or replay agains
 - [Buying decisions](https://github.com/kpb-research/buyer-constraints-reviewer): change the requirement of one offer, then try a conflicting or withdrawn instruction. The other offer must remain intact.
 - [SME cash timing](https://github.com/kpb-research/sme-cash-timing-reviewer): move a receipt across the due date and see why unchanged closing cash is insufficient.
 - [Trading process](https://github.com/kpb-research/trading-process-reviewer): judge risk before revealing the simulated payoff.
+- [Ledger reconciliation](https://github.com/kpb-research/ledger-reconciliation-reviewer/tree/48c5e621a3a24ea609f6e698d6e02cdc23507c49): remove a withdrawal's classification and check that an unexplained cash movement stays unknown, rather than being treated as trading P&L.
+- [Decision Studio](https://github.com/kpb-research/decision-studio-reviewer/tree/a9332d27fea0f34ad369442986d23edd08aa09ab): vary review time or usability; check the point at which a cheaper draft becomes preferable.
+- [Continuation receipt](https://github.com/kpb-research/continuation-receipt-reviewer/tree/848b472f79b967087c010a4a3cfe2c1509abbee8): repeat an identical receipt, then change the tree or predecessor; compare NO_CHANGE with refusal.
 
-[The full case index](README.md#seven-work-samples) explains each product question; the [integrated portfolio reviewer](https://github.com/kpb-research/portfolio-reviewer/pull/4) connects eight runnable journeys with ten verified public source pins; the new buyer, applicant and staged trading paths are integrated with their exact public source pins. Earlier portable runs keep their original version requirements. The direct standalone editions remain the shortest route to each product question.
+[The seven-work-sample index](README.md#seven-work-samples) explains the product questions, including the separate reviewer front door. The [pinned integrated reviewer](https://github.com/kpb-research/portfolio-reviewer/tree/ff25fd773b0af1c08ef6966166bed097d1801345) connects the eight runnable journeys with ten verified public source pins; the buyer, applicant and staged trading paths are integrated with their exact public source pins. Earlier portable runs keep their original version requirements. The direct standalone editions remain the shortest route to each product question.
 
 Read each case card's decision rule, expected result and negative control. The [CSV](synthetic-vectors.csv) is a small reasoning check, not a test log.
 
