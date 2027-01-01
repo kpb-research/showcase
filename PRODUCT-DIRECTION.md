@@ -2,6 +2,12 @@
 
 I look for the failure that matters to the user: a wrong economic decision, a correction applied to the wrong offer, a file from the wrong revision, or a confident number without evidence. I define the product logic and the condition that would change the decision. AI coding agents implement and test those ideas; I steer the work as the evidence evolves.
 
+## Flagship direction
+
+One conversation should help a small business owner test an idea, edit the financial projections, decide what to buy, compare financing options and prepare a bank or investor proposal.
+
+Outcome OS would coordinate facts, revisions and approvals. The buying, personal credit and SME cash-timing engines would each contribute their own decisions and deterministic calculations. Word, Excel and PowerPoint would draw on the same approved work record. A correction should update the affected conclusions and files while preserving unrelated facts and owner edits. The public exhibits below demonstrate individual pieces. Unified orchestration and native integration are future work.
+
 ## The seven product questions
 
 | Lane | Product judgment and intervention | Inspectable engineering evidence |
