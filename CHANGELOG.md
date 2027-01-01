@@ -4,6 +4,8 @@ Selected public portfolio milestones, newest first. Dates describe verified rele
 
 ## 2027-01-02 · Flagship integration evidence
 
+- Reconciled the [exact historical version-addressed reviewer checkpoint](cases/reviewer-web.md#historical-december-2026--a-reviewer-must-be-able-to-return-to-the-exact-edition). Original ZIP, bundle and patch matched; eight recovered commits, all 30 blobs, ten unchanged synthetic records and four original UX readback indices verified. Historical admission/withdrawal semantics are source-inspected, not new behavioral tests. No missing CP05/E1 reconstruction, source release or current pin change.
+
 - Recovered the [original same-host independent trading process receiver](cases/poc-5.md#historical-23-december-2026--a-winning-outcome-cannot-authorize-an-earlier-risk-breach): risk-breach assessment retained after positive simulated payoff; six original first-export/restart pairs, distinct manual and blinded routes. Fifteen permitted index entries and two exact H3 matched; original receiver status scoped, human/market acceptance not asserted. No new runtime or private source release.
 
 - Recovered the [owner-directed manual trading episode and two locked decision stages](cases/poc-5.md#historical-2223-december-2026--judge-the-decision-before-the-result-arrives). Original retry/optimized-verifier defects, four exact H3 records, 40 selected permitted index matches across three original archives, and an actual 593→0 CSS-pixel scroll comparison at mobile width. Private evaluation cases remain unopened. No new runtime, market result, source release or current pin change.
