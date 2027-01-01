@@ -59,6 +59,14 @@ Earlier, a manual trading browser test also caught action buttons behaving like 
 
 The private R9 candidate is in the reviewer kit, not a public source release. [Trading process](https://github.com/kpb-research/trading-process-reviewer) and [ledger reconciliation](https://github.com/kpb-research/ledger-reconciliation-reviewer) are separate runnable public exercises. Scope: historical local producer verification only, synthetic books; no broker integration, real performance, production authority or broad independent acceptance.
 
+## Trading process: keep later evidence out of an earlier judgment
+
+A separate 23 December historical local inspector (`1b37d470`) wrapped a frozen trading-process engine with three staged read-only MCP tools: entry, reassessment and outcome. Tests used an actual Python MCP SDK 1.29.0 stdio process on Linux, three packaged synthetic episodes and one receiver archive. It was designed for post-lock inspection, not live execution or blind data access.
+
+The recorded exercise included 22 refusal controls, including early or skipped stages, changed evidence, an old session and cross-episode reuse. In three cross-export controls, two individually valid exports were refused together when the combination was retrospective or inconsistent. A simulated result of +448 synthetic cents did not erase a budget breach: 208 used against a 130 cap, excess 78; the decision retained the breach and unsupported-action flags. The first receiver export reopened byte-identically after restart.
+
+**PASS_LOCAL_MCP** covers this local staged inspector only. A receipt establishes continuity within its scope, not trusted authorship or an access boundary against someone who possesses the underlying files. Native host and human use, live trading performance, and the broader evaluator acceptance were not established. The original private source, test oracles and plugin remain in controlled custody.
+
 ## Historical Outcome OS independent approval and import replay
 
 The 1 December AO-08 independent reviewer adjudicated a separate frozen candidate, `142712b`, with no reviewer edits to the product branch. The F02 and F04 cases and required sentinels passed within their stated synthetic scope.
