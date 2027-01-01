@@ -9,6 +9,7 @@ Selected public portfolio milestones, newest first. Dates describe verified rele
 - Original source-available Bukti Kerja proof-of-work app, bounded Phase Advisor and sanitized workflow receipt tools, with synthetic checks. [Contributions](CONTRIBUTIONS.md).
 - Historical live-model pilot summaries, paired offline allocation evidence, independent economic replays and human oversight examples. [Detailed evidence](EVIDENCE-20270101.md), [long-horizon engineering](LONG-HORIZON-EVIDENCE.md) and [engineering case notes](ENGINEERING-CASE-NOTES.md).
 - Concrete case notes for first-file and mobile usability, asynchronous regression, independent economic verification, semantic-gate diagnosis and source-linked portfolio revision.
+- Two historical evidence additions: [targeted retrieval in a cold-start handoff](LONG-HORIZON-EVIDENCE.md#targeted-source-retrieval-in-a-cold-start-handoff) (four resolved cases became six in a controlled six-case comparison) and [an exact replay that preserved an unintended cross-offer change](ENGINEERING-CASE-NOTES.md#when-exact-replay-preserves-an-incorrect-decision). These are scoped historical observations, not a new product release or a general performance benchmark.
 - A pinned source/function and test map for all ten public reviewers, documentation consistency checks and a structured reviewer issue form. Added the reading tree and a scoped maintainer PR checklist.
 
 ### Fixed
