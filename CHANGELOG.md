@@ -4,6 +4,8 @@ Selected public portfolio milestones, newest first. Dates describe verified rele
 
 ## 2027-01-02 · Flagship integration evidence
 
+- Recovered [the 9 December trading re-adjudication](cases/poc-5.md#historical-9-december-2026--a-changed-economic-fact-demands-an-attributable-new-review) and [the 4 December guided applicant flow](cases/poc-2.md#historical-4-december-2026--guide-the-applicant-without-replacing-the-financial-engine). Original receipts and three archive digests matched; 25 selected indexed records verified, including original revision files and result/report identities. Producer scope and old failures retained; no new test or source release.
+
 - Recovered [the 2 December AO-04 exact rebuild and independent targeted-correction failure](cases/outcome-os.md#historical-2-december-2026--exact-rebuild-does-not-establish-independent-semantic-acceptance): two original receipts, execution index and frozen 83-member ZIP matched. The first approved file succeeded; explicit selective correction still held. Protected cases remain sealed, no new test.
 
 - Recovered [the 6 November surgical reviewer-web patch and actual saved-file/handler distinction](cases/reviewer-web.md#historical-6-november-2026--a-surgical-evidence-edit-must-preserve-the-existing-browser-workflow): original receipt and both opaque private HTML identities matched. Hosted and native-picker acceptance remained incomplete; no private content or new product run.
