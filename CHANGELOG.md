@@ -4,6 +4,8 @@ Selected public portfolio milestones, newest first. Dates describe verified rele
 
 ## 2027-01-02 · Flagship integration evidence
 
+- Recovered [the 22 November three-application integration receipt](cases/outcome-os.md#historical-22-november-2026--three-economic-applications-in-one-authenticated-workspace): original receipt bytes matched; separately reported 64 regression and 15 domain tests, shared authorization, pending-job recovery and date-sensitive cash shortfall. Browser/native and live-provider boundaries preserved; no new product run or source release.
+
 - Recovered [the September applicant producer repair and byte-substrate admission](cases/poc-2.md#the-producer-repair-and-byte-complete-transfer-were-separate-gates): actual 90→102 test logs, original safe aggregate, status-only HOLD and 307-member base identities. The separate supplement remains historical receipt-attributed, and prior independent NOT_EVALUABLE remains binding. No new product test or release.
 
 - Recovered [the November buyer cash-limit explanation counterexample](cases/poc-1.md#historical-29-november-2026--cash-limits-must-lead-the-buyer-explanation). Original receipt, five-page report, archive and ten selected indexed members matched including four replay records, with independent browser NOT_RUN. Correct arithmetic and blocking did not guarantee an actionable explanation; no new test or release.
