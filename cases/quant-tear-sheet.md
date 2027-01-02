@@ -150,3 +150,31 @@ An earlier Business financial-engine evidence review (`618d816`) retained five s
 One declared synthetic public-input ledger with six admitted fills closed flat: quantity `10 + 5 − 12 − 3 − 4 + 4 = 0`; the four FIFO segment nets were USD 118.00, 3.60, −15.60 and −16.80, totaling USD 89.20 after signed fees of −USD 3.80. The separate observed-equity endpoints were 10,000 and 10,089.20, with an interim 10,106; the two linked intervals produce 0.892%. Those two legitimate calculations agree for this explicit no-external-flow, flat-ending synthetic source. They do not prove undisclosed cashflows or independently reconstructed NAV. A separate reconciled two-document overlap example retained only four released and 50 held claims because opening inventory and continuous coverage were not established; the successful single-ledger example cannot be borrowed across run identities.
 
 On 2 January the 44,841-byte original product-evidence record matched its SHA-256, and the synthetic arithmetic was checked from the recorded explicit quantities and prices. The referenced original output files were not separately fetched in this readback. This is historical scoped custody and arithmetic, not a new product run, claim of live accounts, financial certification or cross-engine adoption. Protected private observations remain outside the summary.
+
+## Historical 4–5 December 2026 · A green unit suite does not establish economic claim validity
+
+The earlier isolated Business engine revision `2766bb7d399dc245afe9822e366dcb8ed9f444f3` had a recorded 78/78 unit suite, yet a separate Director synthetic diagnostic found ten counterexamples and two positive controls. Representative defects included declaring a positive movement without an admitted cash posting, unsupported date syntax, lexically recognizable but economically invalid fills, known-zero denominators, inconsistent signed fee components, flat-position claims without supporting provenance, unclassified postings in declared complete intervals and misleading rounding of nonzero amounts. The engineering decision was a bounded correction, preserving the prior workflow and unsupported-claim boundaries.
+
+The historical successor chain `0dc2e56f` → `618d816fbf2bf25c491e2662b1a3723181ca7411` records all 12 of the same ordered diagnostic IDs matching their controls. Original restored and extracted runnable suites each passed 92/92; these are two observations of the same suite, not 184 new tests. The terminal result is scoped producer recovery, not a new Director rerun or independent APP acceptance. The earlier five partial-document witnesses above remain separate.
+
+### Separately measured native-format and performance scope
+
+The original terminal archive records one generated synthetic sweep: 1,000 MT4 HTML and 1,000 MT5 text engine runs, with 17,870 numeric and 6,549 explicit withheld expectations matching (24,419 checked metrics, zero recorded errors). This tests known generated conditions and negative controls rather than independent live broker accounts; metric expectations are not individually independent product tests.
+
+| Original synthetic scale comparison, three repetitions per size and revision | Predecessor | Successor |
+| --- | ---: | ---: |
+| 1,000 fills, median wall seconds | 0.6997 | 0.6356 |
+| 6,000 fills, median wall seconds | 2.8524 | 2.5953 |
+| 12,000 fills, median wall seconds | 5.3997 | 6.3987 |
+| 12,000 fills, nearest-rank p95 wall seconds | 5.6445 | 8.6175 |
+| 12,000 fills, median CPU seconds | 5.3858 | 5.2065 |
+| 12,000 fills, median process peak RSS (KiB) | 257,404 | 282,480 |
+| 12,000 fills, rendered JSON bytes | 46,200,416 | 55,738,926 |
+
+Richer evidence has a measurable resource cost. Smaller instances ran faster in this recorded comparison, while the largest was slower in wall time, used more peak memory and generated a larger JSON file. Three repetitions do not establish a general performance SLO or inference-cost advantage.
+
+### Distinct original public-input route
+
+The same historical producer recovered public daily exchange-rate fixings from FRED for 19 November 2025–23 November 2026, yielding 253 paired observations and 252 returns. The original logged independent Decimal controls include the sampled return of −5.59792%, maximum drawdown 9.065109%, benchmark return −0.412939% and correlation 0.835077. This is a dated public market-series exercise, not actual broker performance, trading strategy results, a forecast or a current quote. Missing annualization convention remained a hold. The original record reports 49 metrics and 368 fields per output format and byte-identical CLI/browser output for the three original report formats.
+
+On 2 January 2027, Winston independently re-read five exact original receipt/archive/manifest byte identities and 12 selected indexed payloads (one Director aggregate, eleven terminal entries). The actual prior/terminal status totals and ID order matched; archived native-sweep metric counts were summed from the original aggregate. The three public-input report files matched their recorded digests. No new external fetch, market calculation, source/oracle inspection or product run occurred. Formal APP-01–06 acceptance, native deployment, original production integration and owner/human acceptance remain unproved on this historical revision.
