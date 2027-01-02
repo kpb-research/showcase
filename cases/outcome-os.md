@@ -112,6 +112,20 @@ In three previously failing clarification journeys, a real correction advanced t
 
 On 2 January the original evidence and browser ZIP digests matched. 94 of the 114 recorded frozen control hashes were matched to actual accessible archive members; the remaining 20 were not independently matched in this readback. The original producer summary and scope were inspected without rerunning the software. No generalized natural-language, native host, live-provider or human acceptance claim.
 
+## Historical 12 December 2026 · One frozen successor, three editable formats, bounded repair
+
+The private R19 producer `84c064fc` is the direct single freeze after R16 `c653dc44`; the separate B donor remained unchanged. Its retained history reproduced duplicate proposal and substituted operation-ID admission defects. The successor used server-side reservations and operation identity, not a second client journal. In the recorded lost-response merge there was one commit, one status inquiry and one source edit, with no blind resubmission or disclosure through an obsolete grant. A measured local write bottleneck also improved: the recorded two-edition handover median was 375 ms at the intermediate checkpoint, 48 ms on its parent, and 50 ms after a retained local writer-process repair. This is the same bounded local test, not a provider latency or cost benchmark.
+
+| Original synthetic editorial pair | Observed change |
+| --- | --- |
+| Excel lot schedule | Rate 50→34 made finish 15:43→16:16, against 16:05 cutoff; the 28 formulas stayed unchanged. |
+| PowerPoint trial | Removing four successful rehearsals changed 15/18 (83.3%) to 11/14 (78.6%); recommendation moved below its disclosed 80% threshold to retest. Authorization remained pending. |
+| Word operating memo | Trial kiosk changed to seven while permanent counter four remained. |
+
+The original first integrated language/retention failures, unnecessary hold and mobile/editor issues remained in the recorded progress history. The producer reported six first misses becoming zero on the same 19 contrasts; 22 operation groups passed. The inherited browser suite and historical download comparisons were rerun as regression controls, not new distinct cases. Independent receiver, hosted/native ChatGPT and Microsoft Office acceptance remained unverified; editor rounds used LibreOffice.
+
+On 2 January two original producer reports and all six actual paired Office files matched their Drive digests. ZIP CRC passed for all six. Current structural inspection found identical 28-formula strings across both workbooks, five slides in each deck with the stated percentage and retest change, and nine paragraphs in each memo with permanent four retained and trial seven introduced. The schedule example is related to the earlier B donor arithmetic, not another independent economic case. No recalculation by Office, original browser rerun, or new product acceptance was performed in this publication.
+
 ## Historical 22 November 2026 · Three economic applications in one authenticated workspace
 
 The private C25-OS-A1 successor (`e4777734`, Main parent `5cf2afd7`, Firefox case donor `ef6b6e3c`) was an early integration of the buying, applicant-credit and SME applications into Outcome OS. It retained the donor calculation engine and shared the host's session, workspace authorization and database. The recorded release bound live-plan approval to the action, operator and budget, and required independent review before case export.
