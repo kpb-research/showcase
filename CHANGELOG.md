@@ -4,6 +4,8 @@ Selected public portfolio milestones, newest first. Dates describe verified rele
 
 ## 2027-01-02 · Flagship integration evidence
 
+- Recovered [applicant exact runtime recovery, experimental independent mini-evaluation and same-seat ARM64→x86-64 portability](cases/poc-2.md#historical-septemberdecember-2026--exact-recovery-experimental-acceptance-and-portability). Two original archive digests, 12 selected indexed members and historical receipts/logs matched. Earlier compute-constrained owner context is retrospective; independent G7 PASS and overall HOLD are distinct. No new product run or source release.
+
 - Recovered [December 18 compound-input failure, repair and quantity-choice history](cases/outcome-os.md#historical-18-december-2026--compound-changes-and-quantity-choice). Four original receipts and archives, 14 selected members including five actual Word files, and original scoped CLI counters matched. Nested counts and historical failed baseline are retained; no new product test or release.
 
 - Recovered [four exact historical Word downloads and the capacity-to-time feasibility progression](cases/outcome-os.md#historical-27-december-2026--from-manual-capacity-to-time-based-feasibility): all four original first-file hashes and ZIP/paragraph structure matched on Mac. Distinct independent HOLD, scoped producer and later regression boundaries retained, no new tests or current source release.
