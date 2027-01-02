@@ -77,6 +77,20 @@ The subsequent D145 canonical candidate `d5c50fb9` separately recorded twelve al
 Kimi identified the original source receipts; Winston matched the canonical outer archive and its 89 release manifest entries on 2 January. These are original synthetic technical observations, not independent lending/appraisal validation or a rerun of the historical oracle.
 
 
+## Historical 23 November 2026 · A supplier obligation can reverse the applicant recommendation
+
+The private C28 applicant successor `98658297` (tree `9854650b`) retained the earlier D145 calculation while adding an applicant-facing saved decision. In an original synthetic equipment case, budgets of IDR 720m and 570m each deducted the same IDR 120m contribution once, yielding principals of 600m and 450m. The longer 450m/48-month structure reduced monthly repayment but increased total scheduled obligations compared with 450m/36 months. The saved v1 had two structures worth discussing; v2 introduced a single IDR 6m supplier obligation due in May, leaving no structure worth discussing.
+
+| Structure | Monthly repayment (IDR) | May downside v1 after eligible reserve | May downside v2 after eligible reserve |
+| --- | ---: | ---: | ---: |
+| 600m / 36 months | 19,928,585.89 | −2,928,585.89 | −8,928,585.89 |
+| 450m / 36 months | 14,946,439.42 | +53,560.58 | −3,946,439.42 |
+| 450m / 48 months | 11,850,225.94 | +3,149,774.06 | −850,225.94 |
+
+The final option's before-reserve residual changed to −2,850,225.94; the separately ring-fenced May reserve covered only 2m. Direct comparison of the two saved plan objects confirms that only the invoice changed and April/June calculations were identical. The decision moved from COMPARE_WITH_RM to DELAY_SUBMISSION, cashflow review reopened, and appraisal/title remained open. A hypothetical day-180 recovery counted as zero May cash. These three monthly sensitivities are not daily liquidity forecasts or loan approval.
+
+The original recorded Linux Chromium desktop (1380 × 980) and narrow (375 × 815) path reopened the exact earlier JSON. On 2 January 2027 the original 3,038,501-byte archive and its receipt were verified; all seven archived download instances matched the browser's original logged wire hashes (five distinct digests, three copies of v1). The observed failed open disabled JSON and HTML export, with no stale request or download. The original producer reported 49 applicant checks; inherited canonical suites and the earlier C25 stale-export repair are not counted again. This is an earlier bounded synthetic candidate, separate from the later December S3 May/June authority cases. Final owner/human acceptance remained pending; no independent native-host acceptance or new product run.
+
 ## Historical 15 December 2026 · Exact money and a method change must be explicit
 
 The private E1 synthetic candidate `c661f927` introduced a versioned rational monthly annuity calculation while preserving earlier method identities. A two-unit one-month principal at annual 20.9999999999999999% produced 2.03; at exactly 21% it produced 2.04 using half-up rounding. The earlier version's 2.03 tied result remained reproducible; an explicit new method yielded 2.04. A zero-interest principal of 100 across three months displayed 33.33 monthly while exact total remained 100.00. The difference between displayed payment and total is not silently lost. The archived 1,558 matched prediction rows included 109 sizing cases.
