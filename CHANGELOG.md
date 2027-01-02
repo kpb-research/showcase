@@ -4,6 +4,8 @@ Selected public portfolio milestones, newest first. Dates describe verified rele
 
 ## 2027-01-02 · Flagship integration evidence
 
+- Clarified the [dated engineering and evidence publication ledgers](GIT-CONTRIBUTION-20270101.md#2-january-2027--separate-the-engineering-and-publication-ledgers): unchanged 30 product PRs, historical documentation backfill and comparable public Git scopes. No product change or new runtime claim.
+
 - Recovered [the 12 December R8 carried-portfolio falsification and transport check](cases/poc-5.md#historical-12-december-2026--reconciliation-carried-marks-and-complete-opportunity-evidence-are-distinct). Two explicit economic counterexamples, 43 distinguished mutants, 670-page local parity and measured workload tradeoff. Original report bytes verified, no new product run or real trading claim.
 
 - Recovered [the 18 December model-assisted correction and direct Word comparison](cases/outcome-os.md#historical-18-december-2026--a-source-span-can-be-valid-while-its-interpretation-is-wrong). Three direct and three local first Office originals; no observed accuracy uplift and a retained wrong-quantity interpretation corrected only after clarification. No new product run.

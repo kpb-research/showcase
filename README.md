@@ -57,6 +57,8 @@ The cleared public tools are inspectable and runnable within their documented sc
 
 **10 runnable reviewer repositories, 30 merged reviewer PRs and all ten repositories with passing hosted CI on exact main revisions.** [Exact release evidence](RELEASE-EVIDENCE.md) · [Machine-readable pins](RELEASES.json).
 
+December development and the January publication of recovered evidence are separate events. The original sprint prioritized runnable work and preservation across sessions; the subsequent Showcase documentation makes that history inspectable without changing the ten product pins. [Product engineering vs evidence publication (dated ledger)](GIT-CONTRIBUTION-20270101.md#2-january-2027--separate-the-engineering-and-publication-ledgers).
+
 **Documentation:** [Engineering tools](tools/README.md) · [Workflow](WORKFLOW.md) · [Project history](HISTORY.md) · [Changelog](CHANGELOG.md).
 
 **Evidence:** [Historical and economic results](EVIDENCE-20270101.md) · [Engineering case notes](ENGINEERING-CASE-NOTES.md) · [Long-horizon evidence](LONG-HORIZON-EVIDENCE.md).
