@@ -4,6 +4,8 @@ Selected public portfolio milestones, newest first. Dates describe verified rele
 
 ## 2027-01-02 · Flagship integration evidence
 
+- Recovered [the local same-owner case move and actual proposal telemetry](cases/outcome-os.md#historical-december-2026--move-the-authorized-case-not-the-approval-boundary). Original case recovery, three Word revisions, 17 selected indexed entries and two reported CLI calls (20,774 tokens, no cached input in those calls). Not cross-account or new product acceptance.
+
 - Recovered [the 21 December same-question comparison and revision-bound actual decision](cases/outcome-os.md#historical-21-december-2026--compare-the-current-decision-not-just-the-hypothetical). Direct and local arithmetic tied; the local result exposed the corrected current deficit alongside the hypothetical. Five Calc outputs and five replays, four exact Office pairs; no new run or superiority claim.
 
 - Recovered [the 23 November C28 Value Buying mode and cash correction](cases/poc-1.md#historical-23-november-2026--preferences-are-not-purchase-permission). Original manifest and 11 selected files matched; six saved versions, distinct preference and transaction outcomes, one exact browser download. No new product run.
