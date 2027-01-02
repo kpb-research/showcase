@@ -4,6 +4,8 @@ Selected public portfolio milestones, newest first. Dates describe verified rele
 
 ## 2027-01-02 · Flagship integration evidence
 
+- Recovered the [original buyer producer correction and history custody](cases/poc-1.md#historical-23-december-2026--scoped-buyer-correction-and-original-history-custody), distinct from the already documented independent receiver. Exact first signed JSON, 11 selected indexed members, original aggregate 39 heads/177 revision checks and test logs matched; restore descriptors separate. No new product execution or source release.
+
 - Recovered [the original December 5–7 experimental preflight disposition](WORKFLOW.md#57-december--planned-comparison-declined-before-execution), expanding the earlier evidence-gate research: incomparable isolation, zero executed assignments/pairs/scored units, exact docs-only archive and two internal hashes. No new experiment or performance claim.
 
 - Recovered [the historical installed-path receipt-validator failure and sealed archive recovery](WORKFLOW.md#historical-1-december-2026--missing-installed-validator-verified-archive-recovery). Four original ZIP identities, two receipts and archived test logs matched; six artifact checks were recorded by the historical maintainer. Installed host stayed blocked; no new invocation or private skill release.
