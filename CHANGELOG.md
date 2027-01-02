@@ -4,6 +4,8 @@ Selected public portfolio milestones, newest first. Dates describe verified rele
 
 ## 2027-01-02 · Flagship integration evidence
 
+- Recovered [the November buyer cash-limit explanation counterexample](cases/poc-1.md#historical-29-november-2026--cash-limits-must-lead-the-buyer-explanation). Original receipt, five-page report, archive and ten selected indexed members matched including four replay records, with independent browser NOT_RUN. Correct arithmetic and blocking did not guarantee an actionable explanation; no new test or release.
+
 - Recovered [the early Linux buyer producer receipt and independent evidence-admission HOLD](cases/poc-1.md#historical-27-november1-december-2026--a-green-producer-run-and-a-separate-evidence-admission-boundary). Original receipt and Director decision member matched; producer archive metadata verified, full ZIP not retrieved. Research evidence with no economic target is distinct from missing required economic facts; no new test or software release.
 
 - Recovered [the November owner UX rejection and subsequent producer recovery](cases/outcome-os.md#a-green-backend-did-not-satisfy-the-owners-end-to-end-ux). Seven original indexed members and actual PPTX/DOCX bytes, ZIP/XML confirmed; historical native-client failure and pending independent/human acceptance retained. No duplicate predecessor test or new product run.
