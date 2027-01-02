@@ -4,6 +4,8 @@ Selected public portfolio milestones, newest first. Dates describe verified rele
 
 ## 2027-01-02 · Flagship integration evidence
 
+- Recovered the [early evidence-gate research](WORKFLOW.md#historical-45-december-2026--verify-the-delivered-object-before-claiming-success): two original receipt digests matched. The 24 recomputed rubric scores, 16 non-blind baseline checks and zero executed experimental arms are deliberately distinguished from software acceptance or causal uplift. No new product run or source release.
+
 - Recovered [the distinct native local Desktop read-only Word resource](cases/outcome-os.md#historical-23-december-2026--read-only-desktop-tool-calls-returned-an-actual-word-resource) and matched the original CP01–03 archive chain behind the already-described independent applicant quote. Seven permitted Desktop evidence members and 20 additional CP indexed members matched, including actual trace and same first artifacts; no duplicate behavioral tests or new native/Office acceptance. No product run, private source or public release change.
 
 - Recovered [original independent applicant quote correction](cases/poc-2.md#historical-24-december-2026--independent-correction-leaves-monthly-room-unchanged) and refined [historical C25 app-server boundaries](EVIDENCE-20270101.md#historical-codex-app-server-integration-milestone--november-2026) from the exact controller receipt. Nine indexed card entries and two original first JSONs matched; preserved original subtotal omission, truncated-driver MISMATCH, and zero actual provider attempts. No new runtime, private card release or current pin change.
