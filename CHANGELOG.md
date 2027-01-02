@@ -4,6 +4,8 @@ Selected public portfolio milestones, newest first. Dates describe verified rele
 
 ## 2027-01-02 · Flagship integration evidence
 
+- Recovered [the earlier 21 December clarification-restatement and three-format proof](cases/outcome-os.md#historical-21-december-2026--a-complete-clarification-must-preserve-the-current-context). Three original digests, 19 selected indexed entries and four exact cross-package Office files; preserved two predecessor failed assertions and 306-test successor. No new product run.
+
 - Recovered [the 21 December same-title case isolation and first-file authority](cases/outcome-os.md#historical-21-december-2026--same-title-cases-explicit-correction-and-recovered-first-file-authority). Three original digests and 20 selected indexed entries matched, including four byte-identical first Word files across two original packages. Local producer, native/human/independent acceptance not run.
 
 - Recovered [the 4–5 December quantitative falsification and correction lineage](cases/quant-tear-sheet.md#historical-45-december-2026--a-green-unit-suite-does-not-establish-economic-claim-validity). Five original artifacts, 12 indexed entries, ten historical counterexamples→12 matched controls; 24,419 generated metric checks, bounded performance tradeoff and dated public-input proof. No private broker data, fresh product run or formal APP acceptance.

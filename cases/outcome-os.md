@@ -305,3 +305,22 @@ The original package readback smoke separately opened a new workshop calculation
 On 2 January 2027, Winston matched the original H3, evidence ZIP and private review ZIP digests. Of their 156 and 74 indexed payloads, 20 selected entries matched original hashes. The four first Word files were independently confirmed byte-identical across the two packages; all 14 selected Office instances passed inner package CRC. The original edited copies and trial files remain distinct from accepted first files. Original file-level editing/reopen and approval observations are producer-attributed.
 
 The historical environment was automated Chrome and two profiles on the same Mac with a local read-only plugin. Native signed-in product, human acceptance, external receiver access and a different computer were not demonstrated. No fresh runtime or source inspection was performed during the present recovery.
+
+## Historical 21 December 2026 · A complete clarification must preserve the current context
+
+The preceding private checkpoint `69563e4c74224b0a1cfebeb919c722106621dbbc` / tree `92856f7c638321f1ed2fb8b3ccc97788a729561b` directly followed `22ceb09d`. The original producer discovered that a normal complete clarification restating the number of current participants was incorrectly held while the user was supplying costs. Two focused predecessor assertions failed. The successor accepted the ordinary restatement without requiring the user to rephrase, while preserving the distinction between current registration, historical attendance, capacity and hypothetical estimates.
+
+In one synthetic class, 14 registered at $32 per person, $8 variable cost and $315 fixed cost yielded a projected $21 surplus if all paid. A 12-participant scenario gave a $27 deficit without changing the saved count. Correcting fixed rent to $345 yielded a $9 deficit and break-even 15; a later unidentified charge held release rather than inventing its meaning. The first approved revision-3 Word after restart recorded the changed economics. In another class, a $118.50 projection moved to a $43.50 deficit following a cost correction; the $454 alternative remained hypothetical. The original record reports one recovered approval despite a lost response, old download denials and exact revision-4 first-file behavior. The local read-only relay matched the decision and rejected approval/export requests; its recorded parity check consumed zero provider calls.
+
+### Recovered editable documents, before the later case-isolation checkpoint
+
+| Original proof | Bytes | SHA-256 |
+| --- | ---: | --- |
+| Word corrected | 4,854 | `04e4a7a544e1d2776c5059f90283a47ebd464b01a84f9e895c65700dbddf0de9` |
+| Word separate fresh case | 5,311 | `1a27609471b8095f93291ac02f75cf3ba97d9bb0e3f05e5ebbae190a4784d1a7` |
+| Excel | 13,909 | `c0cc2f92b4f178a9389b700f8fc4e62ca29658ead0e0cb8d9f0c15199b2c70dd` |
+| PowerPoint | 24,034 | `7115a4093d5c3fd10df4d041b304369031a156aaac73b389890eed78f897eff2` |
+
+On 2 January 2027, Winston verified three original receipt/archive digests against their stored identities and 19 selected entries of the 160- and 69-member indices. Four original Office files from the engineering archive exactly matched the packaged review files; all 12 selected Office instances passed inner CRC, including distinct edited copies. The original receipt and restore logs report 306/306 Node tests and 10/10 relay tests; its preserved predecessor failure log contains two failed assertions. The original producer's Office edits and recalculation were local file-level observations, not new tests during this recovery.
+
+These earlier producer flows remain distinct from the subsequent 310-test checkpoint. The original local Brave automation and viewport checks on one Mac do not establish formal human, independent or native logged-in product acceptance. A minor English pluralization issue remained. No new runtime, private source or protected test payload was opened during this recovery.
