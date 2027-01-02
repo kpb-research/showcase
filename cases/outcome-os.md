@@ -112,6 +112,23 @@ In three previously failing clarification journeys, a real correction advanced t
 
 On 2 January the original evidence and browser ZIP digests matched. 94 of the 114 recorded frozen control hashes were matched to actual accessible archive members; the remaining 20 were not independently matched in this readback. The original producer summary and scope were inspected without rerunning the software. No generalized natural-language, native host, live-provider or human acceptance claim.
 
+## Historical 22 November 2026 · Three economic applications in one authenticated workspace
+
+The private C25-OS-A1 successor (`e4777734`, Main parent `5cf2afd7`, Firefox case donor `ef6b6e3c`) was an early integration of the buying, applicant-credit and SME applications into Outcome OS. It retained the donor calculation engine and shared the host's session, workspace authorization and database. The recorded release bound live-plan approval to the action, operator and budget, and required independent review before case export.
+
+| Recorded producer verification | Result |
+| --- | --- |
+| Main baseline / separate donor | 57 passed, one skipped / 23 passed |
+| Integrated regression | 64 passed, one skipped in 70.507 s, including seven new integration checks |
+| Separate domain and Quant suite | 15 passed in 10.422 s |
+| Case execution | Nine synthetic scenarios and nine historical records over HTTP; three served-JavaScript journeys used element fixtures against the actual backend |
+
+The receipt reports a concrete SME counterexample: moving a receipt past its due date changed the cash shortfall from IDR 0 to IDR 10m. Buying preferences and constraints changed the backend decision; all six applicant routes ran with hypothetical financing and unknown issuer decisions. A pending managed job saved on the Main baseline was reopened on the successor in a copied database; independent review and accepted artifact replay succeeded. An untrusted document could not confer authority, and an evidence-omitting worker escalated after a bounded correction. In an earlier draft test the stale-revision gate rejected a reused scenario ID; isolating the fixture resolved that test collision.
+
+**Scope:** original disposition was offline functional PASS, owner GUI pending, live provider NOT_VERIFIED. Chromium and the optional native Codex client were blocked at socket startup; direct stdio MCP checks passed. The offline API used mocks, with zero real provider calls. This does not establish a rendered browser, native ChatGPT, independent end-user acceptance, realized economics or the later semantic-first candidate's success.
+
+On 2 January the original 6,245-byte controller receipt was retrieved and matched its recorded SHA-256 `40903bbe9d20f210d7c17a8f2e2c653de43af2367aad9621dcae20734933cb83`. The two source archive checks (380 and 412 manifest entries), rollback and runtime results above are attributed to the historical receipt; the full private release archive was not retrieved or executed in this publication. This is a distinct early integrated case milestone, not the earlier C25 app-server test, nor a replacement of January's frozen blind FAIL.
+
 ## Historical November 2026 · One work record, with distinct authority to change it
 
 The earlier C27 Chat-to-Work candidate `c3a2178e` recorded the owner-selected ordinary-chat intake, clarification and transfer of the same versioned work record. Declining a presentation did not create a substitute deliverable. The synthetic local producer preserved actual DOCX save, correction and reload; 85/86 discovered tests ran successfully, with the optional native CLI case skipped, not passed.
