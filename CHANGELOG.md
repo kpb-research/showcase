@@ -4,6 +4,8 @@ Selected public portfolio milestones, newest first. Dates describe verified rele
 
 ## 2027-01-02 · Flagship integration evidence
 
+- Recovered [the preceding 5 November hosted reviewer smoke](cases/reviewer-web.md#historical-5-november-2026--an-authorized-viewer-smoke-is-not-complete-recipient-acceptance). Two original receipts distinguish actual HTTPS/navigation and view-only scope from unobserved saved file/import; no new site test or acceptance.
+
 - Recovered the 21 November [four-file Workbench presentation integration](ENGINEERING-CASE-NOTES.md#historical-21-november-2026--change-the-explanation-without-changing-economic-authority) and [separate evaluator authority repair](cases/poc-5.md#historical-21-november-2026--evaluation-does-not-imply-imitation). Ten recorded unchanged export streams, four privacy/diagnostic closures, two archive identities and 11 selected aggregate members; browser startup failure and human/native boundaries retained. No new runtime.
 
 - Recovered [the local same-owner case move and actual proposal telemetry](cases/outcome-os.md#historical-december-2026--move-the-authorized-case-not-the-approval-boundary). Original case recovery, three Word revisions, 17 selected indexed entries and two reported CLI calls (20,774 tokens, no cached input in those calls). Not cross-account or new product acceptance.
