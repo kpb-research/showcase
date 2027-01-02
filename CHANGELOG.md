@@ -4,6 +4,8 @@ Selected public portfolio milestones, newest first. Dates describe verified rele
 
 ## 2027-01-02 · Flagship integration evidence
 
+- Recovered [the early skill pilot's local/source versus native boundary](WORKFLOW.md#historical-45-december-2026--local-skill-behavior-installed-catalog-and-native-invocation-are-separate-gates) and [the 29–30 November independent applicant UX closure](cases/poc-2.md#historical-2930-november-2026--independent-guided-route-closure-is-not-overall-product-acceptance). Eight original artifacts matched, ten selected indexed payloads verified. Native invocation blocked and overall applicant HOLD retained; no new product run or source release.
+
 - Recovered [R19 single-freeze and three actual paired Office formats](cases/outcome-os.md#historical-12-december-2026--one-frozen-successor-three-editable-formats-bounded-repair). Two reports and six file identities matched; actual ZIP/XML formula, slide and paragraph checks. Preserves bounded producer repair, local performance and independent acceptance limits; no new product run.
 
 - Recovered [the 9 December trading re-adjudication](cases/poc-5.md#historical-9-december-2026--a-changed-economic-fact-demands-an-attributable-new-review) and [the 4 December guided applicant flow](cases/poc-2.md#historical-4-december-2026--guide-the-applicant-without-replacing-the-financial-engine). Original receipts and three archive digests matched; 25 selected indexed records verified, including original revision files and result/report identities. Producer scope and old failures retained; no new test or source release.
