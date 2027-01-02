@@ -120,6 +120,21 @@ On the earlier Business candidate `eee3d03e` with the frozen `1e0d7292` calculat
 
 On 2 January the original receiver HTML digest matched, and the two embedded JSON reports plus synthetic CSV were extracted without executing the page. All three original SHA-256 values and both recorded byte sizes matched. The daily compounded calculation was checked independently. This is real archived receiver evidence with a declared observation calendar, not a claim about intraday returns, live accounts, missing-date imputation, full risk-ratio coverage or human acceptance. The separate private host review remained internal/local synthetic only.
 
+## Historical 19 December 2026 · Identical numbers are not identical financial claims
+
+The independent automated receiver for private Business /3 candidate `2b3d14e` (unchanged calculation core `1e0d7292`) opened one pre-existing synthetic run in an isolated Linux x86-64 guest on ARM64 Mac, closed the tab, and found the same run through History. The receipt applies the owner's requirement that a correct number with the wrong economic label or source is still a failure.
+
+| Field | Home and reopened History | Provenance |
+| --- | --- | --- |
+| Reported closing balance | USD 1,010 | Observed, page 1 line 17 |
+| Reported closing equity | USD 1,010 | Observed, page 1 line 18 |
+| Realized trading net | USD 10 | Calculated from admitted executions and fees |
+| Unexplained residual | Unknown / HOLD | Movement scope incomplete; not zero |
+
+The observed zero external flow was a separate field; it did not justify clearing the residual. The first observation recorded only 16 of 17 source references for net and residual. The separately recorded pagination journey showed the seventeenth through Next rows in both Home and History. One earlier observation script stopped before navigation; the observer fixed the script, not the product. Three read-only observation sequences recorded 16, 31 and 29 GETs, no writes or new export, with identical before/after stored state.
+
+On 2 January the original 6,880-byte receiver receipt matched SHA-256 `0419ca0ea3d528ebf23c95f9eec4f1649d0bc95d23fa4d2a079d38665d5705a4`. The original comparison, first-page gap and pagination log matched their three entries in the 89-entry evidence index. The comparison contains **258/258 matching assertions**, zero recorded failures; these are multiple field/reference checks within one synthetic saved run, not 258 independent product cases. The original first-page shortfall remains in the record. No new execution or full-archive verification occurred. This is scoped receiver portability and provenance evidence, not integration acceptance, live broker use, independent financial certification or human comprehension.
+
 ## Historical 15 December 2026 · Opt-in compatibility without changing the default
 
 An earlier private financial report integration (`e5baa6b1`, tree `4b86a4bd`) tested an explicit opt-in compatibility route in isolation, leaving the established Business default unchanged. The local producer recorded nine successful synthetic requests per route, three output formats each (JSON, PDF, DOCX), and 215 SDK invocations including negative probes. The 27 first-download browser/SDK pairs matched byte-for-byte. On mixed stores, the original reader reopened its three older rows and refused nine successor-only rows; the successor recovered the new files without re-executing or migrating the original results. Both archived rollback verification receipts record PASS and unchanged original rows. This is a useful backward-compatibility result, not a transfer of acceptance between financial engines.
