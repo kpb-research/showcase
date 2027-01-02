@@ -4,6 +4,8 @@ Selected public portfolio milestones, newest first. Dates describe verified rele
 
 ## 2027-01-02 · Flagship integration evidence
 
+- Recovered [the 23 November C28 Value Buying mode and cash correction](cases/poc-1.md#historical-23-november-2026--preferences-are-not-purchase-permission). Original manifest and 11 selected files matched; six saved versions, distinct preference and transaction outcomes, one exact browser download. No new product run.
+
 - Recovered [the 21 December isolated Linux and attempted reader observation](cases/outcome-os.md#historical-21-december-2026--technical-completion-is-not-human-acceptance). Two exact first Word files, separate HOLD for missing human evidence and recorded 26 local launch-safety controls; no new product or human run.
 
 - Recovered [the 23 November C28 applicant correction](cases/poc-3.md#historical-23-november-2026--a-supplier-obligation-can-reverse-the-applicant-recommendation). One May supplier obligation reverses the financing recommendation; actual v1/v2 and seven recorded download instances match original bytes (five distinct). Earlier C25 and December S3 remain separate; no new product run.
