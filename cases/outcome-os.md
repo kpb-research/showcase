@@ -282,3 +282,26 @@ Six original H3/archive digests and 21 selected indexed payloads matched. Winsto
 All eight Office file instances passed member CRC checks. The earlier PowerPoint pair has 51 common package members, 44 byte-identical; only four slides and three notes parts changed. The fourth rendered slide remained identical. The R1 Word pair retained 16/18 package members, changing only document XML and core properties; the subsequent acknowledgment preserved the corrected file exactly. Both R2 Excel files retain the same 22 formula strings, seven of 11 package members unchanged; formula identity is not a recalculation test. Original file editing was observed using LibreOffice, not Microsoft Office GUI.
 
 The progression is useful because it isolates file fidelity from semantic and authority fidelity. Preserving a document accurately does not establish that the intended task was resolved; the R1 acknowledgment defect is an explicit counterexample. The R2 donor is a historical contribution rather than evidence of adoption into the later flagship. Original source and files remain private. No live API expenditure, new acceptance test or public product pin change.
+
+## Historical 21 December 2026 · Same-title cases, explicit correction and recovered first-file authority
+
+The earlier private local candidate `21db35f333eb5434119f7ff4b58bf2ee7f71cfc5` (tree `852d3c81deef52f1963f5b0a9fd6e4a94c3fdccf`, base `69563e4c`) combined case navigation, revision-bound release and ordinary economic corrections. It was frozen for technical local evaluation by its producer, not independently accepted.
+
+- In a fictional order, 86 units were requested and only 61 confirmed. Hypothetical capacity 94 did not replace the confirmed capacity. Refusing partial delivery reduced the offer to zero; firm capacity 86 restored the full offer at $1,070.70. A later reduction to 82 removed that offer again. The earlier approved file remained historical; new release required fresh approval.
+- In a separate workshop, 32 attendees at $56.25, material cost $18.75 each and fixed cost $1,080 produced a projected $120 surplus. Changing material cost alone to $24.25 produced a $56 shortfall, break-even moving from 29 to 34; the hypothetical 38-attendee alternative remained separate. Original read-only relay and LibreOffice calculation agreed.
+- Two synthetic orders deliberately shared a title. A lost response after successful approval was reconciled without a duplicate commit. A subsequent real order correction yielded an offer for 73 journals at $613.20. The sibling record's original stored before/after digest matched. A local session transfer and restart checked case identity, exact current approval, first file and denial of the old session. Already downloaded historical copies were not recalled. Approval was permission to download a document, not to ship goods.
+
+The original package readback smoke separately opened a new workshop calculation in the packaged Chrome runtime: 16 × ($51 − $16) − $525 = $35 projected surplus, break-even 15. No approval was made during that smoke run. The original logs report 310 passing Node tests, 10 passing relay tests, 86 identified RPC calls and seven local product starts across the confirmed journeys and package smoke. These are distinct scopes, not independent humans or model calls.
+
+### Four original first-file identities
+
+| Recorded file | Bytes | Paragraphs | SHA-256 |
+| --- | ---: | ---: | --- |
+| Order r3 | 5,570 | 12 | `28c752d71158ea0075d15ceff7a1e165eaf1d530cda065ae6939e8d240e43ccb` |
+| Order r4 | 5,661 | 12 | `19481f0834f33f0d3b41241ee4961a1b105bbce438199458007e4d07a55a3fec` |
+| Workshop r2 | 4,862 | 10 | `d3dadf27ecb92b6a62c9fd3c312400510ac89c727d59c0bd762ee48a40220fc3` |
+| Same-title corrected order r3 | 5,645 | 12 | `7c95e3f4a0c2d76a14a2d9520713084e9a9d713538722ba193743b1c91d58d10` |
+
+On 2 January 2027, Winston matched the original H3, evidence ZIP and private review ZIP digests. Of their 156 and 74 indexed payloads, 20 selected entries matched original hashes. The four first Word files were independently confirmed byte-identical across the two packages; all 14 selected Office instances passed inner package CRC. The original edited copies and trial files remain distinct from accepted first files. Original file-level editing/reopen and approval observations are producer-attributed.
+
+The historical environment was automated Chrome and two profiles on the same Mac with a local read-only plugin. Native signed-in product, human acceptance, external receiver access and a different computer were not demonstrated. No fresh runtime or source inspection was performed during the present recovery.
