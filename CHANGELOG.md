@@ -4,6 +4,8 @@ Selected public portfolio milestones, newest first. Dates describe verified rele
 
 ## 2027-01-02 · Flagship integration evidence
 
+- Recovered [the 9 December SME specialist challenge and qualification-layer decision](cases/poc-3.md#historical-9-december-2026--challenge-the-qualification-layer-preserve-the-financial-kernel). Five original artifacts, ten indexed entries; 12 diagnostic cases, scoped review proof and actual recorded three-agent research collaboration. Reproduced summaries not counted twice; no new product test or native deployment.
+
 - Recovered [the 9 December responsible-credit evidence-date and misleading explanation adjudication](cases/poc-2.md#historical-9-december-2026--future-dated-evidence-must-not-establish-present-affordability). Four original byte identities and 13 selected indexed entries matched. Distinguishes historical service counterexample, static carry-forward and proposed quote description; zero new product tests.
 
 - Recovered [the 27 November buyer requirement-retention defect](cases/poc-1.md#historical-27-november-2026--removing-a-brand-preference-must-not-erase-waterproofing). Two original byte identities verified and candidate archive metadata matched. Preserves the concrete waterproofing/brand counterexample, 33 recorded closure assertions, and five unresolved earlier predicates. No new product run.
