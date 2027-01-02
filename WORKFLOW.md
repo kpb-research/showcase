@@ -79,6 +79,12 @@ The decision was informed by observed distinctions: a successful response after 
 
 On 2 January 2027, Winston re-read the two original private receipts byte-for-byte; their SHA-256 digests match the retained record: Stage 01 `047fa9e4a8dba07454a38960fc41b673ed3c5206fcf548f58893a177eee188c0`; Stage 02B `9a4def47c535429e751f7c18c7348cf7b33955611780998cd21eaf5d622fae70`. These are historical research dispositions, not a new test or an accepted production-rule installation. Actual model/effort and workspace portability were not verified. The private rubric, fixtures, oracle and source remain unpublished.
 
+### 5–7 December — planned comparison declined before execution
+
+The original 5 December controller preflight records an **INCOMPARABLE** earlier attempt: shared coordinator filesystem meant isolation of the experimental arms had not been established. The recorded denominator was 0/8 assignments, 0/4 paired comparisons and 0/5 scored units. A subsequent runner-side preflight was explicitly NOT_RUN; no attempt ID, new launch, measured token consumption or arm-level result existed. Design limits do not establish enforcement or measured compute. The team preserved the frozen experiment rather than report an uplift from an incomparable run.
+
+The later docs-only 7 December playbook archive was independently retrieved on 2 January 2027 (6,637 bytes, SHA-256 `2a05fce0d1e1050d303dd1c051ce8653828af5ffd06a4d53cdbb95d89c997b9b`); both Markdown member hashes matched its internal manifest and ZIP CRC passed. The 5 December native document was separately read and exported to DOCX, confirming the recorded statuses and denominators. The planned experimental conditions and underlying private protocol remain controlled. No new experiment or runtime comparison occurred in this evidence harvest.
+
 ## Historical 1 December 2026 — missing installed validator, verified archive recovery
 
 An early standalone Controller Continuity v1.3.0 candidate extended the sealed v1.2.0 package without replacing the existing contract. The original release receipt records 14 of 16 upstream files preserved, two changed and five added: an explicit terminal receipt, evidence/telemetry obligations, checkpoint readback and read-only duplicate/conflict planning. The original archived logs record 13/13 H1 tests, 11 completed H2 methods in an interrupted suite plus three targeted remaining methods (14 distinct in the original receipt), and 25/25 synthetic H3 methods. These are packaging and offline validation, not native platform acceptance.
