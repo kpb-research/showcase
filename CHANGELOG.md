@@ -4,6 +4,8 @@ Selected public portfolio milestones, newest first. Dates describe verified rele
 
 ## 2027-01-02 · Flagship integration evidence
 
+- Recovered [the 21 December isolated Linux and attempted reader observation](cases/outcome-os.md#historical-21-december-2026--technical-completion-is-not-human-acceptance). Two exact first Word files, separate HOLD for missing human evidence and recorded 26 local launch-safety controls; no new product or human run.
+
 - Recovered [the 23 November C28 applicant correction](cases/poc-3.md#historical-23-november-2026--a-supplier-obligation-can-reverse-the-applicant-recommendation). One May supplier obligation reverses the financing recommendation; actual v1/v2 and seven recorded download instances match original bytes (five distinct). Earlier C25 and December S3 remain separate; no new product run.
 
 - Recovered [the 14 December isolated donor multilingual composition and conditional delivery](cases/outcome-os.md#historical-14-december-2026--correct-composition-can-change-both-the-decision-and-what-may-be-delivered). Four original digests, 17 indexed entries and three economic decision flips; actual nine Office identities and remaining trusted-source row-vs-account limitation. First exposure and known-case reruns kept separate. No new product run.
