@@ -4,6 +4,8 @@ Selected public portfolio milestones, newest first. Dates describe verified rele
 
 ## 2027-01-02 · Flagship integration evidence
 
+- Recovered the 21 November [four-file Workbench presentation integration](ENGINEERING-CASE-NOTES.md#historical-21-november-2026--change-the-explanation-without-changing-economic-authority) and [separate evaluator authority repair](cases/poc-5.md#historical-21-november-2026--evaluation-does-not-imply-imitation). Ten recorded unchanged export streams, four privacy/diagnostic closures, two archive identities and 11 selected aggregate members; browser startup failure and human/native boundaries retained. No new runtime.
+
 - Recovered [the local same-owner case move and actual proposal telemetry](cases/outcome-os.md#historical-december-2026--move-the-authorized-case-not-the-approval-boundary). Original case recovery, three Word revisions, 17 selected indexed entries and two reported CLI calls (20,774 tokens, no cached input in those calls). Not cross-account or new product acceptance.
 
 - Recovered [the 21 December same-question comparison and revision-bound actual decision](cases/outcome-os.md#historical-21-december-2026--compare-the-current-decision-not-just-the-hypothetical). Direct and local arithmetic tied; the local result exposed the corrected current deficit alongside the hypothetical. Five Calc outputs and five replays, four exact Office pairs; no new run or superiority claim.
