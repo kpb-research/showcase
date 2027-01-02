@@ -4,6 +4,8 @@ Selected public portfolio milestones, newest first. Dates describe verified rele
 
 ## 2027-01-02 · Flagship integration evidence
 
+- Recovered [the 14 December isolated donor multilingual composition and conditional delivery](cases/outcome-os.md#historical-14-december-2026--correct-composition-can-change-both-the-decision-and-what-may-be-delivered). Four original digests, 17 indexed entries and three economic decision flips; actual nine Office identities and remaining trusted-source row-vs-account limitation. First exposure and known-case reruns kept separate. No new product run.
+
 - Recovered [the 10 December Site A first-read evidence placement](cases/reviewer-web.md#historical-10-december-2026--put-the-first-evidence-action-within-the-smallest-viewport). Two original files and 12 selected indexed entries; four actual downloads match original logged hashes, mobile action 616→381 px. No new product run or human comprehension claim.
 
 - Recovered [the 11–12 December isolated donor operator and three-format threshold evidence](cases/outcome-os.md#historical-1112-december-2026--an-isolated-donor-reduces-operator-transport-without-losing-approval). Four original digests, 25 selected indexed entries and six nested Office files; seven→two external commands in two recorded workflows and a separate IDR185k decision flip. Existing retrieval/adaptive/atomic-save claims not recounted. No new product run.
