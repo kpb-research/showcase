@@ -4,6 +4,8 @@ Selected public portfolio milestones, newest first. Dates describe verified rele
 
 ## 2027-01-02 · Flagship integration evidence
 
+- Recovered [the historical installed-path receipt-validator failure and sealed archive recovery](WORKFLOW.md#historical-1-december-2026--missing-installed-validator-verified-archive-recovery). Four original ZIP identities, two receipts and archived test logs matched; six artifact checks were recorded by the historical maintainer. Installed host stayed blocked; no new invocation or private skill release.
+
 - Recovered [applicant exact runtime recovery, experimental independent mini-evaluation and same-seat ARM64→x86-64 portability](cases/poc-2.md#historical-septemberdecember-2026--exact-recovery-experimental-acceptance-and-portability). Two original archive digests, 12 selected indexed members and historical receipts/logs matched. Earlier compute-constrained owner context is retrospective; independent G7 PASS and overall HOLD are distinct. No new product run or source release.
 
 - Recovered [December 18 compound-input failure, repair and quantity-choice history](cases/outcome-os.md#historical-18-december-2026--compound-changes-and-quantity-choice). Four original receipts and archives, 14 selected members including five actual Word files, and original scoped CLI counters matched. Nested counts and historical failed baseline are retained; no new product test or release.
