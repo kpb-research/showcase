@@ -4,6 +4,8 @@ Selected public portfolio milestones, newest first. Dates describe verified rele
 
 ## 2027-01-02 · Flagship integration evidence
 
+- Recovered [the earlier one-input buyer, revision-race repair and rollback](cases/poc-1.md#historical-45-december-2026--one-buyer-input-deliberate-revision-selection-exact-rollback) and [SME selective authority and atomic-failure rollback](cases/poc-3.md#historical-5-december-2026--selective-authority-invalidation-and-atomic-save-failure). Four original receipts/reviews and the SME archive matched; ten selected aggregate/output entries verified. Historical producer scope and distinct independent host-route HOLD retained; no new product run.
+
 - Recovered [the 19 December read-only quantitative source-line and History receiver](cases/quant-tear-sheet.md#historical-19-december-2026--identical-numbers-are-not-identical-financial-claims): original receipt and three indexed artifacts match; 258/258 recorded assertions within one synthetic run. Retains the initial pagination gap, distinct balance/equity labels, and residual HOLD. No new test or source release.
 
 - Recovered [the 22 November three-application integration receipt](cases/outcome-os.md#historical-22-november-2026--three-economic-applications-in-one-authenticated-workspace): original receipt bytes matched; separately reported 64 regression and 15 domain tests, shared authorization, pending-job recovery and date-sensitive cash shortfall. Browser/native and live-provider boundaries preserved; no new product run or source release.
