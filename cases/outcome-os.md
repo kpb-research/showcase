@@ -254,3 +254,31 @@ On 2 January 2027, Winston independently matched four original receipt and archi
 Original product CLI metrics for the quantity-choice checkpoint: five completed flows reported eight calls, 81,741 input and 1,841 output tokens (83,582 total, zero cached input). The enclosing six-flow population, including a failed withdrawal assertion, reported ten calls, 102,157 input and 2,070 output (104,227 total, zero cached input), 42 stale denials and 13 restarts. These are nested denominators, not additive. The original counters excluded runner, direct chat, previous SHAs, terminated probes without counters and subagents. A direct-chat comparison used different prior context and document audience; no causal cost/speed or model-accuracy comparison is established.
 
 This is dated, scoped producer evidence, not another independent receiver result, native Microsoft Word edit, human acceptance or new test. The earlier unsuccessful baseline and repaired behavior remain distinct. Private inputs, raw test cases, source and original artifacts remain under owner custody.
+
+## Historical 9–11 December 2026 · Actual Work reference and separate governed donor
+
+Three earlier checkpoints establish a useful distinction: actual connected Work file authoring, a separate portable authority prototype, and the subsequent flagship integration are not interchangeable. The original records predate the 12 December R19 freeze. The following is historical evidence recovered on 2 January 2027, not a new run.
+
+| Original checkpoint | Concrete outcome | Boundary |
+| --- | --- | --- |
+| 9 December, Work authoring reference (non-commit) | Two actual editable PowerPoint files show the already documented synthetic committee correction: 15/18 to 11/14, below the 80% threshold. The revised recommendation calls for a retest; authorization remains pending. | Same illustrative facts as the later R19 exhibit, not another independent case. Earlier Work files and their exact revision behavior are distinct. Original producer record describes connected Work file authoring, not a native Outcome A interaction or autonomous cross-chat dispatch. |
+| 10 December, isolated donor R1 (non-commit) | Synthetic logistics request changes 43 participants to 55, preserving four reserves: 47 to 59 kits; six to eight cartons of eight. Corrected and post-acknowledgment Word bytes match. | Four recorded manually transported Work proposals; 17 qualified CLI exits including two intended denials. Original 35 tests include one enumerating 3,172 packings, not 3,172 tests. A deliberately incorrect acknowledgment could still be accepted as dialogue despite an unresolved material request. |
+| 10–11 December, isolated donor R2, private local root `6703b95e34ec7648ce35ba7f58dccd4126110063` | Introduced persistent obligations, separate acknowledgment and correction handling, explicit consent, withdrawal and file endorsement. Two synthetic task families yielded two Excel revisions and a Word file. The original qualified log reports 31 tests passing in 0.926s; 50 structured commands matched responses/exits, and three export digests matched fresh replay. | Manual typed transport, not 50 inference calls. No native logged-in product adoption, independent human approval or automatic cross-seat dispatch. An operator can still omit a material requirement. Earlier flagship acceptance failures remain binding. |
+
+### Recovered original file identities
+
+Six original H3/archive digests and 21 selected indexed payloads matched. Winston inspected actual archived Office packages, without opening original source, protected expectations or rerunning an application. Original file-level editing and replay results are attributed to their recorded producer.
+
+| Original editable artifact | Bytes | SHA-256 |
+| --- | ---: | --- |
+| Work reference PowerPoint initial | 39,546 | `065d02eae97cbc4312c71c24b4085496414791045d0a07cbb7f6e7a202e9522f` |
+| Work reference PowerPoint corrected | 39,685 | `b8bbbb8dfe208e0619af8a5192b260e0b58c48096cce0ab2a7462352c0ca6fe9` |
+| Isolated R1 Word initial | 36,256 | `7c7b02408127380f4e971c7e0d395fdb2c2618c4a84b5b4f48f72d50445f6590` |
+| Isolated R1 Word corrected and after acknowledgment | 36,314 | `e06f9dddd25cf805ae330bcd636b44bcdbc866c29d76bac4bd4b5185d474ea2d` |
+| Isolated R2 Excel initial | 9,354 | `f457f2ff5c7da94cfa79df74918a489c1bff8adef4e15d1baffa311a454cad55` |
+| Isolated R2 Excel corrected | 9,412 | `d3a96d6ba082d6dd0a926b481e6bbbd0e156219e3793f22ea8a38c929331101e` |
+| Isolated R2 Word | 35,651 | `43aedfbc7c88ac79960c344b187bc6ce419db7a1f59fe5b46b16c0186e8c5a13` |
+
+All eight Office file instances passed member CRC checks. The earlier PowerPoint pair has 51 common package members, 44 byte-identical; only four slides and three notes parts changed. The fourth rendered slide remained identical. The R1 Word pair retained 16/18 package members, changing only document XML and core properties; the subsequent acknowledgment preserved the corrected file exactly. Both R2 Excel files retain the same 22 formula strings, seven of 11 package members unchanged; formula identity is not a recalculation test. Original file editing was observed using LibreOffice, not Microsoft Office GUI.
+
+The progression is useful because it isolates file fidelity from semantic and authority fidelity. Preserving a document accurately does not establish that the intended task was resolved; the R1 acknowledgment defect is an explicit counterexample. The R2 donor is a historical contribution rather than evidence of adoption into the later flagship. Original source and files remain private. No live API expenditure, new acceptance test or public product pin change.
