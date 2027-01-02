@@ -4,6 +4,8 @@ Selected public portfolio milestones, newest first. Dates describe verified rele
 
 ## 2027-01-02 · Flagship integration evidence
 
+- Recovered [the 23 December independent durable SME receiver](cases/poc-3.md#historical-23-december-2026--independent-durable-receiver-one-payment-date-changes-the-decision). Original H3 and evidence ZIP matched; five indexed entries and five nested outputs checked. One payment-date correction flips the decision with unchanged ending economics; scoped local process restart, not native or power-loss acceptance. No new product run.
+
 - Recovered [the earlier SME read-only native-seam dossier handoff](cases/poc-3.md#historical-12-december-2026--a-read-only-handoff-must-bind-the-exact-dossier-revision). Exact receipt/manifest/ZIP identities and ten selected members matched; 495 original parity rows and unchanged continuity verified. Native host and independent acceptance not run; no new product run or source release.
 
 - Recovered [the early skill pilot's local/source versus native boundary](WORKFLOW.md#historical-45-december-2026--local-skill-behavior-installed-catalog-and-native-invocation-are-separate-gates) and [the 29–30 November independent applicant UX closure](cases/poc-2.md#historical-2930-november-2026--independent-guided-route-closure-is-not-overall-product-acceptance). Eight original artifacts matched, ten selected indexed payloads verified. Native invocation blocked and overall applicant HOLD retained; no new product run or source release.
