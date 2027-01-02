@@ -4,6 +4,8 @@ Selected public portfolio milestones, newest first. Dates describe verified rele
 
 ## 2027-01-02 · Flagship integration evidence
 
+- Recovered [the 27 November buyer requirement-retention defect](cases/poc-1.md#historical-27-november-2026--removing-a-brand-preference-must-not-erase-waterproofing). Two original byte identities verified and candidate archive metadata matched. Preserves the concrete waterproofing/brand counterexample, 33 recorded closure assertions, and five unresolved earlier predicates. No new product run.
+
 - Recovered [the 9–10 December SME cash sufficiency and evidence-qualified authority progression](cases/poc-3.md#historical-910-december-2026--cash-sufficiency-is-not-evidence-qualified-financing-authority). Three original archives, two H3 and two manifests; 20 selected logs matched. Distinct cash, sizing and scoped-endorsement results; inherited identical logs not recounted. No new product run or source release.
 
 - Recovered [the 23 December Web A evidence-depth and first-action tradeoff](cases/reviewer-web.md#historical-23-december-2026--evidence-depth-must-not-bury-the-first-useful-action). Four original digests and 14 indexed entries matched; 388 and 546 original browser assertions separately verified, with page size, first-viewport placement and accessibility limits. No new product run.
