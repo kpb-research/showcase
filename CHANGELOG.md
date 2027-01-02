@@ -4,6 +4,8 @@ Selected public portfolio milestones, newest first. Dates describe verified rele
 
 ## 2027-01-02 · Flagship integration evidence
 
+- Recovered [the 21 December same-question comparison and revision-bound actual decision](cases/outcome-os.md#historical-21-december-2026--compare-the-current-decision-not-just-the-hypothetical). Direct and local arithmetic tied; the local result exposed the corrected current deficit alongside the hypothetical. Five Calc outputs and five replays, four exact Office pairs; no new run or superiority claim.
+
 - Recovered [the 23 November C28 Value Buying mode and cash correction](cases/poc-1.md#historical-23-november-2026--preferences-are-not-purchase-permission). Original manifest and 11 selected files matched; six saved versions, distinct preference and transaction outcomes, one exact browser download. No new product run.
 
 - Recovered [the 21 December isolated Linux and attempted reader observation](cases/outcome-os.md#historical-21-december-2026--technical-completion-is-not-human-acceptance). Two exact first Word files, separate HOLD for missing human evidence and recorded 26 local launch-safety controls; no new product or human run.

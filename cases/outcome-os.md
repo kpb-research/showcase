@@ -398,3 +398,19 @@ The first-exposure evidence remains a warning: the original W4 group matched 24/
 A particularly important remaining boundary is source meaning. In a separate original counterexample, a coherent trusted issuer map selected 104 raw rows rather than 101 unique accounts, reversing GO to HOLD. No approval followed; historical owner adjudication explicitly rejected counting rows as accounts. Numeric correctness and a trusted source mapping are not enough to establish that the intended subject is correct. This remains an original limitation rather than a claim that modern semantic generalization is solved.
 
 On 2 January 2027 Winston matched four original artifact digests (H3, manifest, delivery ZIP, editable ZIP), four indexed delivery entries and 13 selected original output entries, including nine Office identities and four text results. Selected member CRC, Word contents and Excel formula structure were inspected. The full evidence ZIP and source bundle remain metadata-only identities; neither was opened, no fresh product tests, inference or Office recalculation was performed. Previously recorded R5 adaptive/atomic-save observations are not counted again. Native host, independent and human acceptance and integration into A remain unproved.
+
+## Historical 21 December 2026 · Compare the current decision, not just the hypothetical
+
+The private local successor `21370818` (tree `4bc9c6bc`) retained its predecessor `45cae990` and recorded a same-question comparison with direct ChatGPT and a separately prepared Calc workbook. This is a producer observation on one fictional workshop, not a general model benchmark. Four messages were fixed before opening either result; the direct UI showed Instant, serving version unknown. No direct file bytes or full transcript were retained.
+
+| Synthetic workshop input | Direct first completed reply, recorded | Local Outcome A first response, recorded |
+| --- | --- | --- |
+| 58 paid at IDR 185k, cost/person 75k, fixed 5.74m | +640k; break-even 53 | Same; revision-bound file release |
+| Hypothetical 73, no cost correction | +2.29m | Same; actual 58 retained |
+| Hypothetical 73 plus actual cost correction to 98k | +611k; break-even 66; asked whether 73 was final | Actual 58: −694k; hypothetical 73: +611k; break-even 66; old download withheld |
+
+Neither route was mathematically wrong on the requested hypothetical. The observed local advantage was making the revised **current** decision visible alongside the hypothetical, without a second attendance clarification. The actual revision-4 Word contains the IDR 694,000 deficit, break-even at 66, and eight more paid seats required. A hypothetical count did not alter the actual paid count. The original producer recorded acknowledgment without approval, one committed approval after a lost response, stale/duplicate approval denied 409 and an unrelated record retained.
+
+The earlier `45cae990` local predecessor had asked for a task, person and date on this kind of short work request; the direct successor asked for the required financial inputs. Separately, the original Calc arm had five scored outputs and five replays matching the sealed numeric reference, with eight stable formulas. Accuracy tied on comparable calculations; setup, file identity across direct ChatGPT, approvals, time, cost and human effort were not comparable. The local interpreter made no live call for this comparison.
+
+On 2 January 2027 two original H3 files and three archives matched stored digests; 19 selected indexed entries matched. Four actual first Office files (two Word, Excel and PowerPoint, not all the same case) were byte-identical between original engineering and review archives; two earlier predecessor Word instances also passed file CRC. The original 272-test predecessor and 291-test restored successor counts are overlapping, not additive. No new execution, general superiority, native-host, human or independent release acceptance is established.
