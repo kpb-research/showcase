@@ -175,3 +175,30 @@ On 2 January 2027 a read-only Mac evidence harvest matched the four actual first
 | Intake successor receiver | 7,415 | 16 | `b46e14860cf466917ca0a8bb838d3fce9733ff3837107dfd3153761c088f21a5` |
 
 The original receiver reports record approval-bound response bytes, cold reopen and a separately edited copy. The harvest establishes byte custody rather than retesting those behaviors. This chronology expands the existing [capacity/compound-time observation](../ENGINEERING-CASE-NOTES.md); it does not add overlapping runs to the reported test counts. Independent technical receivers are not independent humans; native Microsoft Word acceptance, broad natural-language generalization and the later integrated successor remain separate gates. Private prompts, fixtures, expected answers and original artifacts remain in owner custody.
+
+## Historical 18 December 2026 — compound changes and quantity choice
+
+A sequence of local producer checkpoints tested a recurring order-to-document issue: separate what can be delivered, what the buyer will accept, and what a hypothetical change would mean. A green suite did not establish that all ordinary compound requests worked.
+
+| Exact historical checkpoint | Observed distinction | Recorded boundary |
+| --- | --- | --- |
+| `0726f26dae69e9a4cf7747bf3d9fc1b2a5352b27` | In a synthetic 432-unit order with 283 confirmed and 149 pending, hypothetical rejection of a split preserved the existing commitment; reporting actual rejection reduced the offer to zero while capacity remained 283. An agreement alone did not establish second-day capacity. | Original 173/173 suite, receipt records two restarts and an actual first Word; second-day issue PARTIAL. |
+| `e9e262adfebf0776da8786558159c8510a41b998` | Original 187/187 suite passed. A subsequent builder probe on that exact frozen candidate failed the compound scenario/refusal/retain input and its isolated controls; stale approval was correctly denied. | Original failure retained, not generalized language acceptance. |
+| `c975af2c8c3822574614da0d488adc04b413bcb6` | One isolated repair made the recorded combined and isolated controls pass. In the recorded submission, 97 of 163 confirmed, 66 uncovered; reported refusal changed offer 97 to zero while hypothetical capacity 120 would still leave 43 uncovered. Price and unrelated source versions stayed intact. | Actual base map FAIL/combined=false; final map BROWSER_PASS_PENDING_WORD/combined=true, then first Word after restart. Original final suite 199/199; scoped producer only. |
+| `d9df11c89792e4f8fd68a34c07c612fe779ca939` | An ambiguous quantity gets two explicit computed interpretations without silently defaulting. Changing choice did not require another model call; source and revision were checked before Apply. Under the no-split rule, a hypothetical order of 31 and capacity of 31 have different economic effects; neither changes the current approved order. | Original 254/254 suite, five completed browser flows, recorded 38 stale denials and 11 process restarts. An earlier unsuccessful withdrawal assertion was retained separately. |
+
+### Original first-file evidence and measured scope
+
+On 2 January 2027, Winston independently matched four original receipt and archive digests and 14 selected permitted indexed members, including these five actual Word files. ZIP integrity and paragraph structure were read without rerunning the application.
+
+| Original artifact | Bytes | Paragraphs | SHA-256 |
+| --- | ---: | ---: | --- |
+| Clarification/restored UI | 5,095 | 10 | `38ea271a5b178d497c49d901a873067c15e9ef0e7fb2d4e6f8b19a8945a9d432` |
+| Later order | 5,520 | 12 | `abdef11cf871cd07fbf110799020b1add222a45e2a284077950f1d022a4937ab` |
+| Later checklist | 5,263 | 12 | `71c49939770a84a62dae0929263044358c879e93f76cfddad6b38be44e522ed9` |
+| Compound repair first file | 5,517 | 12 | `41c10517a1e134ddb94e5ed1b4c5c21b5dd518f9145b878eae122bf7875bdf96` |
+| Quantity-choice first file | 5,534 | 12 | `2851e38be1adc97ca07fe06002ca2724b1f0abbe21691f2df47d0e829d8e109c` |
+
+Original product CLI metrics for the quantity-choice checkpoint: five completed flows reported eight calls, 81,741 input and 1,841 output tokens (83,582 total, zero cached input). The enclosing six-flow population, including a failed withdrawal assertion, reported ten calls, 102,157 input and 2,070 output (104,227 total, zero cached input), 42 stale denials and 13 restarts. These are nested denominators, not additive. The original counters excluded runner, direct chat, previous SHAs, terminated probes without counters and subagents. A direct-chat comparison used different prior context and document audience; no causal cost/speed or model-accuracy comparison is established.
+
+This is dated, scoped producer evidence, not another independent receiver result, native Microsoft Word edit, human acceptance or new test. The earlier unsuccessful baseline and repaired behavior remain distinct. Private inputs, raw test cases, source and original artifacts remain under owner custody.
