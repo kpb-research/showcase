@@ -4,6 +4,8 @@ Selected public portfolio milestones, newest first. Dates describe verified rele
 
 ## 2027-01-02 · Flagship integration evidence
 
+- Recovered [the 27 November buyer objective-retention defect and targeted repair](cases/poc-1.md#historical-27-november-2026--the-buyers-known-objective-must-survive-clarification): actual same 103 assertion IDs, 72→103 passes; dated Director HOLD and narrow correction. Added predecessor wrong-source defect and separate one-slot owner amendment without recounting the already published independent replay failure. No new product run.
+
 - Recovered [the 23 December independent durable SME receiver](cases/poc-3.md#historical-23-december-2026--independent-durable-receiver-one-payment-date-changes-the-decision). Original H3 and evidence ZIP matched; five indexed entries and five nested outputs checked. One payment-date correction flips the decision with unchanged ending economics; scoped local process restart, not native or power-loss acceptance. No new product run.
 
 - Recovered [the earlier SME read-only native-seam dossier handoff](cases/poc-3.md#historical-12-december-2026--a-read-only-handoff-must-bind-the-exact-dossier-revision). Exact receipt/manifest/ZIP identities and ten selected members matched; 495 original parity rows and unchanged continuity verified. Native host and independent acceptance not run; no new product run or source release.
