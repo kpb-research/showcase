@@ -4,6 +4,8 @@ Selected public portfolio milestones, newest first. Dates describe verified rele
 
 ## 2027-01-02 · Flagship integration evidence
 
+- Recovered [four exact historical Word downloads and the capacity-to-time feasibility progression](cases/outcome-os.md#historical-27-december-2026--from-manual-capacity-to-time-based-feasibility): all four original first-file hashes and ZIP/paragraph structure matched on Mac. Distinct independent HOLD, scoped producer and later regression boundaries retained, no new tests or current source release.
+
 - Recovered the [early evidence-gate research](WORKFLOW.md#historical-45-december-2026--verify-the-delivered-object-before-claiming-success): two original receipt digests matched. The 24 recomputed rubric scores, 16 non-blind baseline checks and zero executed experimental arms are deliberately distinguished from software acceptance or causal uplift. No new product run or source release.
 
 - Recovered [the distinct native local Desktop read-only Word resource](cases/outcome-os.md#historical-23-december-2026--read-only-desktop-tool-calls-returned-an-actual-word-resource) and matched the original CP01–03 archive chain behind the already-described independent applicant quote. Seven permitted Desktop evidence members and 20 additional CP indexed members matched, including actual trace and same first artifacts; no duplicate behavioral tests or new native/Office acceptance. No product run, private source or public release change.
