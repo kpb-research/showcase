@@ -4,6 +4,8 @@ Selected public portfolio milestones, newest first. Dates describe verified rele
 
 ## 2027-01-02 · Flagship integration evidence
 
+- Recovered [the 10 December synthetic trading concentration study](cases/poc-5.md#historical-10-december-2026--positive-net-and-profit-factor-can-conceal-concentration). Four original digests and eight selected result/report entries matched; final JSON byte-identical and 46 recorded assertions PASS. Research-only, no market/strategy inference or new product run.
+
 - Recovered [the 12 December R6 trading review performance tradeoff](cases/poc-5.md#historical-12-december-2026--faster-local-review-with-an-explicit-memory-tradeoff). Three original digests and ten selected members matched; earlier HTML byte-equal, 92 original tests, equal-results stage timing and memory cost distinguished. No new product run or model-cost claim.
 
 - Recovered [the 27 November buyer objective-retention defect and targeted repair](cases/poc-1.md#historical-27-november-2026--the-buyers-known-objective-must-survive-clarification): actual same 103 assertion IDs, 72→103 passes; dated Director HOLD and narrow correction. Added predecessor wrong-source defect and separate one-slot owner amendment without recounting the already published independent replay failure. No new product run.
