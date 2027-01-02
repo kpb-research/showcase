@@ -4,6 +4,8 @@ Selected public portfolio milestones, newest first. Dates describe verified rele
 
 ## 2027-01-02 · Flagship integration evidence
 
+- Recovered [the early Linux buyer producer receipt and independent evidence-admission HOLD](cases/poc-1.md#historical-27-november1-december-2026--a-green-producer-run-and-a-separate-evidence-admission-boundary). Original receipt and Director decision member matched; producer archive metadata verified, full ZIP not retrieved. Research evidence with no economic target is distinct from missing required economic facts; no new test or software release.
+
 - Recovered [the November owner UX rejection and subsequent producer recovery](cases/outcome-os.md#a-green-backend-did-not-satisfy-the-owners-end-to-end-ux). Seven original indexed members and actual PPTX/DOCX bytes, ZIP/XML confirmed; historical native-client failure and pending independent/human acceptance retained. No duplicate predecessor test or new product run.
 
 - Recovered the [original buyer producer correction and history custody](cases/poc-1.md#historical-23-december-2026--scoped-buyer-correction-and-original-history-custody), distinct from the already documented independent receiver. Exact first signed JSON, 11 selected indexed members, original aggregate 39 heads/177 revision checks and test logs matched; restore descriptors separate. No new product execution or source release.
