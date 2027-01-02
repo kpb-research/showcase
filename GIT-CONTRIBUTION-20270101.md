@@ -85,3 +85,25 @@ The [actual Git comparison](https://github.com/kpb-research/showcase/compare/de1
 | [560ddf24](https://github.com/kpb-research/showcase/commit/560ddf247d98fda2653d2dc0fb0c4fe609d206ea) | Clarified recorded versus runnable example and integrated source pins. |
 
 Start with the [five-minute review](REVIEW.md), then use the [engineering cases](ENGINEERING-CASE-NOTES.md), [detailed evidence](EVIDENCE-20270101.md) and [long-horizon observations](LONG-HORIZON-EVIDENCE.md). The recorded public changes and private historic evidence have distinct custody and acceptance boundaries. There is no claim of production deployment, human acceptance, or native integration where it was not demonstrated.
+
+
+## 2 January 2027 — Separate the engineering and publication ledgers
+
+**Dated readback: 2 January 2027, approximately 23:05 WIB, before this clarification.** The original 1 January 09:32 WIB public snapshot above is preserved, not overwritten. The Showcase revision is [`f4f516b`](https://github.com/kpb-research/showcase/commit/f4f516ba392afa34888554a0280a290a2e749320).
+
+| Public scope | 1 Jan snapshot | 2 Jan readback |
+| --- | ---: | ---: |
+| Runnable reviewer repositories | 10 | 10 |
+| Merged PRs in those repositories | 30 | 30 |
+| Merged public profile/navigation PRs | 6 | 6 |
+| Merged Showcase PRs | 11 | 93 |
+| All public merged PRs | 47 | 129 |
+| All public PRs (including open drafts) | 48 | 130 |
+| Open public drafts | 1 | 1 |
+| Distinct public default-branch commit identities | 217 | 402 |
+
+The 2 January counts come from the twelve public repositories: GitHub PR results, and distinct Git objects reachable from their main branches. The same readback has 403 distinct commit identities across all public branch refs, including the one extra off-main object; that is a different metric. PRs and Git objects are not additive. The 130 merge objects reachable from main are not the same count as 129 merged PRs. Private draft PRs and recovered historical SHAs are excluded from these public counts.
+
+**Evidence publication, not new product throughput.** The [comparison from PR #17 to PR #95](https://github.com/kpb-research/showcase/compare/2f94294...f4f516ba392afa34888554a0280a290a2e749320) contains 78 first-parent merges (PRs #18–95), 156 Git objects and changes to 15 Markdown files (+1,598/−12 lines). Reviewed historical records and separately dated private engineering checkpoints became visible in January, without modifying runnable public product code or release pins. These are publication dates, not retroactively assigned implementation dates, additional apps, or 78 independent new product runs. The original dates, observed changes and limitations remain in [History](HISTORY.md) and the [Changelog](CHANGELOG.md). The one open public draft is the [original release-gating roadmap](https://github.com/kpb-research/showcase/pull/2), not a new backlog created by the evidence work.
+
+The implementation sprint took place across working sessions before the reviewer package was delivered. Preserving original source and receipts as workspaces closed took priority over publishing each experiment immediately. The later recovery and evidence reconciliation are deliberately visible as such. For future changes, Git evidence belongs with engineering: meaningful product changes receive scoped tests and release evidence; historical discoveries are grouped by subject and published only where they materially strengthen or correct the record. Prior branches and failed or held results are preserved until their provenance and disposition are established. Passing Showcase checks verifies its documented consistency, not independent acceptance of every product candidate; the [flagship blind failure](cases/outcome-os.md#2-january-2027--independent-blind-first-pass-fail) remains explicit.
