@@ -4,6 +4,8 @@ Selected public portfolio milestones, newest first. Dates describe verified rele
 
 ## 2027-01-02 · Flagship integration evidence
 
+- Recovered [the 9–10 December SME cash sufficiency and evidence-qualified authority progression](cases/poc-3.md#historical-910-december-2026--cash-sufficiency-is-not-evidence-qualified-financing-authority). Three original archives, two H3 and two manifests; 20 selected logs matched. Distinct cash, sizing and scoped-endorsement results; inherited identical logs not recounted. No new product run or source release.
+
 - Recovered [the 23 December Web A evidence-depth and first-action tradeoff](cases/reviewer-web.md#historical-23-december-2026--evidence-depth-must-not-bury-the-first-useful-action). Four original digests and 14 indexed entries matched; 388 and 546 original browser assertions separately verified, with page size, first-viewport placement and accessibility limits. No new product run.
 
 - Recovered [the 9–11 December actual Work reference and isolated governed donor lineage](cases/outcome-os.md#historical-911-december-2026--actual-work-reference-and-separate-governed-donor). Six original receipt/archive digests, 21 selected indexed payloads and eight actual Office file instances verified. Distinct historical file evidence; the same committee facts are not a second independent case. Retains R1 acknowledgment defect and manual transport limits. No new product run.
