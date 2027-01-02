@@ -4,6 +4,8 @@ Selected public portfolio milestones, newest first. Dates describe verified rele
 
 ## 2027-01-02 · Flagship integration evidence
 
+- Recovered [the 17 December local Workroom/MCP release parity](cases/outcome-os.md#historical-17-december-2026--one-record-and-one-release-authority-across-local-delivery-surfaces). Five original byte identities and 13 indexed entries; two actual three-way exact Word copies, 12 recorded wrong-scope denials. Native browser/host acceptance remained NOT_RUN. No new product run.
+
 - Recovered [the earlier 21 December clarification-restatement and three-format proof](cases/outcome-os.md#historical-21-december-2026--a-complete-clarification-must-preserve-the-current-context). Three original digests, 19 selected indexed entries and four exact cross-package Office files; preserved two predecessor failed assertions and 306-test successor. No new product run.
 
 - Recovered [the 21 December same-title case isolation and first-file authority](cases/outcome-os.md#historical-21-december-2026--same-title-cases-explicit-correction-and-recovered-first-file-authority). Three original digests and 20 selected indexed entries matched, including four byte-identical first Word files across two original packages. Local producer, native/human/independent acceptance not run.
