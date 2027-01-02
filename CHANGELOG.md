@@ -4,6 +4,8 @@ Selected public portfolio milestones, newest first. Dates describe verified rele
 
 ## 2027-01-02 · Flagship integration evidence
 
+- Recovered [the 2 December AO-04 exact rebuild and independent targeted-correction failure](cases/outcome-os.md#historical-2-december-2026--exact-rebuild-does-not-establish-independent-semantic-acceptance): two original receipts, execution index and frozen 83-member ZIP matched. The first approved file succeeded; explicit selective correction still held. Protected cases remain sealed, no new test.
+
 - Recovered [the 6 November surgical reviewer-web patch and actual saved-file/handler distinction](cases/reviewer-web.md#historical-6-november-2026--a-surgical-evidence-edit-must-preserve-the-existing-browser-workflow): original receipt and both opaque private HTML identities matched. Hosted and native-picker acceptance remained incomplete; no private content or new product run.
 
 - Recovered [the earlier one-input buyer, revision-race repair and rollback](cases/poc-1.md#historical-45-december-2026--one-buyer-input-deliberate-revision-selection-exact-rollback) and [SME selective authority and atomic-failure rollback](cases/poc-3.md#historical-5-december-2026--selective-authority-invalidation-and-atomic-save-failure). Four original receipts/reviews and the SME archive matched; ten selected aggregate/output entries verified. Historical producer scope and distinct independent host-route HOLD retained; no new product run.
