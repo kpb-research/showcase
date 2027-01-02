@@ -4,6 +4,8 @@ Selected public portfolio milestones, newest first. Dates describe verified rele
 
 ## 2027-01-02 · Flagship integration evidence
 
+- Recovered [the 11–12 December isolated donor operator and three-format threshold evidence](cases/outcome-os.md#historical-1112-december-2026--an-isolated-donor-reduces-operator-transport-without-losing-approval). Four original digests, 25 selected indexed entries and six nested Office files; seven→two external commands in two recorded workflows and a separate IDR185k decision flip. Existing retrieval/adaptive/atomic-save claims not recounted. No new product run.
+
 - Recovered [the 17 December local Workroom/MCP release parity](cases/outcome-os.md#historical-17-december-2026--one-record-and-one-release-authority-across-local-delivery-surfaces). Five original byte identities and 13 indexed entries; two actual three-way exact Word copies, 12 recorded wrong-scope denials. Native browser/host acceptance remained NOT_RUN. No new product run.
 
 - Recovered [the earlier 21 December clarification-restatement and three-format proof](cases/outcome-os.md#historical-21-december-2026--a-complete-clarification-must-preserve-the-current-context). Three original digests, 19 selected indexed entries and four exact cross-package Office files; preserved two predecessor failed assertions and 306-test successor. No new product run.

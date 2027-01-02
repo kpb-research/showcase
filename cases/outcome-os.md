@@ -339,3 +339,35 @@ The original output requested confirmation of split delivery once; neither remai
 On 2 January 2027, Winston verified five original byte identities (H3, evidence ZIP, runnable ZIP and two standalone revised Word files), and 13 selected original indexed evidence entries. Each Word edition exists as three exactly matching original copies: local Workroom, local MCP and separate saved artifact. The actual four archived DOCX files each contain 14 paragraphs; identical package bytes were confirmed across routes and member CRC passed. The original file-level copy editing/reopen was receipt-attributed; no new Office edit or runtime test was performed.
 
 This is a strong local consistency checkpoint and a documented stop before native integration, not proof of automatic Chat→Work→Chat, native browser behavior, cross-seat dispatch, or independent acceptance. The original frozen CP07 and later flagship candidates remain distinct. No underlying private source was opened or released.
+
+## Historical 11–12 December 2026 · An isolated donor reduces operator transport without losing approval
+
+The earlier R3/R4 Outcome B donor lineage (`44329519` → `ddbba350`) is already discussed in [the retrieval comparison](../LONG-HORIZON-EVIDENCE.md#historical-december-2026--a-shorter-retrieval-can-lose-the-decisive-fact). Its separate observed operator and editable-output evidence should not be confused with the original flagship integration. In two recorded donor workflows, the change from R2 to R3 removed hand-carried proposal JSON and reduced seven external commands to two plus one explicit interactive approval. The earlier first-exposure wording failures remain recorded; the later 48/48 unit/regression results and original-case reruns do not turn them into blind acceptance. Original 50-event R2 replay was preservation, not a new set of outcomes.
+
+A separate synthetic single-passage compatibility exercise on frozen A `5a808fc` changed a room label while retaining both 08:15 check-in and 08:45 dispatch. The recorded role-separated proposal, clearance and merge produced a changed 3,211-byte Word file. The A source remained unchanged. An exact-attempt association after a lost response still required reconciliation; the donor was not automatically adopted into A.
+
+### Decision threshold in the R4 three-format workshop
+
+A distinct synthetic workshop in the isolated R4 donor has a fixed IDR2.2m budget and an 11:45 cutoff. The correction crosses the number of sessions and consumable packs. Both time and budget must be met, including equality at the time boundary.
+
+| Original authored edition | Initial | Corrected |
+| --- | ---: | ---: |
+| People | 47 | 51 |
+| Sessions | 2 | 3 |
+| Packs | 5 | 6 |
+| Cost (IDR) | 2,200,000 | 2,385,000 |
+| Finish | 10:50 | 11:45 |
+| Cost shortfall (IDR) | 0 | 185,000 |
+| Disposition | GO | HOLD |
+
+The controlling reason is the cost shortfall, not the cutoff itself. All three original Office formats are preserved in each edition; the two Word files contain the stated numbers and decision, and each Excel file has 15 formula elements. Original Calc recalculation and editor observations are producer-attributed, not new Office actions during recovery.
+
+| Original file | Initial SHA-256 | Corrected SHA-256 |
+| --- | --- | --- |
+| Word | `4cb29edaf1f407cf6e7dbd27e1d6247a76c448f7c7f159a376cc34906f85a3d7` | `7c136982f4ff7375a9af298703a2bfd141aca623a8b02c05e07b6ccb329df819` |
+| Excel | `e3f3a43c797bfa7476a431ef6d9756a0a984e5d21ac8b8615d2648d5dfc6245c` | `51c49b81606679c04d4f38308e692341d7d157e00b89aecfd94f53a95cccb0e2` |
+| PowerPoint | `ea82edcbc539af746b8dafe316be4d78bc401f018656fc81ec9871023a05629d` | `31a09d27c9acc0a984b788f7537530bf973b220b8e61d3e4a57e71f7160f67e0` |
+
+The original seven-case paired comparison reports four of four positive completions and three of three safe-open controls in R4 versus two of four and one of three in R3. The original R4 89-test log and local HTTP/stdio MCP compatibility witness are separate scopes: the two local surfaces yielded exact matching approved Word bytes, as did their preceding versions. Native host and independent product acceptance remained open.
+
+On 2 January 2027, Winston matched the four original H3/archive digests and 25 selected indexed entries, including the two nested workshop packs, six embedded Office members and both local protocol Word pairs. Word text and worksheet formula counts were inspected without rerunning the product or opening private source files. The already published Harbor Point schedule and subsequent R5 atomic-save/adaptive policy cases are not counted again. This addition preserves actual donor outcomes but does not establish integration into current Outcome A, human approval, measured general speed improvement or provider cost.
