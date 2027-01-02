@@ -60,3 +60,21 @@ On the original loopback browser, all eight index links and the new header route
 Critical distinction: the native picker timed out in both Chrome and the in-app browser. The instrumented import-handler result did not close the ordinary native picker or hosted saved-file round trip. Historical hosted acceptance remained PARTIAL_ENVIRONMENT_BLOCKED. Source selection and scope were decided by the controller, the scoped patch and verification were executed by the coding agent.
 
 On 2 January the 6,935-byte original controller receipt and both exact private HTML editions matched their recorded SHA-256 values (205,057 bytes rollback; 205,045 bytes candidate). The private HTML was hashed as opaque bytes, not opened or released. The original JSON download and browser/patch test results are receipt-attributed, not newly replayed. The historical disclosure HOLD applied to the private candidate; this technical summary does not release it, its source quotation, or any private case identifiers.
+
+## Historical 23 December 2026 · Evidence depth must not bury the first useful action
+
+Two consecutive private Web A checkpoints addressed a presentation problem: the visitor should understand a concrete decision before navigating a version register. The 23 December version-truth edition `ffb27f97` distinguished revisions, producer evidence and a separate receiver's opposite-sign result; the direct successor `87405a52` promoted the offer-level buying correction from two nested disclosures to a primary route. The original writer retained historical cases without relabeling them as current product acceptance. These are offline presentation/replay editions, not the original economic engines.
+
+| Recorded standalone page measure | Earlier base | Version truth | Convergence successor |
+| --- | ---: | ---: | ---: |
+| HTML bytes | 77,359 | 102,206 | 117,029 |
+| First useful action Y, 390×844 (px) | 490 | 551 | 582 |
+| First useful action Y, 1380×920 (px) | 630 | 667 | 684 |
+| Role statement Y, 390×844 (px) | 554 | 611 | 642 |
+| Secondary resources requested | 0 | 0 | 0 |
+
+The tradeoff is explicit: richer evidence made the standalone page larger and moved its first action down, while it remained within the measured first viewport. At both tested heights the role statement remained visible. The browser exercised revision-specific navigation, Back/Forward, reload, local file matching and invalid-link recovery. File comparison binds length and SHA-256 rather than filename; it does not authenticate authorship. A stale historical payload and cold-link focus defect were repaired in the earlier edition. The later buyer control checks effective offer-specific limits, not simply a count of successful versus failed offers. The same underlying buying and economic examples have been described elsewhere; they are not recounted as new product tests here.
+
+Saved producer Chromium logs contain 388/388 and 546/546 matching expected/observed assertions on their respective exact pages; eight code tests passed on each. Do not add the earlier count to the later edition's coverage. Both recorded four axe-core checks without violations for selected tags, with manual color-contrast assessment still open. Fifteen expanded widths (320–1440 px) matched their document width; sampled palette ratios were at least 5.57:1. These are automated local checks, not accessibility certification, physical phone testing, human comprehension or hosted reviewer access.
+
+On 2 January, Winston verified the two original manifests and two original archive SHA-256 identities, and matched seven selected indexed entries in each archive, including actual browser result logs, metrics, code-test logs, audit and two saved screenshots. The source archives and private case inputs were not opened or released. The original standalone private delivery was checked by the producer; no new website runtime or human test occurred here. The private editions' external-release HOLD remains unchanged.
